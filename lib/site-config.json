@@ -754,9 +754,9 @@
       "Arrange measured walls and mixed frames in inches or cm on a scaled canvas with photo overlays, templates and group edits, flag fit errors, compare and reopen drafts, export free gap plans and print paid single or dual measured hanger maps."
     ],
     "requiresAuth": true,
-    "requiresBilling": true
+    "requiresBilling": false
   },
-  "publicSalesAllowed": true,
+  "publicSalesAllowed": false,
   "runtimePrivacy": {
     "analytics": "session",
     "requiresConsent": true
@@ -907,8 +907,18 @@
   ],
   "footerNote": "FrameMap is independently run. Check measurements and wall conditions before making holes.",
   "attribution": false,
+  "freeFirstLaunch": {
+    "reason": "owner_chose",
+    "deferred": [
+      "google_sign_in"
+    ]
+  },
   "analyticsTags": {
-    "ga4": "G-JRE2M6D8QD"
+    "ga4": "G-JRE2M6D8QD",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "framemap.online"
+    }
   },
   "googleSiteVerification": "zNXXEi8x8LK-Z59_CZjokszZNst-5qbBQrjqDsDEnZ0"
 }
