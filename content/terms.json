@@ -1,0 +1,58 @@
+{
+  "title": "PhotoWallLayout Terms of Service",
+  "description": "Read the PhotoWallLayout terms for using the planner, buying a hanging guide and checking measurements before installation.",
+  "h1": "PhotoWallLayout Terms of Service",
+  "heroText": "By using PhotoWallLayout, you agree to these terms with the [site owner](/about/). They apply to free layouts and paid hanging guides.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "content",
+      "title": "Your photos and plans",
+      "body": "Use only photos and artwork you have permission to use. You keep your rights in your original material and allow PhotoWallLayout to process it to create the layouts and exports you request."
+    },
+    {
+      "id": "orders",
+      "title": "Buying a hanging guide",
+      "body": "The [One-Wall Hanging Guide price and limits](/pricing/) apply to the wall you purchase the guide for. See [refunds and cancellations](/refunds/) for help with a completed order."
+    },
+    {
+      "id": "conduct",
+      "title": "Prohibited conduct and termination",
+      "body": "Don’t bypass purchase limits, interfere with the planner, misuse another person’s account or send unlawful material. The owner may suspend or terminate access for violations of these terms."
+    },
+    {
+      "id": "safety",
+      "title": "Before you hang frames",
+      "body": "Check printed measurements against the actual frames and hardware before marking the wall. You’re responsible for checking the surface, locating hidden utilities and following the fastener manufacturer’s instructions."
+    },
+    {
+      "id": "disclaimer",
+      "title": "Disclaimer and liability limits",
+      "body": "The planner provides layout estimates as is, without a guarantee of fit or safe installation. To the extent permitted by law, the owner excludes implied warranties and liability for indirect or consequential losses arising from use of the planner.",
+      "items": [
+        {
+          "title": "Consumer protections",
+          "body": "These terms do not exclude rights or liabilities that applicable law does not allow the parties to waive."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PhotoWallLayout",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms",
+        "item": "https://site.example/terms/"
+      }
+    ]
+  }
+}

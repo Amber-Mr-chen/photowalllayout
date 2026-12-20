@@ -1,0 +1,150 @@
+{
+  "title": "Gallery Wall Planner Pricing | PhotoWallLayout",
+  "description": "Gallery wall planner pricing for a free spacing plan or a $6 One-Wall Hanging Guide. Compare downloads and see how revised layouts count.",
+  "h1": "Gallery Wall Planner Pricing",
+  "heroText": "Choose a plan for trying out arrangements or for marking the wall with your frames in hand.",
+  "ctas": [
+    {
+      "label": "Plan my wall free",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Get my hanging guide — $6",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "wall"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose your plan",
+      "body": "Start with a wall project. Confirm every hanger measurement before checkout.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Compare layouts and take a numbered spacing plan with you."
+        },
+        {
+          "title": "One-Wall Hanging Guide",
+          "body": "Get wall marks from your hardware measurements. $6 once for one wall. 30 guide versions. No expiry or automatic renewal. Request a full refund within 7 days of payment. [Refund policy](/refunds/)"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare plans",
+      "body": "Pay by card at checkout.",
+      "table": {
+        "caption": "What's included",
+        "columns": [
+          "Feature",
+          "Free",
+          "One-Wall Hanging Guide"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Sign-in",
+              "Not required",
+              "Google for purchase"
+            ]
+          },
+          {
+            "cells": [
+              "Downloads",
+              "Vector drawing, image and printable dimensions",
+              "Everything in Free plus a printable hanger map and checklist"
+            ]
+          },
+          {
+            "cells": [
+              "Fixed hangers per frame",
+              "Not calculated",
+              "1 or 2"
+            ]
+          },
+          {
+            "cells": [
+              "Revised positions",
+              "Frame edges",
+              "Frame edges and changed hanging points"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing and refunds",
+      "body": "Checkout shows any applicable tax."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When do I use a guide version?",
+      "answer": "A new set of installation measurements counts when the guide is successfully generated. Reprinting, retrying identical inputs and failed attempts don't use another version. Once you've used all your versions, you can buy another guide for that project. A different wall needs its own purchase."
+    },
+    {
+      "question": "What happens if I cancel checkout?",
+      "answer": "You keep the free plan. If payment is pending, check its status before trying again. Once payment is verified, you return to the original wall for your guide. If the drawing is missing, import your saved project file."
+    },
+    {
+      "question": "How do I get a refund?",
+      "answer": "Send your order number through the [contact form](/contact/). Refunds go back to the original payment method and end online access for that purchase. If your guide wasn't delivered, you can request a replacement or a refund."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "PhotoWallLayout",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When do I use a guide version?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A new set of installation measurements counts when the guide is successfully generated. Reprinting, retrying identical inputs and failed attempts don't use another version."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if I cancel checkout?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You keep the free plan. If payment is pending, check its status before trying again."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send your order number through the contact form. Refunds go back to the original payment method and end online access for that purchase."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

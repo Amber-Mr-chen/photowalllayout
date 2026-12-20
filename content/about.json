@@ -1,0 +1,52 @@
+{
+  "title": "About PhotoWallLayout | How the Gallery Wall Planner Works",
+  "description": "Find out how PhotoWallLayout turns your frame measurements into a wall preview, what to check in person and who runs the site.",
+  "h1": "About PhotoWallLayout",
+  "heroText": "PhotoWallLayout is for people arranging framed photos and art who want to see how mixed sizes fit together before making holes in a wall.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "From measurements to layout",
+      "body": "The [free gallery wall planner](/) runs in your browser and draws a wall preview to scale from your wall dimensions and outer frame sizes in inches or centimeters. Your measurements set the scale, even when you add a photo.",
+      "items": [
+        {
+          "title": "Between frames",
+          "body": "The free gap plan shows frame spacing so you can check the distances between neighboring edges."
+        },
+        {
+          "title": "Behind each frame",
+          "body": "The [paid printable guide](/pricing/) uses the hanger positions you measure on the back of each frame to locate the corresponding points on the wall."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "What stays off the plan",
+      "body": "The planner doesn’t choose fasteners or assess how much weight your wall can hold."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs PhotoWallLayout",
+      "body": "PhotoWallLayout is an independent site run by its owner. You can [write to the owner](/contact/) about a layout or suggest a change to the planner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PhotoWallLayout",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://site.example/about/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "PhotoWallLayout Refund Request | What to Send",
+  "description": "Find the order details to include in a PhotoWallLayout refund request for a duplicate payment, missing guide or incorrect hanger map.",
+  "h1": "Request a Refund",
+  "heroText": "Send your request through the [PhotoWallLayout contact form](/contact/). The [refund policy](/refunds/) explains how the owner handles different purchase issues.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "order",
+      "title": "Find your receipt",
+      "body": "Include the purchase date, amount and order reference so the owner can match the payment. Don’t send a card number or a bank statement."
+    },
+    {
+      "id": "reason",
+      "title": "Describe the problem",
+      "body": "Say what went wrong with your One-Wall Hanging Guide and whether you’ve already asked for help.",
+      "items": [
+        {
+          "title": "Two charges",
+          "body": "Note whether both payments have posted or one still appears as pending."
+        },
+        {
+          "title": "Missing guide",
+          "body": "Describe what you saw after checkout and copy any error message without including private payment links."
+        },
+        {
+          "title": "Incorrect hanging point",
+          "body": "Identify the affected frame and give the measured distance from its edge to the hanger alongside the distance shown on the map."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PhotoWallLayout",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refunds and cancellations",
+        "item": "https://site.example/refunds/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Request a refund",
+        "item": "https://site.example/refund/"
+      }
+    ]
+  }
+}

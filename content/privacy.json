@@ -1,0 +1,67 @@
+{
+  "title": "PhotoWallLayout Privacy Policy",
+  "description": "Read how PhotoWallLayout uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
+  "h1": "PhotoWallLayout Privacy Policy",
+  "heroText": "This policy covers information you share when you plan a wall, buy a hanging guide or write to the owner of PhotoWallLayout.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "projects",
+      "title": "Your wall project",
+      "body": "The [gallery wall planner](/) uses dimensions and frame positions to calculate distances. If you add photos, they provide a visual reference for the layout.",
+      "items": [
+        {
+          "title": "Room photos",
+          "body": "Crop out addresses, documents and faces you don’t need in the picture."
+        },
+        {
+          "title": "Shared devices",
+          "body": "Before leaving a shared computer, check for downloaded plans and review your [browser storage options](/cookies/)."
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": "Orders and messages",
+      "body": "The site uses purchase records to verify paid access and investigate billing issues.",
+      "items": [
+        {
+          "title": "Payment processing",
+          "body": "The payment provider handles billing details to process the charge and any refund."
+        },
+        {
+          "title": "Contact form",
+          "body": "The site stores your message and reply details so the owner can investigate and respond to your request."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "How long records stay",
+      "body": "The owner keeps support records as needed to resolve requests and may need to retain transaction records for accounting, legal obligations or payment disputes."
+    },
+    {
+      "id": "requests",
+      "title": "Your privacy choices",
+      "body": "[Contact the owner](/contact/) to ask for a copy, correction or deletion of your personal information. The owner may need to verify that the records belong to you before acting on your request."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PhotoWallLayout",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy",
+        "item": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

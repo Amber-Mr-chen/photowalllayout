@@ -1,0 +1,42 @@
+{
+  "title": "PhotoWallLayout Refund Policy and Cancellations",
+  "description": "Check whether the One-Wall Hanging Guide renews, when to ask for a refund and what happens if PhotoWallLayout can’t deliver your guide.",
+  "h1": "Refunds and Cancellations",
+  "heroText": "The [One-Wall Hanging Guide](/pricing/) is a one-time purchase. There’s no subscription to cancel or automatic renewal to stop.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "delivery",
+      "title": "If delivery fails",
+      "body": "If you paid but can’t access your guide, the owner will check the order and restore access or refund the purchase if the guide can’t be delivered."
+    },
+    {
+      "id": "other-orders",
+      "title": "Other refund requests",
+      "body": "If you see a duplicate charge, made a purchase by mistake or aren’t satisfied, [request a refund](/refund/) for review."
+    },
+    {
+      "id": "rights",
+      "title": "Your legal rights",
+      "body": "Neither this policy nor the [terms of service](/terms/) limit any cancellation or refund rights you have under applicable consumer law."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "PhotoWallLayout",
+        "item": "https://site.example/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Refunds and cancellations",
+        "item": "https://site.example/refunds/"
+      }
+    ]
+  }
+}
