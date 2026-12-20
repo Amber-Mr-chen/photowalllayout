@@ -270,8 +270,11 @@
   ],
   "nav": [
     {
-      "label": "Gallery wall planner",
-      "href": "/"
+      "label": "Planner",
+      "href": "/#planner"
+    },
+    {"label":"My Projects","href":"/#projects"},
+    {"label":"Tools","href":"/#tools"
     },
     {
       "label": "Pricing",
