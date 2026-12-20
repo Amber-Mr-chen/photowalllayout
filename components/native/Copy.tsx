@@ -8,7 +8,7 @@ export function Copy({c,expandableGuides=false}:{c:PageContent;expandableGuides?
   <Faq items={(steps ?? items ?? []).map((entry,index)=>({
     question: steps ? `${index+1}. ${entry.title}` : entry.title,
     answer: <p>{inline(entry.body)}</p>
-  }))}/> : <>{items?.map(a=><div key={a.title}><h3>{a.title}</h3><p>{inline(a.body)}</p></div>)}{steps&&<ol>{steps.map((s,j)=><li key={j}><strong>{s.title}</strong> {inline(s.body)}</li>)}</ol>}</>
+  }))}/> : <>{items?.map(a=><div key={a.title}><h3>{a.title}</h3><p>{inline(a.body)}</p>{a.title==='One-Wall Hanging Guide' && <button type="button" className="ss-primary" data-shipsite-checkout="wall" data-product="wall" disabled>Get my hanging guide — $0.50</button>}</div>)}{steps&&<ol>{steps.map((s,j)=><li key={j}><strong>{s.title}</strong> {inline(s.body)}</li>)}</ol>}</>
   }
   return <div className="reading">
     {guides.length > 0 && <Section><Cards>{guides.map(s =>

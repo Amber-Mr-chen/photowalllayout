@@ -21,6 +21,8 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-3db56186-2c3-photowalllayout.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_3db56186-2c3"
+WAFFO_STORE_ID = "STO_1sNN2VW1f1jR09vSUXVoWU"
 
 [env.preview]
 name = "photowalllayout-preview"
@@ -41,6 +43,8 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-3db56186-2c3-photowalllayout.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_3db56186-2c3"
+WAFFO_STORE_ID = "STO_1sNN2VW1f1jR09vSUXVoWU"
 
 [env.production]
 name = "photowalllayout"
@@ -61,6 +65,8 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-3db56186-2c3-photowalllayout.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_3db56186-2c3"
+WAFFO_STORE_ID = "STO_1sNN2VW1f1jR09vSUXVoWU"
 
 [[env.preview.d1_databases]]
 binding = "DB"

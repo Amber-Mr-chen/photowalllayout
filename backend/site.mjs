@@ -1,3 +1,7 @@
+const catalog = {
+ production: [{tier:'wall',period:'none',currency:'USD',amountCents:50,productId:'PROD_6PIuLJ8WLG1hszCweOUCNz'}],
+ preview: []
+}
 const reply=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}})
 const id=()=>crypto.randomUUID().replaceAll('-','').slice(0,16)
 export async function api(request,env){
@@ -6,7 +10,7 @@ export async function api(request,env){
  if(route==='/api/auth/config')return request.method==='GET'
   ?reply({sign_in_ready:false,ready:false,reason:'free_first'})
   :reply({error:'method'},405)
- if(route==='/api/pay/status')return reply({keysBound:false,ready:false,mode:'setup',products:[],project:env.SHIPSITE_PROJECT_ID})
+ if(route==='/api/pay/status')return reply({keysBound:false,ready:false,mode:'setup',products:(catalog[env.SHIPSITE_ENVIRONMENT] ?? []).map(item=>item.productId),project:env.SHIPSITE_PROJECT_ID})
  if(route==='/api/pay/plan')return reply({signedIn:false,plan:'free',plans:[]})
  if(['/api/pay/checkout','/api/pay/portal','/api/pay/return'].includes(route))return Response.redirect(url.origin+'/pricing/',303)
  if(route==='/api/wall/versions'||route==='/api/pay/webhook')return reply({error:'sales_unavailable'},503)

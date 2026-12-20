@@ -48,7 +48,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Gallery Wall Planner Pricing | FrameMap",
-      "description": "Gallery wall planner pricing for a free spacing plan or a $6 One-Wall Hanging Guide. Compare downloads and see how revised layouts count.",
+      "description": "Gallery wall planner pricing for a free spacing plan or a $0.50 One-Wall Hanging Guide. Compare downloads and see how revised layouts count.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -273,8 +273,13 @@
       "label": "Planner",
       "href": "/#planner"
     },
-    {"label":"My Projects","href":"/#projects"},
-    {"label":"Tools","href":"/#tools"
+    {
+      "label": "My Projects",
+      "href": "/#projects"
+    },
+    {
+      "label": "Tools",
+      "href": "/#tools"
     },
     {
       "label": "Pricing",
@@ -749,9 +754,9 @@
       "Arrange measured walls and mixed frames in inches or cm on a scaled canvas with photo overlays, templates and group edits, flag fit errors, compare and reopen drafts, export free gap plans and print paid single or dual measured hanger maps."
     ],
     "requiresAuth": true,
-    "requiresBilling": false
+    "requiresBilling": true
   },
-  "publicSalesAllowed": false,
+  "publicSalesAllowed": true,
   "runtimePrivacy": {
     "analytics": "session",
     "requiresConsent": true
@@ -902,13 +907,6 @@
   ],
   "footerNote": "FrameMap is independently run. Check measurements and wall conditions before making holes.",
   "attribution": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "analyticsTags": {
     "ga4": "G-JRE2M6D8QD"
   },
