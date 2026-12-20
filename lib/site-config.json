@@ -898,6 +898,7 @@
     }
   ],
   "footerNote": "PhotoWallLayout is independently run. Check measurements and wall conditions before making holes.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -905,7 +906,6 @@
       "google_sign_in"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-JRE2M6D8QD"
   },
