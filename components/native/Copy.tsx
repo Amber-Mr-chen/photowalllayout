@@ -1,0 +1,4 @@
+import {inline,Section,Faq} from '@/components/Layout'
+import type {PageContent} from '@/lib/content'
+import {uiStringsFor} from '@/lib/ui-strings'
+export function Copy({c}:{c:PageContent}){return <div className="reading">{c.sections.map(({id,title,body,items,steps,table},i)=><Section key={id} id={id} title={title} band={i%2===1}><p>{inline(body)}</p>{items?.map(a=><div key={a.title}><h3>{a.title}</h3><p>{inline(a.body)}</p></div>)}{steps&&<ol>{steps.map((s,j)=><li key={j}><strong>{s.title}</strong> {inline(s.body)}</li>)}</ol>}{table&&<div className="ss-scroll"><table><caption>{table.caption} {table.lastCheckedAt}</caption><thead><tr>{table.columns.map(x=><th key={x}>{x}</th>)}</tr></thead><tbody>{table.rows.map(({cells},j)=><tr key={j}>{cells.map((v,k)=><td key={k}>{inline(v)}</td>)}</tr>)}</tbody></table></div>}</Section>)}{c.faq?.length?<Section title={uiStringsFor('en').faqTitle}><Faq items={c.faq} /></Section>:null}</div>}

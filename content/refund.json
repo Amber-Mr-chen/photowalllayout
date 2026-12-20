@@ -1,57 +1,25 @@
 {
-  "title": "PhotoWallLayout Refund Request | What to Send",
-  "description": "Find the order details to include in a PhotoWallLayout refund request for a duplicate payment, missing guide or incorrect hanger map.",
-  "h1": "Request a Refund",
-  "heroText": "Send your request through the [PhotoWallLayout contact form](/contact/). The [refund policy](/refunds/) explains how the owner handles different purchase issues.",
+  "title": "Refund Policy — PhotoWallLayout",
+  "description": "Refund Policy for PhotoWallLayout: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for PhotoWallLayout. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "order",
-      "title": "Find your receipt",
-      "body": "Include the purchase date, amount and order reference so the owner can match the payment. Don’t send a card number or a bank statement."
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A one-off purchase takes effect when the payment succeeds and does not renew. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "reason",
-      "title": "Describe the problem",
-      "body": "Say what went wrong with your One-Wall Hanging Guide and whether you’ve already asked for help.",
-      "items": [
-        {
-          "title": "Two charges",
-          "body": "Note whether both payments have posted or one still appears as pending."
-        },
-        {
-          "title": "Missing guide",
-          "body": "Describe what you saw after checkout and copy any error message without including private payment links."
-        },
-        {
-          "title": "Incorrect hanging point",
-          "body": "Identify the affected frame and give the measured distance from its edge to the hanger alongside the distance shown on the map."
-        }
-      ]
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "PhotoWallLayout",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Refunds and cancellations",
-        "item": "https://site.example/refunds/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": "Request a refund",
-        "item": "https://site.example/refund/"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2026-12-20"
   }
 }

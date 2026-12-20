@@ -44,6 +44,11 @@
       "id": "requests",
       "title": "Your privacy choices",
       "body": "[Contact the owner](/contact/) to ask for a copy, correction or deletion of your personal information. The owner may need to verify that the records belong to you before acting on your request."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
     }
   ],
   "schema": {

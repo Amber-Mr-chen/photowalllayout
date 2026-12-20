@@ -1,0 +1,7 @@
+import {SiteHeader,SiteFooter} from '../site/SiteChrome'
+import {Copy} from './Copy'
+import Planner from './Planner'
+import type {NativeRouteProps} from './registry'
+import {uiStringsFor} from '@/lib/ui-strings'
+import {inline} from '@/components/Layout'
+export default function Page(p:NativeRouteProps){const c=p.content,u=uiStringsFor('en'); return <><SiteHeader {...p}/><main id="main"><div className="ss-container"><h1>{c.h1}</h1><div id="planner"><Planner u={u}/></div><p className="intro">{inline(c.heroText)}</p></div><Copy c={c}/><div className="close"><a className="ss-primary" href="#planner">{u.plan}</a></div></main><SiteFooter {...p}/></>}

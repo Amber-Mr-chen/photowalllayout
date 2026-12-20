@@ -1,3 +1,5 @@
+@import "@fontsource-variable/bricolage-grotesque/index.css";
+@import "@fontsource-variable/public-sans/index.css";
 @import "tailwindcss";
 @import "./frame-theme.css";
 
@@ -43,3 +45,28 @@
   --radius-panel: var(--radius);
   --radius-control: var(--radius-control);
 }
+:root{--ink:#102f36;--sea:#006456;--foam:#d3eee8;--edge:#527574;--display:'Bricolage Grotesque Variable',sans-serif}
+body{color:var(--ink);font:16px/1.55 'Public Sans Variable',sans-serif}
+h1,h2,h3,.brand{font-family:var(--display);font-weight:750;letter-spacing:-.035em;line-height:1.12;text-wrap:balance}
+h1{text-align:center;font-size:clamp(31px,4vw,56px);margin:24px auto}
+main>.ss-container{width:min(1200px,94%);margin:auto}
+.planner{display:grid;grid-template-columns:340px minmax(0,1fr);gap:22px;background:var(--foam);padding:24px;border-radius:24px;align-items:center}
+.controls,.preview,.options{min-width:0;display:grid;gap:14px}
+.options{grid-column:1/-1}.options:not([open]){display:block}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label,legend,summary{font-weight:650;font-size:15px}summary{cursor:pointer;padding:10px 0}
+input,select,textarea,button,.ss-primary{background:white;color:var(--ink);border:1.5px solid var(--edge);border-radius:9px;padding:9px 13px;min-height:46px;font:inherit;font-weight:550;max-width:100%;accent-color:var(--sea)}
+input:not([type=checkbox]),select,textarea{display:block;width:100%;margin-top:5px;font-size:17px}input[type=checkbox]{vertical-align:middle;width:21px}
+button,select{cursor:pointer}button:hover,select:hover,input:hover,textarea:hover{outline:2px solid var(--sea)}
+:focus-visible{outline:3px solid #034e95;outline-offset:3px}
+button:active{background:#abdbd3}button:disabled{opacity:.66;cursor:not-allowed}
+.ss-primary{display:inline-flex;align-items:center;justify-content:center;background:var(--sea);color:white;min-height:54px;font-weight:700;border:none;text-decoration:none;font-size:18px}.ss-primary:hover{background:#00473d}.ss-primary:active{background:#002c26}
+.wall{width:100%;max-height:420px;display:block}.frame{cursor:pointer}.frame:hover{opacity:.8}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.actions button{flex:auto;font-size:15px}
+.preview{text-align:center}.coords{text-align:left}
+.intro,.close{text-align:center;margin:40px auto;max-width:74ch}.reading p{max-width:80ch;line-height:1.65}.reading a{text-decoration:underline;color:var(--sea)}
+.ss-footer{background:var(--ink);color:white}.ss-footer a{display:inline-block;min-height:28px}
+table{width:100%;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:12px}th,tr:nth-child(even){background:#eaf5f1}
+@media(max-width:800px){.planner{grid-template-columns:100%;padding:16px;gap:14px}.controls,.preview{gap:10px}.wall{max-height:240px}h1{margin:18px auto}.actions button{padding:8px}}
+body footer.ss-footer,body footer.ss-footer :is(a,p,strong,small,li,span,h2,h3){color:#fff}
+body main :is(.reading p,.intro){max-width:72ch;margin-inline:auto}body .reading :is(.ss-faq,.ss-faq-item){border:none}body .reading .ss-faq-item{background:#eef5f3;margin-block:10px;padding-inline:18px;border-radius:10px}

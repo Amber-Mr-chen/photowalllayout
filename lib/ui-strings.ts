@@ -17,7 +17,13 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
+  brandTitle:"PhotoWallLayout",skipMain:"Skip to content",navMenu:"Menu",faqTitle:"Frequently asked questions",
+  scaled:'Scaled wall layout',edit:'Edit frame',wall:'Wall',span:'Span',gap:'Frame gap',left:'Left',right:'Right',top:'Top',bottom:'Bottom',
+  ww:'Wall width',wh:'Wall height',walls:'Units',in:'Inches',cm:'Centimeters',template:'Template',triptych:'Triptych',stairs:'Staircase',mixed:'Mixed gallery',grid:'Grid',wallname:'Wall name',wallphoto:'Wall photo',opacity:'Opacity (%)',pscale:'Photo scale (%)',px:'Photo X',py:'Photo Y',
+  plan:'Plan my wall',working:'Checking fit…',example:'Example frames',more:'More options',result:'Spacing plan',invalid:'Enter positive wall and frame dimensions and a nonnegative gap.',overlap:'Frames overlap. Check the horizontal and vertical offsets.',outside:'Frames extend beyond the wall. Reduce the gap or edit the frame sizes.',
+  w:'Outer width',h:'Outer height',dx:'Shift right',dy:'Shift down',drop:'Drop from top',dual:'Two hangers',spread:'Distance between hangers',measure:'Measure from the frame top to the loaded hanger. For two hangers, measure their center spacing as well. Use centered hardware only.',
+  add:'Add frame',remove:'Remove frame',all:'Move together',save:'Save project',open:'Open project',compare:'Pin for comparison',clear:'Clear comparison',png:'Download PNG',svg:'Download SVG',print:'Print plan',badFile:'Cannot open this file. Check the file format and try again.',badExport:'Could not create the download. Try a different format.',removePhoto:'Remove photo',photoHint:'Optional JPEG, PNG or WebP. Project files exclude photos.',origin:'Frame edges measured from the top left of the wall.',frame:'Frame',before:'Pinned plan',reset:'Reset example',apply:'Apply shift',choose:'Choose photo',change:'Change photo',hint:'Select a frame to edit its outside dimensions.',skip:'Skip to content',menu:'Menu',close:'Close',email:'Reply email',message:'Message',send:'Send message',sent:'Message received.',sending:'Sending…',failed:'Message not sent. Please try again.',planner:'Gallery wall planner',
+
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 

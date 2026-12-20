@@ -1,42 +1,25 @@
 {
-  "title": "PhotoWallLayout Cookie Policy and Browser Storage",
-  "description": "Understand how cookies and browser storage affect a planning session and what to save before clearing PhotoWallLayout site data.",
-  "h1": "Cookies and Browser Storage",
-  "heroText": "Cookies can help a site recognize a session between visits. Your browser can also store project data separately from cookies.",
+  "title": "Cookie Policy — PhotoWallLayout",
+  "description": "Cookie Policy for PhotoWallLayout: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for PhotoWallLayout. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "blocking",
-      "title": "Blocking cookies",
-      "body": "Your browser’s privacy settings let you restrict cookies for PhotoWallLayout. Blocking session cookies can prevent a site from recognizing you as you move between pages."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. Usage is measured only after you explicitly opt in through this site's consent control; until then no measurement data is sent, and you can withdraw consent at any time."
     },
     {
-      "id": "clearing",
-      "title": "Before clearing site data",
-      "body": "If a draft exists only in browser storage, clearing site data can erase it. Export any gap plans you need from the [gallery wall planner](/) first."
-    },
-    {
-      "id": "orders",
-      "title": "Records outside your browser",
-      "body": "Removing cookies doesn’t erase purchase records or messages sent to the owner. See the [privacy policy](/privacy/) or [ask about deleting a record](/contact/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "PhotoWallLayout",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Cookies",
-        "item": "https://site.example/cookies/"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-20"
   }
 }
