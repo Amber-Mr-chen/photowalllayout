@@ -1,6 +1,6 @@
 {
   "title": "Gallery Wall Planner Pricing | PhotoWallLayout",
-  "description": "Gallery wall planner pricing for a free spacing plan or a $6 One-Wall Hanging Guide. Compare downloads and see how revised layouts count.",
+  "description": "Compare the free gallery wall planner with the planned One-Wall Hanging Guide. See what you can download now without an account.",
   "h1": "Gallery Wall Planner Pricing",
   "heroText": "Choose a plan for trying out arrangements or for marking the wall with your frames in hand.",
   "ctas": [
@@ -8,35 +8,28 @@
       "label": "Plan my wall free",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Get my hanging guide — $6",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "wall"
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose your plan",
-      "body": "Start with a wall project. Confirm every hanger measurement before checkout.",
+      "title": "What you can use today",
+      "body": "The planner is free. The hanging guide is planned but unavailable for purchase.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Compare layouts and take a numbered spacing plan with you."
+          "body": "$0. Compare layouts and save a numbered drawing as SVG or PNG. Print dimensions for each frame or save an editable JSON project."
         },
         {
           "title": "One-Wall Hanging Guide",
-          "body": "Get wall marks from your hardware measurements. $6 once for one wall. 30 guide versions. No expiry or automatic renewal. Request a full refund within 7 days of payment. [Refund policy](/refunds/)"
+          "body": "Proposed price: $6 once for one wall, with 30 guide versions, no expiry and no automatic renewal. The guide would use measured hardware offsets to locate fixed hangers."
         }
       ]
     },
     {
       "id": "comparison",
       "title": "Compare plans",
-      "body": "Pay by card at checkout.",
+      "body": "The Free column describes today’s tools. The guide column shows planned features only.",
       "table": {
         "caption": "What's included",
         "columns": [
@@ -79,21 +72,21 @@
     {
       "id": "faq",
       "title": "Billing and refunds",
-      "body": "Checkout shows any applicable tax."
+      "body": "You don’t need a card to use the planner."
     }
   ],
   "faq": [
     {
-      "question": "When do I use a guide version?",
-      "answer": "A new set of installation measurements counts when the guide is successfully generated. Reprinting, retrying identical inputs and failed attempts don't use another version. Once you've used all your versions, you can buy another guide for that project. A different wall needs its own purchase."
+      "question": "Can I revise a free plan after printing?",
+      "answer": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
     },
     {
-      "question": "What happens if I cancel checkout?",
-      "answer": "You keep the free plan. If payment is pending, check its status before trying again. Once payment is verified, you return to the original wall for your guide. If the drawing is missing, import your saved project file."
+      "question": "Would changing the gap use a guide version?",
+      "answer": "Changing the gap in the free planner costs nothing. Under the proposed terms, only a successfully generated guide with new installation measurements would count. Identical reprints would not."
     },
     {
-      "question": "How do I get a refund?",
-      "answer": "Send your order number through the [contact form](/contact/). Refunds go back to the original payment method and end online access for that purchase. If your guide wasn't delivered, you can request a replacement or a refund."
+      "question": "Where can I ask about a charge?",
+      "answer": "Use the [contact form](/contact/) with your order reference, not your card details. See the [refund policy](/refunds/) for the seven-day request window."
     }
   ],
   "schema": {
@@ -121,26 +114,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "When do I use a guide version?",
+            "name": "Can I revise a free plan after printing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A new set of installation measurements counts when the guide is successfully generated. Reprinting, retrying identical inputs and failed attempts don't use another version."
+              "text": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
             }
           },
           {
             "@type": "Question",
-            "name": "What happens if I cancel checkout?",
+            "name": "Would changing the gap use a guide version?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You keep the free plan. If payment is pending, check its status before trying again."
+              "text": "Changing the gap in the free planner costs nothing. Under the proposed terms, only a successfully generated guide with new installation measurements would count. Identical reprints would not."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I get a refund?",
+            "name": "Where can I ask about a charge?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Send your order number through the contact form. Refunds go back to the original payment method and end online access for that purchase."
+              "text": "Use the contact form with your order reference, not your card details. See the refund policy for the seven-day request window."
             }
           }
         ]

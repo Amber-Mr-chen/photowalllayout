@@ -1,5 +1,5 @@
 'use client'
-import {useRef,useState} from 'react'
+import {useEffect,useRef,useState} from 'react'
 import {initial,arrange,convert,framesFor,readProject,round,type Project,type Frame} from '@/lib/wall'
 import type {UiStrings} from '@/lib/ui-strings'
 import {Print} from './Prints'
@@ -17,6 +17,13 @@ function Drawing({p,photo='',done=false,edit}:{p:Project;photo?:string;done?:boo
 export default function Planner({u}:{u:UiStrings}){
  const [p,set]=useState(initial),[pinned,pin]=useState<Project>(),[index,select]=useState<number>(),[photo,image]=useState(''),[msg,say]=useState(''),[group,together]=useState(false),[ran,run]=useState(false)
  const area=useRef<HTMLDivElement>(null),file=useRef<HTMLInputElement>(null),draft=useRef<HTMLInputElement>(null)
+ useEffect(()=>{
+ const table=area.current?.querySelector('details');let wasOpen=false
+ function before(){if(table){wasOpen=table.open;table.open=true}}
+ function after(){if(table)table.open=wasOpen}
+ window.addEventListener('beforeprint',before);window.addEventListener('afterprint',after)
+ return ()=>{window.removeEventListener('beforeprint',before);window.removeEventListener('afterprint',after)}
+ })
  const r=arrange(p),done=ran&&r.ok,f=index===undefined?undefined:p.frames[index],unit=p.walls
  function update(part:Partial<Project>){set({...p,...part});say('')}
  function change(k:keyof Frame,value:number|boolean){update({frames:p.frames.map((a,i)=>i===index?{...a,[k]:value}:group&&f&&(k==='dx'||k==='dy')?{...a,[k]:round(a[k]+Number(value)-f[k])}:a)})}
@@ -41,6 +48,7 @@ export default function Planner({u}:{u:UiStrings}){
  <label>{u.template}<select data-tool-input="template" value={p.template} onChange={e=>{select(undefined);update({template:e.target.value,frames:framesFor(e.target.value,unit)})}}>{(['triptych','grid','mixed','stairs'] as const).map(k=><option key={k} value={k}>{u[k]}</option>)}</select></label>
  <button className="ss-primary" data-jtbd-action="wall-plan" data-tool-run="wall-plan" data-run="wall-plan" onClick={()=>run(true)}>{u.plan}</button>
  <div className="actions"><button onClick={()=>{set(initial);select(undefined);image('');say('');run(false)}}>{u.reset}</button><button onClick={()=>download(new Blob([JSON.stringify(p)],{type:'application/json'}),'wall.json')}>{u.save}</button></div>
+ <div className="sample"><button data-shipsite-example onClick={()=>{set({...initial,wallname:u.sofa,ww:84,wh:48,template:'mixed',frames:framesFor('mixed','in')});select(undefined);image('');say('');run(false)}}>{u.tryMixed}</button> <small data-shipsite-example-credit>{u.creditMixed}</small></div>
  {f&&<fieldset><legend>{u.edit} {index!+1}</legend><div className="pair">{num('w')}{num('h')}{num('dx')}{num('dy')}</div><label><input type="checkbox" checked={group} onChange={e=>together(e.target.checked)}/>{u.all}</label><div className="actions">{p.frames.length>1&&<button onClick={()=>{update({frames:p.frames.filter((_,i)=>i!==index)});select(undefined)}}>{u.remove}</button>}<button onClick={()=>select(undefined)}>{u.close}</button></div></fieldset>}
  </div>
  <div className="preview" ref={area}><div className="actions"><strong>{done?u.result:u.example}</strong><button disabled={p.frames.length>=60} onClick={()=>{update({frames:[...p.frames,framesFor('triptych',unit)[0]]});edit(p.frames.length)}}>{u.add}</button></div>

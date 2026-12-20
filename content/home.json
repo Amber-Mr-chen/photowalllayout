@@ -19,159 +19,143 @@
     {
       "id": "measure",
       "title": "Measure the wall first",
-      "body": "Start with the wall dimensions in inches or centimeters. Use the same unit on the tape for every frame so a width from a product label doesn't slip into your plan in the wrong unit.",
+      "body": "Above a sofa, use the clear rectangle you want the frames to occupy. Measure from the highest cushion to the upper edge of that rectangle, leaving room for anyone sitting down. Use the same starting corner when you transfer the plan to the wall.",
       "steps": [
         {
-          "title": "Pick a reference corner",
-          "body": "Facing the wall, measure its full width and height. The top left corner is your starting point. Horizontal distances run to the right and vertical distances run down, even for a picture near the floor."
+          "title": "Set the usable width and height",
+          "body": "Choose inches or centimeters and enter the dimensions of the clear area. Leave switches and trim outside it. The planner doesn’t detect obstacles or existing holes."
         },
         {
-          "title": "Mark space to keep clear",
-          "body": "For a wall above a console, measure where the furniture starts and ends. Include a lamp that rises above it in the area you leave clear. A frame can fit the bare wall and still disappear behind a shade."
+          "title": "Choose a starting arrangement",
+          "body": "Pick the closest template before editing. Changing templates replaces the frames, so save your project first if you want to keep your changes."
         },
         {
-          "title": "Check the outer edges",
-          "body": "Measure each frame across the front, including the border, then from top to bottom. The size printed on a photo sleeve may describe just the picture. Lay a pair of matching prints in different frames side by side to spot the difference."
+          "title": "Measure the outside edges",
+          "body": "Select a frame in the drawing. Enter its full width and height, including the molding. A print size alone leaves out both the mat and the frame."
         }
       ]
     },
     {
       "id": "layout-example",
       "title": "Will three frames fit?",
-      "body": "Suppose you have a 64-inch stretch of clear wall above a bench. You want a landscape print between two portraits, with equal frame spacing and the whole row centered over the seat.",
+      "body": "Try the starting example above a sofa. The center frame measures 20 by 14 inches. A 12 by 16 inch frame sits on either side. Plan my wall checks them against a 64 by 36 inch space.",
       "steps": [
         {
-          "title": "Add the frame widths",
-          "body": "The portraits are each 12 inches wide and the landscape is 20 inches wide. Together they take up 44 inches. Count the spaces between neighbors separately so you can try a wider gap without measuring the pictures again."
+          "title": "Count the gaps",
+          "body": "The widths add up to 44 inches. Three frames have two spaces between them. At 3 inches each, those spaces bring the full span to 50 inches."
         },
         {
-          "title": "Allow for both gaps",
-          "body": "Try a 3-inch gap on either side of the middle picture. The two gaps add 6 inches, bringing the row to 50 inches. Subtract that span from the available width and divide the remainder equally: each end gets 7 inches."
+          "title": "Check both ends",
+          "body": "Subtract 50 from 64 to get 14 inches of spare wall. Centering the row leaves 7 inches at each end."
         },
         {
-          "title": "Find each starting edge",
-          "body": "From the left end of the clear stretch, the frames start at 7, 22 and 45 inches. The last portrait ends at 57. If the bench sits off center on a longer wall, add the distance from the wall corner to the start of the stretch to each reading."
-        },
-        {
-          "title": "Test a wider replacement",
-          "body": "Swap in a landscape that's 8 inches wider. To keep the gaps and the center of the row in place, each portrait has to move outward by 4 inches. Check both ends before you buy the larger frame."
+          "title": "Compare a wider gap",
+          "body": "Pin the plan for comparison and change the gap to 4 inches. The row now spans 52 inches, leaving 6 inches per side. Use Reset example to start over."
         }
       ]
     },
     {
       "id": "templates",
       "title": "Compare layout templates",
-      "body": "Try the same frame sizes in different arrangements. Moving a group together preserves the spaces you've already worked out, and centering the group leaves the actual frames at their measured sizes.",
+      "body": "Start with the arrangement that best matches your collection. Add frame inserts another frame you can resize. Select an unwanted frame to remove it. A plan can hold up to 60 frames.",
       "items": [
         {
-          "title": "A row above furniture",
-          "body": "Line up the bottom edges to echo a shelf underneath. With mixed sizes, the skyline changes above the pictures while the strip of wall below stays even."
+          "title": "Three across",
+          "body": "Use the wide center position for a landscape print. Compare the side margins before shifting the row toward a piece of furniture."
         },
         {
-          "title": "A narrow column",
-          "body": "For the strip beside a doorway, start with the widest piece. Stack the others around its center line to see whether the smallest print looks isolated at the top."
+          "title": "Grid",
+          "body": "Six equal squares make it easy to see how the horizontal spacing relates to the space between rows."
         },
         {
-          "title": "A grid of four",
-          "body": "Compare the inner corners where the four frames meet. If one corner sticks into the central cross of empty space, try moving that picture to the outside of a staggered arrangement."
+          "title": "Mixed sizes",
+          "body": "Start with five different proportions. Check the tallest frame in each row before tightening the space between them."
         },
         {
-          "title": "A staggered cluster",
-          "body": "Pair a tall portrait with two smaller pieces beside it. Add the smaller heights and the gap between them to see how closely the pair matches the tall side."
+          "title": "Stairs",
+          "body": "Use the stepped arrangement as a starting point. Measure the rise along your own stairs and adjust each frame to clear the rail."
         }
       ]
     },
     {
       "id": "fit",
-      "title": "When the layout fails",
-      "body": "The planner flags conflicts before you can export a valid plan. Start with the affected frame numbers in the wall preview to decide which measurement or position to change.",
+      "title": "What to change when a plan doesn’t fit",
+      "body": "A warning means the current measurements don’t produce a usable spacing plan. Look at the numbered frames before changing the wall size. Increasing the number on screen only helps if that space really exists.",
       "items": [
         {
           "title": "Outside the wall",
-          "body": "If the right edge runs over, check the empty space on the left. When the overrun is larger than that space, shifting the entire row won't solve it."
+          "body": "Check the span against the usable width. If the width fits, check the height and any shifts you entered. A negative horizontal shift moves a frame left, and a negative vertical shift moves it up."
         },
         {
           "title": "Overlapping frames",
-          "body": "Check the orientation of a rectangular picture first. Turning it sideways trades height for width, so a row that clears the one above can now run into its neighbor."
+          "body": "Select one of the frames and bring its shifts back toward zero. Leave Move together off for this correction. Moving the entire group keeps the overlap."
         },
         {
-          "title": "Too little space",
-          "body": "A visible sliver of wall can still fall short of your chosen gap. Compare the narrowest edge-to-edge distance with your target rather than judging the distance between picture centers."
-        },
-        {
-          "title": "Blocked area",
-          "body": "If a corner crosses an obstacle, look for room directly above or below it. Moving just the end picture may save an arrangement that can't shift sideways as a group."
+          "title": "Missing measurements",
+          "body": "Enter positive dimensions for every frame and the wall. A zero gap lets neighboring edges touch. For a visible strip of wall between them, use a positive gap."
         }
       ]
     },
     {
       "id": "export-limits",
-      "title": "Which plan to take",
-      "body": "Match the number on each drawing to a small paper label on the back of the corresponding frame. That way two similar black frames won't trade places between the living room floor and the wall.",
+      "title": "Take the spacing plan to the wall",
+      "body": "Open the frame edges below the drawing. Each row gives the distance from the wall’s left edge and top edge to the matching frame’s upper left corner. Always measure from those same two edges instead of adding each gap to the previous mark.",
       "items": [
         {
-          "title": "For a second opinion",
-          "body": "Send the image download to someone viewing it on a phone. Keep the vector drawing for a close look at a crowded corner, where you can enlarge the labels without blurring them."
+          "title": "Download SVG or PNG",
+          "body": "Choose SVG for a drawing that stays sharp when enlarged. Choose PNG for an image you can open on a phone. Keep the editable project separately."
         },
         {
-          "title": "For a tape measure",
-          "body": "The printable dimension sheet puts the frame outlines in context with corner positions, margins on all four sides and clear gaps between neighbors. Read the figures rather than measuring the paper."
-        },
-        {
-          "title": "For marking hanging points",
-          "body": "The paid printable guide adds positions for the hardware behind each picture and a checklist for marking the wall. See [hanging guide pricing](/pricing/) when you're ready to transfer the layout."
+          "title": "Print plan",
+          "body": "Use the numbered drawing and dimensions as a reference. A printer can shrink the page to fit its margins, so use the written measurements rather than measuring the paper."
         }
       ]
     },
     {
       "id": "hardware",
-      "title": "Check a hanger position",
-      "body": "A frame corner and the hook supporting it rarely sit in the same place. Here's how to check the arithmetic for a frame with a pair of fixed hangers.",
-      "steps": [
+      "title": "Measure before marking a nail position",
+      "body": "The plan locates frame edges. Turn each frame over and check the hardware before making a hole. Even frames with identical outside dimensions can have different hanging points.",
+      "items": [
         {
-          "title": "Keep left and right straight",
-          "body": "Mark the left side while looking at the front of the picture. When you turn it over, measure across from that marked side to each support point. Measure down from the top separately for each one."
+          "title": "One fixed hanger",
+          "body": "Measure from the top edge to the loaded contact point and from the left edge to its center. Add those distances to the frame’s top and left positions respectively."
         },
         {
-          "title": "Add the distances",
-          "body": "Suppose the frame starts 40 cm across and 25 cm down. The hangers sit 3 cm and 27 cm from the marked side, both 5 cm below the top. The wall marks belong at 43 cm and 67 cm across, both 30 cm down."
-        },
-        {
-          "title": "Cross-check the pair",
-          "body": "The distance between those marks should match the 24 cm separation on the frame itself. On a wall 240 cm high, you can also check each mark from below: it should sit 210 cm above the floor."
+          "title": "Two fixed hangers",
+          "body": "Measure each point separately and check the distance between them. Mark both on tape, then hold the frame against the marks to check the height and level."
         }
       ]
     },
     {
       "id": "return",
-      "title": "Try your own frames",
-      "body": "[Plan my wall](#planner)"
+      "title": "Check the arrangement at full size",
+      "body": "Cut paper outlines to the outside dimensions, number them to match the drawing and tape them in place. Step back to check the balance above your furniture. If a switch falls behind an outline, adjust the position in the planner and check the new measurements before drilling."
     }
   ],
   "faq": [
     {
       "question": "Can I use a photo of my room?",
-      "answer": "Yes. A temporary photo overlay helps you judge how the arrangement looks alongside furniture. It can't measure the room for you. A picture taken from one side can make the far end look smaller than it is."
+      "answer": "Yes. Open More options and choose a JPEG, PNG or WebP. Adjust its scale, position and opacity to line it up behind the drawing. The photo is a visual reference. The measurements you enter set the scale."
     },
     {
       "question": "How do I come back after measuring again?",
-      "answer": "Save a draft in your browser and reopen it to compare versions with the same frame numbers. Save a separate project file before switching devices or clearing browser data. Signing in won't restore a lost local drawing. See [how your data is handled](/privacy/)."
+      "answer": "Save project downloads a JSON file. Under More options, choose Open project and select that file. Reattach the room photo separately because it isn’t stored in the project."
     },
     {
-      "question": "Will the guide work with picture wire?",
-      "answer": "No. Wire can sag under the picture's weight, so measuring the loose wire on a table won't establish a reliable support position. Use the spacing plan for the arrangement and check the wire separately on the actual frame."
+      "question": "Will the plan work with picture wire?",
+      "answer": "Use it for the frame outline. Pull the wire taut in the hanging position to measure the actual drop. A loose wire can give a very different reading."
     },
     {
       "question": "What changes if I turn a frame upright?",
-      "answer": "Confirm the hanger measurements again after a rotation, a change in frame dimensions or a hardware swap. A simple move keeps the hardware in place on the frame and recalculates its wall positions. Set aside outdated printouts before marking anything."
+      "answer": "Swap its outer width and height in the editor. Check the fit again and measure the hardware on the new top edge."
     },
     {
       "question": "Does the plan tell me which fasteners to use?",
-      "answer": "No. The drawing doesn't assess the wall material or how much weight it can support. Check the hardware instructions for your surface and picture weight before making holes."
+      "answer": "No. Check the weight of the framed work, the wall material and the fastener manufacturer’s load rating before choosing hardware."
     },
     {
       "question": "What if a distance looks wrong?",
-      "answer": "[Report the measurement](/contact/) with the frame number, unit, dimensions you entered and the value you expected alongside the one shown. Include the version if you're comparing the screen with an earlier printout."
+      "answer": "Check your units and starting corner first. If the figures still disagree, use the contact form to send the frame number, wall dimensions, gap and the reading you expected."
     }
   ],
   "schema": {
@@ -211,7 +195,7 @@
             "name": "Can I use a photo of my room?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. A temporary photo overlay helps you judge how the arrangement looks alongside furniture. It can't measure the room for you."
+              "text": "Yes. Open More options and choose a JPEG, PNG or WebP. Adjust its scale, position and opacity to line it up behind the drawing. The photo is a visual reference. The measurements you enter set the scale."
             }
           },
           {
@@ -219,15 +203,15 @@
             "name": "How do I come back after measuring again?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Save a draft in your browser and reopen it to compare versions with the same frame numbers. Save a separate project file before switching devices or clearing browser data."
+              "text": "Save project downloads a JSON file. Under More options, choose Open project and select that file. Reattach the room photo separately because it isn’t stored in the project."
             }
           },
           {
             "@type": "Question",
-            "name": "Will the guide work with picture wire?",
+            "name": "Will the plan work with picture wire?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Wire can sag under the picture's weight, so measuring the loose wire on a table won't establish a reliable support position."
+              "text": "Use it for the frame outline. Pull the wire taut in the hanging position to measure the actual drop. A loose wire can give a very different reading."
             }
           },
           {
@@ -235,7 +219,7 @@
             "name": "What changes if I turn a frame upright?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Confirm the hanger measurements again after a rotation, a change in frame dimensions or a hardware swap."
+              "text": "Swap its outer width and height in the editor. Check the fit again and measure the hardware on the new top edge."
             }
           },
           {
@@ -243,7 +227,7 @@
             "name": "Does the plan tell me which fasteners to use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The drawing doesn't assess the wall material or how much weight it can support."
+              "text": "No. Check the weight of the framed work, the wall material and the fastener manufacturer’s load rating before choosing hardware."
             }
           },
           {
@@ -251,7 +235,7 @@
             "name": "What if a distance looks wrong?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Report the measurement with the frame number, unit, dimensions you entered and the value you expected alongside the one shown."
+              "text": "Check your units and starting corner first. If the figures still disagree, use the contact form to send the frame number, wall dimensions, gap and the reading you expected."
             }
           }
         ]
