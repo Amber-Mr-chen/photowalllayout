@@ -2,6 +2,10 @@ const reply=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Contro
 const id=()=>crypto.randomUUID().replaceAll('-','').slice(0,16)
 export async function api(request,env){
  const url=new URL(request.url), route=url.pathname, headers=request.headers
+ // This free-first build has no session provider, even if credentials are staged.
+ if(route==='/api/auth/config')return request.method==='GET'
+  ?reply({sign_in_ready:false,ready:false,reason:'free_first'})
+  :reply({error:'method'},405)
  if(route==='/api/pay/status')return reply({keysBound:false,ready:false,mode:'setup',products:[],project:env.SHIPSITE_PROJECT_ID})
  if(route==='/api/pay/plan')return reply({signedIn:false,plan:'free',plans:[]})
  if(['/api/pay/checkout','/api/pay/portal','/api/pay/return'].includes(route))return Response.redirect(url.origin+'/pricing/',303)

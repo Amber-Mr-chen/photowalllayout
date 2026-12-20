@@ -1,7 +1,7 @@
 {
-  "title": "Free Gallery Wall Planner to Scale | PhotoWallLayout",
+  "title": "Free Gallery Wall Planner to Scale | FrameMap",
   "description": "Plan a gallery wall with mixed frame sizes, compare spacing and download a numbered dimension plan for free. Add a printable hanging guide for one wall.",
-  "brandName": "PhotoWallLayout",
+  "brandName": "FrameMap",
   "domain": "photowalllayout.shipsite-preview.dev",
   "language": "en",
   "locales": [],
@@ -9,7 +9,7 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Free Gallery Wall Planner to Scale | PhotoWallLayout",
+      "title": "Free Gallery Wall Planner to Scale | FrameMap",
       "description": "Use this free gallery wall planner to fit mixed frame sizes above your sofa. Compare layouts to scale and download a numbered spacing plan without signing up.",
       "index": true,
       "canonical": "/",
@@ -47,7 +47,7 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "Gallery Wall Planner Pricing | PhotoWallLayout",
+      "title": "Gallery Wall Planner Pricing | FrameMap",
       "description": "Gallery wall planner pricing for a free spacing plan or a $6 One-Wall Hanging Guide. Compare downloads and see how revised layouts count.",
       "index": true,
       "canonical": "/pricing/",
@@ -76,8 +76,8 @@
     {
       "path": "/about/",
       "contentKey": "about",
-      "title": "About PhotoWallLayout | How the Gallery Wall Planner Works",
-      "description": "Find out how PhotoWallLayout turns your frame measurements into a wall preview, what to check in person and who runs the site.",
+      "title": "About FrameMap | How the Gallery Wall Planner Works",
+      "description": "Find out how FrameMap turns your frame measurements into a wall preview, what to check in person and who runs the site.",
       "index": false,
       "canonical": "/about/",
       "navLabel": "About",
@@ -104,8 +104,8 @@
     {
       "path": "/contact/",
       "contentKey": "contact",
-      "title": "Contact PhotoWallLayout | Layout and Purchase Help",
-      "description": "Use the PhotoWallLayout contact form to report a measurement error, ask about a purchase, suggest a feature or request deletion of personal data.",
+      "title": "Contact FrameMap | Layout and Purchase Help",
+      "description": "Use the FrameMap contact form to report a measurement error, ask about a purchase, suggest a feature or request deletion of personal data.",
       "index": false,
       "canonical": "/contact/",
       "navLabel": "Contact",
@@ -132,8 +132,8 @@
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "PhotoWallLayout Privacy Policy",
-      "description": "Read how PhotoWallLayout uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
+      "title": "FrameMap Privacy Policy",
+      "description": "Read how FrameMap uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -160,8 +160,8 @@
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "PhotoWallLayout Terms of Service",
-      "description": "Read the PhotoWallLayout terms for using the planner, buying a hanging guide and checking measurements before installation.",
+      "title": "FrameMap Terms of Service",
+      "description": "Read the FrameMap terms for using the planner, buying a hanging guide and checking measurements before installation.",
       "index": false,
       "canonical": "/terms/",
       "navLabel": "Terms",
@@ -188,8 +188,8 @@
     {
       "path": "/refunds/",
       "contentKey": "refunds",
-      "title": "PhotoWallLayout Refund Policy and Cancellations",
-      "description": "Check whether the One-Wall Hanging Guide renews, when to ask for a refund and what happens if PhotoWallLayout can’t deliver your guide.",
+      "title": "FrameMap Refund Policy and Cancellations",
+      "description": "Check whether the One-Wall Hanging Guide renews, when to ask for a refund and what happens if FrameMap can’t deliver your guide.",
       "index": false,
       "canonical": "/refunds/",
       "navLabel": "Refunds and cancellations",
@@ -216,11 +216,11 @@
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "PhotoWallLayout Cookie Policy and Browser Storage",
-      "description": "Understand how cookies and browser storage affect a planning session and what to save before clearing PhotoWallLayout site data.",
+      "title": "FrameMap Cookie Policy and Browser Storage",
+      "description": "Understand how cookies and browser storage affect a planning session and what to save before clearing FrameMap site data.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "PhotoWallLayout Cookie Policy and Browser Storage",
+      "navLabel": "FrameMap Cookie Policy and Browser Storage",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -243,11 +243,11 @@
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "PhotoWallLayout Refund Request | What to Send",
-      "description": "Find the order details to include in a PhotoWallLayout refund request for a duplicate payment, missing guide or incorrect hanger map.",
+      "title": "FrameMap Refund Request | What to Send",
+      "description": "Find the order details to include in a FrameMap refund request for a duplicate payment, missing guide or incorrect hanger map.",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "PhotoWallLayout Refund Request | What to Send",
+      "navLabel": "FrameMap Refund Request | What to Send",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -270,8 +270,11 @@
   ],
   "nav": [
     {
-      "label": "Gallery wall planner",
-      "href": "/"
+      "label": "Planner",
+      "href": "/#planner"
+    },
+    {"label":"My Projects","href":"/#projects"},
+    {"label":"Tools","href":"/#tools"
     },
     {
       "label": "Pricing",
@@ -897,7 +900,7 @@
       ]
     }
   ],
-  "footerNote": "PhotoWallLayout is independently run. Check measurements and wall conditions before making holes.",
+  "footerNote": "FrameMap is independently run. Check measurements and wall conditions before making holes.",
   "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",

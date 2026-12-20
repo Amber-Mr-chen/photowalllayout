@@ -1,8 +1,8 @@
 {
-  "title": "PhotoWallLayout Privacy Policy",
-  "description": "Read how PhotoWallLayout uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
-  "h1": "PhotoWallLayout Privacy Policy",
-  "heroText": "This policy covers information you share when you plan a wall, buy a hanging guide or write to the owner of PhotoWallLayout.",
+  "title": "FrameMap Privacy Policy",
+  "description": "Read how FrameMap uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
+  "h1": "FrameMap Privacy Policy",
+  "heroText": "This policy covers information you share when you plan a wall, buy a hanging guide or write to the owner of FrameMap.",
   "ctas": [],
   "sections": [
     {
@@ -58,7 +58,7 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "item": "https://site.example/"
       },
       {

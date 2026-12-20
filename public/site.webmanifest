@@ -1,6 +1,6 @@
 {
-  "name": "PhotoWallLayout",
-  "short_name": "PhotoWallLayout",
+  "name": "FrameMap",
+  "short_name": "FrameMap",
   "description": "Plan a gallery wall with mixed frame sizes, compare spacing and download a numbered dimension plan for free. Add a printable hanging guide for one wall.",
   "start_url": "/",
   "display": "browser",

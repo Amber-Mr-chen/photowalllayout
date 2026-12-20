@@ -1,7 +1,7 @@
 {
-  "title": "Contact PhotoWallLayout | Layout and Purchase Help",
-  "description": "Use the PhotoWallLayout contact form to report a measurement error, ask about a purchase, suggest a feature or request deletion of personal data.",
-  "h1": "Contact PhotoWallLayout",
+  "title": "Contact FrameMap | Layout and Purchase Help",
+  "description": "Use the FrameMap contact form to report a measurement error, ask about a purchase, suggest a feature or request deletion of personal data.",
+  "h1": "Contact FrameMap",
   "heroText": "Use this form to write to the site owner. Include a reply address you check regularly; there’s no fixed response time.",
   "ctas": [],
   "sections": [
@@ -41,7 +41,7 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "item": "https://site.example/"
       },
       {
