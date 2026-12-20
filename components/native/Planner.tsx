@@ -47,7 +47,6 @@ export default function Planner({u}:{u:UiStrings}){
  {num('ww')}{num('wh')}{num('gap')}</div>
  <label>{u.template}<select data-tool-input="template" value={p.template} onChange={e=>{select(undefined);update({template:e.target.value,frames:framesFor(e.target.value,unit)})}}>{(['triptych','grid','mixed','stairs'] as const).map(k=><option key={k} value={k}>{u[k]}</option>)}</select></label>
  <button className="ss-primary" data-jtbd-action="wall-plan" data-tool-run="wall-plan" data-run="wall-plan" onClick={()=>run(true)}>{u.plan}</button>
- <div className="actions"><button onClick={()=>{set(initial);select(undefined);image('');say('');run(false)}}>{u.reset}</button><button onClick={()=>download(new Blob([JSON.stringify(p)],{type:'application/json'}),'wall.json')}>{u.save}</button></div>
  <div className="sample"><button data-shipsite-example onClick={()=>{set({...initial,wallname:u.sofa,ww:84,wh:48,template:'mixed',frames:framesFor('mixed','in')});select(undefined);image('');say('');run(false)}}>{u.tryMixed}</button> <small data-shipsite-example-credit>{u.creditMixed}</small></div>
  {f&&<fieldset><legend>{u.edit} {index!+1}</legend><div className="pair">{num('w')}{num('h')}{num('dx')}{num('dy')}</div><label><input type="checkbox" checked={group} onChange={e=>together(e.target.checked)}/>{u.all}</label><div className="actions">{p.frames.length>1&&<button onClick={()=>{update({frames:p.frames.filter((_,i)=>i!==index)});select(undefined)}}>{u.remove}</button>}<button onClick={()=>select(undefined)}>{u.close}</button></div></fieldset>}
  </div>
@@ -58,7 +57,9 @@ export default function Planner({u}:{u:UiStrings}){
  </div>}
  {pinned&&<figure><figcaption>{u.before}: {arrange(pinned).span} {pinned.walls}</figcaption><Drawing p={pinned} done/></figure>}
  </div>
- <details className="options"><summary>{u.more}</summary><label>{u.wallname}<input data-tool-input="wallname" value={p.wallname} onChange={e=>update({wallname:e.target.value})}/></label>
+ <details className="options"><summary>{u.more}</summary>
+ <div className="actions"><button onClick={()=>{set(initial);select(undefined);image('');say('');run(false)}}>{u.reset}</button><button onClick={()=>download(new Blob([JSON.stringify(p)],{type:'application/json'}),'wall.json')}>{u.save}</button></div>
+ <label>{u.wallname}<input data-tool-input="wallname" value={p.wallname} onChange={e=>update({wallname:e.target.value})}/></label>
  <input type="file" hidden ref={draft} accept=".json" onChange={async e=>{const a=e.target.files?.[0];e.target.value='';if(a)try{set(readProject(await a.text()));image('');select(undefined);run(true);say('')}catch{say(u.badFile)}}}/><button onClick={()=>draft.current?.click()}>{u.open}</button>
  <div className="photo" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();loadPhoto(e.dataTransfer.files[0])}}><input type="file" hidden ref={file} data-tool-input="wallphoto" accept="image/jpeg,image/png,image/webp" onChange={e=>{loadPhoto(e.target.files?.[0]);e.target.value=''}}/><button onClick={()=>file.current?.click()}>{photo?u.change:u.choose}</button> {u.photoHint}{photo&&<button onClick={()=>image('')}>{u.removePhoto}</button>}</div><div className="pair">{num('opacity')}{num('pscale')}{num('px')}{num('py')}</div></details>
  {msg&&<p role="alert">{msg}</p>}
