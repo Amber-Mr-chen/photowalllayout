@@ -1,5 +1,5 @@
 {
-  "title": "Gallery Wall Planner Pricing | PhotoWallLayout",
+  "title": "Gallery Wall Planner Pricing | FrameMap",
   "description": "Compare the free gallery wall planner with the planned One-Wall Hanging Guide. See what you can download now without an account.",
   "h1": "Gallery Wall Planner Pricing",
   "heroText": "Choose a plan for trying out arrangements or for marking the wall with your frames in hand.",
@@ -98,7 +98,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "PhotoWallLayout",
+            "name": "FrameMap",
             "item": "https://site.example/"
           },
           {

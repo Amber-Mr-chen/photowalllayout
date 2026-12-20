@@ -1,5 +1,5 @@
 {
-  "title": "Free Gallery Wall Planner to Scale | PhotoWallLayout",
+  "title": "Free Gallery Wall Planner to Scale | FrameMap",
   "description": "Use this free gallery wall planner to fit mixed frame sizes above your sofa. Compare layouts to scale and download a numbered spacing plan without signing up.",
   "h1": "Free Gallery Wall Planner",
   "heroText": "See which frames fit before you mark the wall. This free gallery wall planner draws your arrangement to scale and gives you a numbered spacing plan to download without signing in.",
@@ -186,12 +186,12 @@
       {
         "@type": "Organization",
         "@id": "https://site.example/#owner",
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "url": "https://site.example/"
       },
       {
         "@type": "WebSite",
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "url": "https://site.example/",
         "publisher": {
           "@id": "https://site.example/#owner"
@@ -199,7 +199,7 @@
       },
       {
         "@type": "SoftwareApplication",
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "url": "https://site.example/",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web browser",

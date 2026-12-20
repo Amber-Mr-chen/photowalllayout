@@ -1,8 +1,8 @@
 {
-  "title": "About PhotoWallLayout | How the Gallery Wall Planner Works",
-  "description": "Find out how PhotoWallLayout turns your frame measurements into a wall preview, what to check in person and who runs the site.",
-  "h1": "About PhotoWallLayout",
-  "heroText": "PhotoWallLayout is for people arranging framed photos and art who want to see how mixed sizes fit together before making holes in a wall.",
+  "title": "About FrameMap | How the Gallery Wall Planner Works",
+  "description": "Find out how FrameMap turns your frame measurements into a wall preview, what to check in person and who runs the site.",
+  "h1": "About FrameMap",
+  "heroText": "FrameMap is for people arranging framed photos and art who want to see how mixed sizes fit together before making holes in a wall.",
   "ctas": [],
   "sections": [
     {
@@ -27,8 +27,8 @@
     },
     {
       "id": "ownership",
-      "title": "Who runs PhotoWallLayout",
-      "body": "PhotoWallLayout is an independent site run by its owner. You can [write to the owner](/contact/) about a layout or suggest a change to the planner."
+      "title": "Who runs FrameMap",
+      "body": "FrameMap is an independent site run by its owner. You can [write to the owner](/contact/) about a layout or suggest a change to the planner."
     }
   ],
   "schema": {
@@ -38,7 +38,7 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "item": "https://site.example/"
       },
       {
