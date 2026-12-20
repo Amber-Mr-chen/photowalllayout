@@ -1,0 +1,16 @@
+{
+  "name": "PhotoWallLayout",
+  "short_name": "PhotoWallLayout",
+  "description": "Plan a gallery wall with mixed frame sizes, compare spacing and download a numbered dimension plan for free. Add a printable hanging guide for one wall.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#e4db52",
+  "theme_color": "#e4db52",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

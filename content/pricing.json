@@ -1,0 +1,143 @@
+{
+  "title": "Gallery Wall Planner Pricing | PhotoWallLayout",
+  "description": "Compare the free gallery wall planner with the planned One-Wall Hanging Guide. See what you can download now without an account.",
+  "h1": "Gallery Wall Planner Pricing",
+  "heroText": "Choose a plan for trying out arrangements or for marking the wall with your frames in hand.",
+  "ctas": [
+    {
+      "label": "Plan my wall free",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "What you can use today",
+      "body": "The planner is free. The hanging guide is planned but unavailable for purchase.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Compare layouts and save a numbered drawing as SVG or PNG. Print dimensions for each frame or save an editable JSON project."
+        },
+        {
+          "title": "One-Wall Hanging Guide",
+          "body": "Proposed price: $6 once for one wall, with 30 guide versions, no expiry and no automatic renewal. The guide would use measured hardware offsets to locate fixed hangers."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Compare plans",
+      "body": "The Free column describes today’s tools. The guide column shows planned features only.",
+      "table": {
+        "caption": "What's included",
+        "columns": [
+          "Feature",
+          "Free",
+          "One-Wall Hanging Guide"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Sign-in",
+              "Not required",
+              "Google for purchase"
+            ]
+          },
+          {
+            "cells": [
+              "Downloads",
+              "Vector drawing, image and printable dimensions",
+              "Everything in Free plus a printable hanger map and checklist"
+            ]
+          },
+          {
+            "cells": [
+              "Fixed hangers per frame",
+              "Not calculated",
+              "1 or 2"
+            ]
+          },
+          {
+            "cells": [
+              "Revised positions",
+              "Frame edges",
+              "Frame edges and changed hanging points"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing and refunds",
+      "body": "You don’t need a card to use the planner."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I revise a free plan after printing?",
+      "answer": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
+    },
+    {
+      "question": "Would changing the gap use a guide version?",
+      "answer": "Changing the gap in the free planner costs nothing. Under the proposed terms, only a successfully generated guide with new installation measurements would count. Identical reprints would not."
+    },
+    {
+      "question": "Where can I ask about a charge?",
+      "answer": "Use the [contact form](/contact/) with your order reference, not your card details. See the [refund policy](/refunds/) for the seven-day request window."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "PhotoWallLayout",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I revise a free plan after printing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Would changing the gap use a guide version?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Changing the gap in the free planner costs nothing. Under the proposed terms, only a successfully generated guide with new installation measurements would count. Identical reprints would not."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I ask about a charge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the contact form with your order reference, not your card details. See the refund policy for the seven-day request window."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
