@@ -1,16 +1,16 @@
 'use client'
 import {useEffect,useState} from 'react'
 import {allowMeasurement,privacySignal} from '@/lib/shipsite-events'
+import {clearAnalytics} from '@/lib/clear-analytics'
+import config from '@/lib/site-config.json'
 import AnalyticsTags from './AnalyticsTags'
 
-const key='wall-measurement-choice'
+const key='wall-measurement-v2'
+const session=String(config.runtimePrivacy.analytics)==='session'
 type Choice='ask'|'allow'|'decline'|'blocked'
 function restore():Choice {
  if(privacySignal()) return 'blocked'
  try {
-  // An opened or duplicated tab can inherit a copy of sessionStorage.
-  const nav=performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming|undefined
-  if(nav?.type!=='reload' && (window.opener || !document.referrer.startsWith(location.origin+'/'))) return 'ask'
   const saved=sessionStorage.getItem(key)
   if(saved==='allow'||saved==='decline') return saved
  }catch{}
@@ -18,29 +18,34 @@ function restore():Choice {
 }
 export default function MeasurementChoice(){
  const [choice,setChoice]=useState<Choice>('ask')
- function choose(value:Choice){
+ function choose(value:Choice,reload=false){
   const next=privacySignal()?'blocked':value
   allowMeasurement(next==='allow')
+  if(next!=='allow') clearAnalytics()
   try {
    if(next==='allow'||next==='decline') sessionStorage.setItem(key,next)
    else sessionStorage.removeItem(key)
   }catch{}
   setChoice(next)
+  if(reload) location.reload()
  }
  useEffect(()=>{
+  if(!session) return
   choose(restore())
-  function check(){if(privacySignal()) choose('blocked')}
+  function check(){if(privacySignal()) choose('blocked',restoreStored())}
+  function restoreStored(){try{return sessionStorage.getItem(key)==='allow'}catch{return false}}
   function resume(event:PageTransitionEvent){if(event.persisted) choose(restore())}
   window.addEventListener('pageshow',resume)
   window.addEventListener('focus',check)
   return ()=>{window.removeEventListener('pageshow',resume);window.removeEventListener('focus',check)}
  },[])
+ if(!session) return null
  return <aside aria-label="Analytics preferences" className="ss-container ss-cluster">
   {choice==='blocked'? 'Analytics off by browser preference.' : choice==='allow'? <>
-   <AnalyticsTags/> Session analytics on.
-   <button type="button" className="ss-secondary" onClick={()=>choose('decline')}>Withdraw consent</button>
+   <AnalyticsTags/> Session analytics on. Google Analytics 4 and Plausible are limited to public pages. Microsoft Clarity replay is paused.
+   <button type="button" className="ss-secondary" onClick={()=>choose('decline',true)}>Withdraw consent</button>
   </> : <>
-   {choice==='ask'?'Allow usage reports and Google Analytics cookies for this session?':'Session analytics off.'}
+   {choice==='decline'?'Session analytics off. ':''}Allow session usage reports and public page counts with Google Analytics 4 (cookies) and Plausible? Microsoft Clarity replay is paused. The planner works either way. <a href="/cookies/">Cookie details</a>
    <button type="button" className="ss-secondary" onClick={()=>choose('allow')}>Allow analytics</button>
    {choice==='ask'&&<button type="button" className="ss-secondary" onClick={()=>choose('decline')}>Decline analytics</button>}
   </>}
