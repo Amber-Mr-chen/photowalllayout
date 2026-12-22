@@ -35,10 +35,26 @@ async function run(phone=false){
  await p.evaluate(()=>{window.print=()=>{dispatchEvent(new Event('beforeprint'));window.printed=document.querySelector('.coords').open;dispatchEvent(new Event('afterprint'))}});await btn(2).click();assert(await p.evaluate(()=>window.printed));await btn(3).click();await fill('gap',4);assert.match(await out.innerText(),/52 in/);assert.match(await l('.preview figure').innerText(),/50 in/);await btn(3).click();await click('.coords summary');assert.equal(await l('tbody tr').first().locator('td').first().innerText(),'6 in');await click('.coords summary');ok('print and compare','6 in margins')
  await click(opts);await fill('wallname','Studio');for(const [k,n] of Object.entries({opacity:45,pscale:95,px:2,py:3}))await fill(k,n)
  const sample={name:'room.png',mimeType:'image/png',buffer:await sharp({create:{width:640,height:480,channels:3,background:'#bbbbaa'}}).png().toBuffer()};const choose=p.waitForEvent('filechooser');await l('.photo button').first().click();await (await choose).setFiles(sample);await photo.waitFor();assert.equal(await photo.getAttribute('opacity'),'0.45');await l('.photo button').last().click();await photo.waitFor({state:'detached'})
- const data=await download(l('.controls .actions button').nth(1),'JSON');assert.equal(JSON.parse(data).wallname,'Studio');await l('.controls .actions button').first().click();assert.equal(await out.count(),0);const open=p.waitForEvent('filechooser');await click('.options > button');await (await open).setFiles({name:'wall.json',mimeType:'application/json',buffer:data});await out.waitFor();assert.equal(await field('wallname').inputValue(),'Studio');await click(opts);ok('save reset reopen','Studio')
- await field('walls').selectOption('cm');assert.match(await out.innerText(),/132.08 cm/);await field('walls').selectOption('in');await fill('ww',90);await fill('wh',60);for(const [k,n] of Object.entries({mixed:5,grid:6,stairs:4,triptych:3})){await field('template').selectOption(k);assert.equal(await l('.wall .frame').count(),n)}
+ const data=await download(l('.options .actions button').nth(1),'JSON');assert.equal(JSON.parse(data).wallname,'Studio');await l('.options .actions button').first().click();assert.equal(await out.count(),0);const open=p.waitForEvent('filechooser');await click('.options > button');await (await open).setFiles({name:'wall.json',mimeType:'application/json',buffer:data});await out.waitFor();assert.equal(await field('wallname').inputValue(),'Studio');await click(opts);ok('save reset reopen','Studio')
+ await field('walls').selectOption('cm');assert.match(await out.innerText(),/132.08 cm/);await field('walls').selectOption('in');await fill('ww',90);await fill('wh',60);for(const [k,n] of Object.entries({mixed:5,grid:6,stairs:4,triptych:3})){
+  const rows=l('.sizeLine')
+  for(let i=await rows.count();i<n;i++)await click('[aria-label="Copy frame 1"]')
+  for(let i=await rows.count();i>n;i--)await click('[aria-label="Remove frame 1"]')
+  const sizes=()=>rows.locator('input').evaluateAll(inputs=>inputs.map(input=>input.value))
+  const before=await sizes()
+  await field('template').selectOption(k);assert.equal(await l('.wall .frame').count(),n)
+  assert.deepEqual(await sizes(),before)
+ }
  await click('.preview > .actions button');await l('fieldset input[type=checkbox]').check();for(const k of ['w','h','dx','dy'])await fill(k,k.length===1?10:1);await l('fieldset button').last().click();await l('.frame').first().press('Enter');assert.equal(await field('dx').inputValue(),'1');await l('fieldset button').first().click();assert.equal(await l('.frame').count(),3);await fill('ww',10);await go();await l('[data-tool-error]').waitFor();ok('units templates frame edits','group shift and fit warning');await width()
  await click('[data-shipsite-example]');assert.equal(await field('wallname').inputValue(),'Above the sofa');await click('[data-tool-run]');await out.waitFor();assert.equal(await field('ww').inputValue(),'84');ok('five-frame example','84 inch wall')
+ await p.getByText('Return to my draft',{exact:true}).click();assert.equal(await field('ww').inputValue(),'10')
+ await fill('ww',90);const second=l('[aria-label="Frame 2 width"]');await second.fill('');await go();await l('[aria-label="Frame 2 width"]:focus').waitFor();assert.ok(await second.evaluate(el=>document.activeElement===el))
+ await second.fill('13');await click('[aria-label="Copy frame 2"]');await second.fill('12');assert.equal(await l('[aria-label="Frame 3 width"]').inputValue(),'13')
+ await click('[aria-label="Remove frame 1"]');assert.equal(await second.inputValue(),'13')
+ await click('.batch summary');for(const [i,v] of ['5','7','57'].entries())await l('.batch input').nth(i).fill(v)
+ await click('.batch button');assert.equal(await l('.sizeLine').count(),60);assert.ok(await l('[aria-label="Copy frame 1"]').isDisabled());await width()
+ for(const id of ['projects','tools'])assert.deepEqual(await l('section#'+id).evaluate(el=>[getComputedStyle(el).paddingBlock,getComputedStyle(el.querySelector(':scope > h2')).marginBlock]),['12px','0px 8px'])
+ await click('[data-shipsite-example]');await go();await out.waitFor()
  }
  await p.waitForTimeout(400);await p.close()
 }
