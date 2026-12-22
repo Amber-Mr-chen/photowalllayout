@@ -48,7 +48,37 @@
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "Photos and project files are processed on your device. Usage reports do not include file names, photos, project names or measurements."
+    },
+    {
+      "id": "device-storage",
+      "title": "Necessary browser storage",
+      "body": "The planner uses browser storage for drafts and projects you save locally. Your analytics choice is kept in session storage for this tab. Closing the tab normally ends that session. Export your projects before clearing site data: clearing it can remove saved work but not downloaded files."
+    },
+    {
+      "id": "basic-counts",
+      "title": "Basic counts and session reports",
+      "body": "Basic counts can measure visits, tool starts, results and downloads without linking visits in aggregate mode. This site uses session mode instead: only Allow analytics enables usage reports to this site. Global Privacy Control and Do Not Track override consent."
+    },
+    {
+      "id": "optional-services",
+      "title": "Optional analytics on public pages",
+      "body": "With permission, selected public pages on the live site can send page views to Google Analytics 4 and Plausible. Google can set _ga and _ga_* cookies. Plausible counts views without analytics cookies. Both receive network information such as your IP address and browser type. These scripts stay off the planner, forms, private links and previews. Microsoft Clarity session replay is paused."
+    },
+    {
+      "id": "edge-performance",
+      "title": "Cloudflare performance",
+      "body": "Cloudflare delivers the site and processes network requests. Its separate edge performance script, when enabled by Cloudflare, can report page load timing and browser information to Cloudflare. It is distinct from optional session analytics and is not switched by this choice."
+    },
+    {
+      "id": "withdrawal",
+      "title": "Change your choice",
+      "body": "Choose Allow analytics later or select Withdraw consent at any time. Withdrawal stops reports, clears accessible site analytics cookies and browser storage entries (including legacy Clarity data) and reloads the page. To remove other cookies, use your browser settings."
+    },
+    {
+      "id": "report-retention",
+      "title": "Reports already sent",
+      "body": "Withdrawal does not erase earlier reports. Retention depends on the service and its settings; we cannot confirm a fixed period. [Contact the owner](/contact/) about access or deletion. Counts that cannot be tied to you cannot be individually removed."
     }
   ],
   "schema": {

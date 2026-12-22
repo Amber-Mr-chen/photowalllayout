@@ -3,54 +3,35 @@ import {useEffect} from 'react'
 import siteConfig from '@/lib/site-config.json'
 import {mayReport} from '@/lib/shipsite-events'
 
-type Tags = {ga4?:string; gtm?:string; clarity?:string; cloudflare?:string; plausible?:{domain:string;src:string}}
-
+// Mounted only after explicit session consent. Never give replay access to the DOM.
+const publicPages = new Set(['/about/','/pricing/','/terms/','/privacy/','/cookies/','/refund/','/refunds/'])
 export default function AnalyticsTags(){
  useEffect(()=>{
-  if(process.env.NEXT_PUBLIC_BUILD_ENV !== 'production' || !mayReport()) return
-  const {ga4,gtm,clarity,cloudflare,plausible}:Tags = siteConfig.analyticsTags
-  const w = window as Window & Record<string,any>
+  const {ga4,plausible}=siteConfig.analyticsTags
+  if(process.env.NEXT_PUBLIC_BUILD_ENV !== 'production' || !mayReport() ||
+     location.protocol!=="https:" || location.hostname!==plausible.domain || !publicPages.has(location.pathname) ||
+     location.href!==location.origin+location.pathname || document.referrer ||
+     document.querySelector('form,input,textarea,select,[contenteditable]')) return
+  const w=window as Window & Record<string,any>
   const scripts:HTMLScriptElement[]=[]
   function load(src:string, attrs:Record<string,string>={}){
    const script=document.createElement('script')
+   script.referrerPolicy='no-referrer'
    script.async=true
+   for(const [name,value] of Object.entries(attrs)) script.setAttribute(name,value)
    script.src=src
-   for(const [key,value] of Object.entries(attrs)) script.setAttribute(key,value)
    scripts.push(script)
-   document.head.appendChild(script)
+   document.head.append(script)
   }
-  if(ga4 || gtm) w.dataLayer=w.dataLayer || []
   if(ga4){
-   w['ga-disable-'+ga4]=false
+   w.dataLayer=w.dataLayer||[]
    w.gtag=function(){w.dataLayer.push(arguments)}
    w.gtag('js',new Date())
-   w.gtag('set',{client_storage:"none",cookie_expires:0,cookie_domain:"none",allow_google_signals:false,allow_ad_personalization_signals:false})
-   w.gtag('config',ga4)
-   load('https://www.googletagmanager.com/gtag/js?id='+ga4)
+   w.gtag('config',ga4,{page_location:location.origin+location.pathname,page_referrer:'',allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:0})
+   load(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`)
   }
-  if(clarity){
-   w.clarity=w.clarity || function(){(w.clarity.q=w.clarity.q || []).push(arguments)}
-   load('https://www.clarity.ms/tag/'+clarity)
-  }
-  if(gtm){
-   w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'})
-   load('https://www.googletagmanager.com/gtm.js?id='+gtm)
-  }
-  if(cloudflare) load('https://static.cloudflareinsights.com/beacon.min.js',{'data-cf-beacon':JSON.stringify({token:cloudflare})})
-  if(plausible?.domain && plausible.src) load(plausible.src,{'data-domain':plausible.domain})
-  return ()=>{
-   if(ga4) w['ga-disable-'+ga4]=true
-   if(clarity) w.clarity?.('stop')
-   scripts.forEach(script=>script.remove())
-   delete w.gtag
-   delete w.dataLayer
-   delete w.clarity
-   if(w.cookieStore && ga4){
-    for(const name of ['_ga','_ga_'+ga4.replace(/^G-/,'')]){
-     void w.cookieStore.delete(name).catch(()=>{})
-    }
-   }
-  }
+  load(plausible.src,{'data-domain':plausible.domain})
+  return ()=>{scripts.forEach(script=>script.remove())}
  },[])
  return null
 }
