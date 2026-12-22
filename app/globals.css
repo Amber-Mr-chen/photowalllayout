@@ -76,6 +76,11 @@ body footer.ss-footer,body footer.ss-footer :is(a,p,strong,small,li,span,h2,h3){
 body main :is(.reading p,.intro){max-width:72ch;margin-inline:auto}body .reading :is(.ss-faq,.ss-faq-item){border:none}body .reading .ss-faq-item{background:#eef5f3;margin-block:10px;padding-inline:18px;border-radius:10px}
 a.skip{position:absolute;left:5%;top:-120px;padding:12px;background:white;color:#112f2b;z-index:99}a.skip:focus{top:8px}
 .wallPrint{display:none}
+/* Keep the first action reachable on genuinely short phones without changing the tool flow. */
+@media screen and (max-width: 480px) and (max-height: 600px) {
+  #planner .planner { padding-top: 8px; }
+  #planner .controls { row-gap: 6px; }
+}
 @media print {
  body:has(.wallPrint) :has(.wallPrint){display:contents}
  body:has(.wallPrint) :not(:has(.wallPrint),.wallPrint,.wallPrint *){display:none}
