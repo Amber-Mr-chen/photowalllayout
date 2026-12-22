@@ -2,10 +2,11 @@
 import {useEffect,useRef,useState} from 'react'
 import {initial,arrange,convert,framesFor,readProject,round,type Project,type Frame} from '@/lib/wall'
 import type {UiStrings} from '@/lib/ui-strings'
+import {plannerSuccess} from '../AnalyticsTags'
 import {track,mayReport} from '@/lib/shipsite-events'
 import {Print} from './Prints'
 
-function download(blob:Blob,name:string){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();if(mayReport())track("export",{format:name.slice(5)});setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+function download(blob:Blob,name:string){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();if(name==='wall.svg'||name==='wall.png')plannerSuccess('export_success');if(mayReport())track("export",{format:name.slice(5)});setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
 function Drawing({p,photo='',done=false,edit}:{p:Project;photo?:string;done?:boolean;edit?:(i:number)=>void}){
  const r=arrange(p),size=Math.min(p.ww,p.wh)/24
  if(r.invalid)return null
@@ -50,6 +51,7 @@ export default function Planner({u}:{u:UiStrings}){
  <button className="ss-primary" data-jtbd-action="wall-plan" data-tool-run="wall-plan" data-run="wall-plan" onClick={()=>{
   if(mayReport()) track('task_start',{tool:'wall-plan'})
   run(true)
+  if(r.ok) plannerSuccess('layout_generated')
   if(mayReport()) track(r.ok?'task_complete':'task_error',{tool:'wall-plan'})
  }}>{u.plan}</button>
  <div className="sample"><button data-shipsite-example onClick={()=>{set({...initial,wallname:u.sofa,ww:84,wh:48,template:'mixed',frames:framesFor('mixed','in')});select(undefined);image('');say('');run(false)}}>{u.tryMixed}</button> <small data-shipsite-example-credit>{u.creditMixed}</small></div>

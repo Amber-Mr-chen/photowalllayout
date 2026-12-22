@@ -1,37 +1,43 @@
 'use client'
 import {useEffect} from 'react'
+import {usePathname} from 'next/navigation'
 import siteConfig from '@/lib/site-config.json'
 import {mayReport} from '@/lib/shipsite-events'
 
-// Mounted only after explicit session consent. Never give replay access to the DOM.
-const publicPages = new Set(['/about/','/pricing/','/terms/','/privacy/','/cookies/','/refund/','/refunds/'])
+// No vendor JavaScript, automatic events, DOM access or forwarding from the native funnel.
+const paths = ['/','/pricing/','/about/','/terms/','/privacy/','/cookies/','/refund/','/refunds/']
+const {ga4,plausible}=siteConfig.analyticsTags
+let viewed=''
+let client=''
+let session=''
+type Success='layout_generated'|'export_success'
+function send(success?:Success){
+ const path=paths.find(item=>item===location.pathname)
+ if(process.env.NEXT_PUBLIC_BUILD_ENV!=='production'||!mayReport()||
+    location.origin!==`https://${plausible.domain}`||!path||
+    (success&&path!=='/')) return
+ if(viewed!==path){
+  viewed=path
+  report(path,'page_view')
+ }
+ if(success==='layout_generated'||success==='export_success')report(path,success)
+}
+function report(path:string,name:Success|'page_view'){
+ const url=`https://${plausible.domain}${path}`
+ const options:RequestInit={method:'POST',mode:'cors',credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',keepalive:true}
+ // Only a fixed URL and event name, never the native props or its session ID.
+ void fetch(new URL('/api/event',plausible.src),{...options,body:JSON.stringify({domain:plausible.domain,url,name:name==='page_view'?'pageview':name,referrer:null})}).catch(()=>{})
+ if(!ga4)return
+ if(!client){
+  session=String(Math.floor(Date.now()/1000))
+  client=crypto.getRandomValues(new Uint32Array(1))[0]+'.'+session
+ }
+ const params=new URLSearchParams({v:'2',tid:ga4,cid:client,sid:session,en:name,dl:url,dt:path==='/'?'Planner':path.split('/')[1],npa:'1'})
+ void fetch('https://www.google-analytics.com/g/collect?'+params,options).catch(()=>{})
+}
+export function plannerSuccess(name:Success){send(name)}
 export default function AnalyticsTags(){
- useEffect(()=>{
-  const {ga4,plausible}=siteConfig.analyticsTags
-  if(process.env.NEXT_PUBLIC_BUILD_ENV !== 'production' || !mayReport() ||
-     location.protocol!=="https:" || location.hostname!==plausible.domain || !publicPages.has(location.pathname) ||
-     location.href!==location.origin+location.pathname || document.referrer ||
-     document.querySelector('form,input,textarea,select,[contenteditable]')) return
-  const w=window as Window & Record<string,any>
-  const scripts:HTMLScriptElement[]=[]
-  function load(src:string, attrs:Record<string,string>={}){
-   const script=document.createElement('script')
-   script.referrerPolicy='no-referrer'
-   script.async=true
-   for(const [name,value] of Object.entries(attrs)) script.setAttribute(name,value)
-   script.src=src
-   scripts.push(script)
-   document.head.append(script)
-  }
-  if(ga4){
-   w.dataLayer=w.dataLayer||[]
-   w.gtag=function(){w.dataLayer.push(arguments)}
-   w.gtag('js',new Date())
-   w.gtag('config',ga4,{page_location:location.origin+location.pathname,page_referrer:'',allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:0})
-   load(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`)
-  }
-  load(plausible.src,{'data-domain':plausible.domain})
-  return ()=>{scripts.forEach(script=>script.remove())}
- },[])
+ const pathname=usePathname()
+ useEffect(()=>{send()},[pathname])
  return null
 }

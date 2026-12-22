@@ -10,6 +10,8 @@ const session=String(config.runtimePrivacy.analytics)==='session'
 type Choice='ask'|'allow'|'decline'|'blocked'
 function restore():Choice {
  if(privacySignal()) return 'blocked'
+ // A newly opened tab inherits a copy of the opener's sessionStorage, not consent.
+ if(window.opener && (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming)?.type==='navigate') return 'ask'
  try {
   const saved=sessionStorage.getItem(key)
   if(saved==='allow'||saved==='decline') return saved
@@ -20,6 +22,7 @@ export default function MeasurementChoice(){
  const [choice,setChoice]=useState<Choice>('ask')
  function choose(value:Choice,reload=false){
   const next=privacySignal()?'blocked':value
+  if(config.analyticsTags.ga4) Reflect.set(window,'ga-disable-'+config.analyticsTags.ga4,next!=='allow')
   allowMeasurement(next==='allow')
   if(next!=='allow') clearAnalytics()
   try {
@@ -42,10 +45,10 @@ export default function MeasurementChoice(){
  if(!session) return null
  return <aside aria-label="Analytics preferences" className="ss-container ss-cluster">
   {choice==='blocked'? 'Analytics off by browser preference.' : choice==='allow'? <>
-   <AnalyticsTags/> Session analytics on. Google Analytics 4 and Plausible are limited to public pages. Microsoft Clarity replay is paused.
+   <AnalyticsTags/> Session analytics on. Google Analytics 4 and Plausible count public page views, layouts generated and image exports. Microsoft Clarity replay is paused.
    <button type="button" className="ss-secondary" onClick={()=>choose('decline',true)}>Withdraw consent</button>
   </> : <>
-   {choice==='decline'?'Session analytics off. ':''}Allow session usage reports and public page counts with Google Analytics 4 (cookies) and Plausible? Microsoft Clarity replay is paused. The planner works either way. <a href="/cookies/">Cookie details</a>
+   {choice==='decline'?'Session analytics off. ':''}Allow session reports and let Google Analytics 4 and Plausible count public page views, generated layouts and image exports? Microsoft Clarity replay is paused. The planner works either way. <a href="/cookies/">Cookie details</a>
    <button type="button" className="ss-secondary" onClick={()=>choose('allow')}>Allow analytics</button>
    {choice==='ask'&&<button type="button" className="ss-secondary" onClick={()=>choose('decline')}>Decline analytics</button>}
   </>}
