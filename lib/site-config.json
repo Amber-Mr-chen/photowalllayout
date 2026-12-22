@@ -899,6 +899,7 @@
   ],
   "footerNote": "PhotoWallLayout is independently run. Check measurements and wall conditions before making holes.",
   "attribution": false,
+  "contactEmail": "hello@framemap.online",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -907,7 +908,12 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-JRE2M6D8QD"
+    "ga4": "G-JRE2M6D8QD",
+    "clarity": "zwbfz34abm",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "framemap.online"
+    }
   },
   "googleSiteVerification": "zNXXEi8x8LK-Z59_CZjokszZNst-5qbBQrjqDsDEnZ0"
 }
