@@ -1,5 +1,5 @@
 'use client'
-import {useEffect,useRef,useState} from 'react'
+import {useRef,useState} from 'react'
 import {initial,arrange,convert,framesFor,readProject,round,type Project,type Frame} from '@/lib/wall'
 import type {UiStrings} from '@/lib/ui-strings'
 import {plannerSuccess} from '../AnalyticsTags'
@@ -18,6 +18,47 @@ function Drawing({p,photo='',done=false,edit}:{p:Project;photo?:string;done?:boo
  {r.boxes.map((b,i)=><g className="frame" fill="#112f2b" key={i} {...(edit?{role:'button',tabIndex:0,'aria-label':`${i+1}: ${b.w} × ${b.h} ${p.walls}`,onClick:()=>edit(i),onKeyDown:(e:React.KeyboardEvent)=>{if(['Enter',' '].includes(e.key)){e.preventDefault();edit(i)}}}:{})}><Print b={b} i={i}/>{done&&<g transform={`translate(${b.x+b.w/2} ${b.y+b.h/2})`}><circle r={size*.82}/><text fill="white" fontSize={size} fontFamily="sans-serif" textAnchor="middle" y={size*.35}>{i+1}</text></g>}</g>)}
  </svg>
 }
+type Layout=ReturnType<typeof arrange>
+
+function fitMessage(p:Project,r:Layout,problem?:string){
+ if(problem==='gap'||p.gap<0||!Number.isFinite(p.gap))return 'Enter a gap from 0 to 100,000.'
+ if(problem||r.invalid)return 'Enter wall and frame dimensions above 0 and up to 100,000.'
+ const messages:string[]=[]
+ if(r.overlap)messages.push('Frames overlap. Move them apart or increase the gap.')
+ if(r.outside){
+  const edges={left:r.left,right:r.right,top:r.upper,bottom:r.bottom}
+  const excess=Object.entries(edges).filter(([,space])=>space<0).map(([edge,space])=>`${edge} by ${round(-space)} ${p.walls}`)
+  messages.push(`Beyond the wall: ${excess.join(', ')}.`)
+  const width=round(r.span-p.ww),height=round(r.height-p.wh)
+  if(width>0)messages.push(`Layout is ${width} ${p.walls} wider than the wall.`)
+  if(height>0)messages.push(`Layout is ${height} ${p.walls} taller than the wall.`)
+  if(width<=0&&height<=0&&!r.overlap){
+   const moves=[['right',r.left],['left',r.right],['down',r.upper],['up',r.bottom]] as const
+   messages.push(`Move all frames ${moves.filter(([,space])=>space<0).map(([dir,space])=>`${dir} ${round(-space)} ${p.walls}`).join(' and ')}.`)
+  }
+ }
+ return messages.join(' ')
+}
+
+function PrintPlan({wall:{ww,wh,walls},layout}:{wall:Project;layout?:Layout}){
+ if(!layout)return <div className="wallPrint">Generate a valid layout before printing.</div>
+ return <div className="wallPrint">
+  <strong>Wall: {ww} × {wh} {walls} (width × height)</strong>
+  <p>From the wall’s top-left corner, measure right (X) and down (Y) to each frame’s top-left corner. Units: {walls==='in'?'inches':'centimeters'}.</p>
+  <p>These are frame edges, not drill points. Check your hanging hardware before drilling.</p>
+  <svg viewBox={`0 0 ${ww} ${wh}`} xmlns="http://www.w3.org/2000/svg">
+   <rect width={ww} height={wh} fill="none" stroke="black" vectorEffect="non-scaling-stroke"/>
+   {layout.boxes.map(({x,y,w,h},i)=><g key={i}>
+    <rect x={x} y={y} width={w} height={h} fill="none" stroke="black" vectorEffect="non-scaling-stroke"/>
+    <text x={x+w/2} y={y+h/2} textAnchor="middle" dominantBaseline="central" fontSize={Math.min(w/2,h/2,Math.max(ww,wh)/25)}>{i+1}</text>
+   </g>)}
+  </svg>
+  <table><thead><tr>{['Frame','X (left)','Y (top)','Outer width','Outer height'].map(label=><th key={label}>{label}</th>)}</tr></thead>
+   <tbody>{layout.boxes.map(({x,y,w,h},i)=><tr key={i}><th scope="row">{i+1}</th><td>{x}</td><td>{y}</td><td>{w}</td><td>{h}</td></tr>)}</tbody>
+  </table>
+ </div>
+}
+
 export default function Planner({u}:{u:UiStrings}){
  const [p,set]=useState(initial),[pinned,pin]=useState<Project>(),[index,select]=useState<number>(),[photo,image]=useState(''),[msg,say]=useState(''),[group,together]=useState(false),[ran,run]=useState(false)
  const [emptyOffset,clearOffset]=useState<string>()
@@ -33,13 +74,6 @@ export default function Planner({u}:{u:UiStrings}){
  function load(v:Project){replaceProject(v);image('');select(undefined);say('');run(true);remember(undefined);location.hash='planner';document.getElementById('planner')?.scrollIntoView()}
  function backup(v:Project){try{download(new Blob([JSON.stringify(readProject(JSON.stringify(v)))],{type:'application/json'}),'wall.json')}catch{say(u.invalid)}}
  const area=useRef<HTMLDivElement>(null),file=useRef<HTMLInputElement>(null),draft=useRef<HTMLInputElement>(null)
- useEffect(()=>{
- const table=area.current?.querySelector('details');let wasOpen=false
- function before(){if(table){wasOpen=table.open;table.open=true}}
- function after(){if(table)table.open=wasOpen}
- window.addEventListener('beforeprint',before);window.addEventListener('afterprint',after)
- return ()=>{window.removeEventListener('beforeprint',before);window.removeEventListener('afterprint',after)}
- })
  const problem=Object.keys(pending)[0]
  const r=arrange(p),done=ran&&r.ok&&!problem,f=index===undefined?undefined:p.frames[index],unit=p.walls
  function update(part:Partial<Project>){set({...p,...part});say('')}
@@ -131,7 +165,7 @@ export default function Planner({u}:{u:UiStrings}){
  <div className="preview" tabIndex={-1} ref={area}><div className="actions"><strong>{done?u.result:u.example}</strong><button disabled={p.frames.length>=60} onClick={()=>{insert(framesFor('triptych',unit)[0],1);edit(p.frames.length)}}>{u.add}</button></div>
  <Drawing p={p} photo={photo} done={done} edit={edit}/>
  {!ran?<span>{u.hint}</span>:<div data-tool-output="wall-plan" role="status" data-state={done?'success':'error'}>{done&&<strong>{u.span}: {m(r.span)} · {u.left}: {m(r.left)} · {u.right}: {m(r.right)}</strong>}
- {!done?<p role="alert" tabIndex={-1} data-tool-error="wall-plan">{!r.invalid&&<strong>{u.span}: {m(r.span)}. </strong>}{problem||r.invalid?u.invalid:r.overlap?u.overlap:u.outside}</p>:<><div className="actions"><button onClick={()=>exportWall(false)}>{u.svg}</button><button onClick={()=>exportWall(true)}>{u.png}</button><button onClick={()=>window.print()}>{u.print}</button><button onClick={()=>pin(pinned?undefined:p)}>{pinned?u.clear:u.compare}</button></div><details className="coords"><summary>{u.origin}</summary><div className="ss-scroll"><table><thead><tr>{[u.frame,u.left,u.top,u.w,u.h].map(a=><th key={a}>{a}</th>)}</tr></thead><tbody>{r.boxes.map((b,i)=><tr key={i}><th>{i+1}</th>{[b.x,b.y,b.w,b.h].map((n,j)=><td key={j}>{m(n)}</td>)}</tr>)}</tbody></table></div></details><a href="/contact/">Share feedback on this plan</a></>}
+ {!done?<p role="alert" tabIndex={-1} data-tool-error="wall-plan">{!problem&&!r.invalid&&<strong>{u.span}: {m(r.span)}. </strong>}{fitMessage(p,r,problem)}</p>:<><div className="actions"><button onClick={()=>exportWall(false)}>{u.svg}</button><button onClick={()=>exportWall(true)}>{u.png}</button><button onClick={()=>window.print()}>{u.print}</button><button onClick={()=>pin(pinned?undefined:p)}>{pinned?u.clear:u.compare}</button></div><details className="coords"><summary>{u.origin}</summary><div className="ss-scroll"><table><thead><tr>{[u.frame,u.left,u.top,u.w,u.h].map(a=><th key={a}>{a}</th>)}</tr></thead><tbody>{r.boxes.map((b,i)=><tr key={i}><th>{i+1}</th>{[b.x,b.y,b.w,b.h].map((n,j)=><td key={j}>{m(n)}</td>)}</tr>)}</tbody></table></div></details><a href="/contact/">Share feedback on this plan</a></>}
  </div>}
  {pinned&&<figure><figcaption>{u.before}: {arrange(pinned).span} {pinned.walls}</figcaption><Drawing p={pinned} done/></figure>}
  </div>
@@ -141,5 +175,5 @@ export default function Planner({u}:{u:UiStrings}){
  <input type="file" hidden ref={draft} accept=".json" onChange={async e=>{const a=e.target.files?.[0];e.target.value='';if(a)try{replaceProject(readProject(await a.text()));image('');select(undefined);run(true);say('')}catch{say(u.badFile)}}}/><button onClick={()=>draft.current?.click()}>{u.open}</button>
  <div className="photo" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();loadPhoto(e.dataTransfer.files[0])}}><input type="file" hidden ref={file} data-tool-input="wallphoto" accept="image/jpeg,image/png,image/webp" onChange={e=>{loadPhoto(e.target.files?.[0]);e.target.value=''}}/><button onClick={()=>file.current?.click()}>{photo?u.change:u.choose}</button> {u.photoHint}{photo&&<button onClick={()=>image('')}>{u.removePhoto}</button>}</div><div className="pair">{num('opacity')}{num('pscale')}{num('px')}{num('py')}</div></details>
  {msg&&<p role="alert">{msg}</p>}
- </div><Library p={p} load={load} download={backup}/><WallTools load={load}/></>
+ </div><PrintPlan wall={p} layout={done?r:undefined}/><Library p={p} load={load} download={backup}/><WallTools load={load}/></>
 }
