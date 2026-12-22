@@ -71,7 +71,9 @@ body a.ss-primary:focus-visible{outline:3px solid #034e95;outline-offset:3px;box
 .intro,.close{text-align:center;margin:40px auto;max-width:74ch}.reading p{max-width:80ch;line-height:1.65}.reading a{text-decoration:underline;color:var(--sea)}
 .ss-footer{background:var(--ink);color:white}.ss-footer a{display:inline-block;min-height:28px}
 table{width:100%;text-align:left;font-variant-numeric:tabular-nums}td,th{padding:12px}th[scope="row"]{overflow-wrap:normal}th,tr:nth-child(even){background:#eaf5f1}
-@media(max-width:800px){.planner{grid-template-columns:100%;padding:16px;gap:14px}.controls,.preview{gap:10px}.controls .frameList{max-height:80px}.wall{max-height:240px}h1{margin:6px auto;font-size:26px}.launch-extra{display:none}.actions button{padding:8px}}
+@media(max-width:800px){.planner{grid-template-columns:100%;padding:16px;gap:14px}.controls,.preview{gap:10px}
+@media screen and (max-height:600px){.controls>[data-tool-run="wall-plan"]{order:-1}}
+.controls .frameList{max-height:80px}.wall{max-height:240px}h1{margin:6px auto;font-size:26px}.launch-extra{display:none}.actions button{padding:8px}}
 body footer.ss-footer,body footer.ss-footer :is(a,p,strong,small,li,span,h2,h3){color:#fff}
 body main :is(.reading p,.intro){max-width:72ch;margin-inline:auto}body .reading :is(.ss-faq,.ss-faq-item){border:none}body .reading .ss-faq-item{background:#eef5f3;margin-block:10px;padding-inline:18px;border-radius:10px}
 a.skip{position:absolute;left:5%;top:-120px;padding:12px;background:white;color:#112f2b;z-index:99}a.skip:focus{top:8px}

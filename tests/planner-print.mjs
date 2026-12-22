@@ -8,8 +8,22 @@ try {
  p.setDefaultTimeout(3000)
  await p.goto(process.env.BASE_URL||'http://localhost:39876',{waitUntil:'networkidle'})
  const run=p.locator('[data-tool-run]')
- const box=await run.boundingBox()
- assert(box.y+box.height<=568)
+ for(const [width,height] of [[320,568],[390,568],[320,844],[390,844],[1440,900]]){
+  await p.setViewportSize({width,height})
+  for(const expanded of [false,true]){
+   if(expanded) await p.locator('.batch summary').click()
+   const {top,bottom,doc,clear}=await run.evaluate(button=>{
+    const {top,bottom,left,right}=button.getBoundingClientRect()
+    const clear=[left+8,right-8,(left+right)/2].every(x=>[top+8,bottom-8,(top+bottom)/2].every(y=>button.contains(document.elementFromPoint(x,y))))
+    return {top,bottom,doc:document.documentElement.scrollWidth,clear}
+   })
+   console.log({width,height,expanded,top,bottom,doc,clear})
+   assert(top>=0 && bottom<=height && doc<=width && clear)
+   await run.click()
+   await p.reload({waitUntil:'networkidle'})
+   await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}))
+  }
+ }
  for(const width of [320,390,1440]){
   await p.setViewportSize({width,height:width===320?568:900})
   const [gap,inset]=await p.evaluate(()=>{
