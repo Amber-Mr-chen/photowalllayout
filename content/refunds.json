@@ -1,6 +1,6 @@
 {
-  "title": "PhotoWallLayout Refund Policy and Cancellations",
-  "description": "Check whether the One-Wall Hanging Guide renews, when to ask for a refund and what happens if PhotoWallLayout can’t deliver your guide.",
+  "title": "FrameMap Refund Policy and Cancellations",
+  "description": "Check whether the One-Wall Hanging Guide renews, when to ask for a refund and what happens if FrameMap can’t deliver your guide.",
   "h1": "Refunds and Cancellations",
   "heroText": "The [One-Wall Hanging Guide](/pricing/) is a one-time purchase. There’s no subscription to cancel or automatic renewal to stop.",
   "ctas": [],
@@ -28,7 +28,7 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "item": "https://site.example/"
       },
       {

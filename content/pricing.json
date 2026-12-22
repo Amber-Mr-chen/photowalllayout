@@ -1,5 +1,5 @@
 {
-  "title": "Gallery Wall Planner Pricing | PhotoWallLayout",
+  "title": "Gallery Wall Planner Pricing | FrameMap",
   "description": "Compare the free gallery wall planner with the planned One-Wall Hanging Guide. See what you can download now without an account.",
   "h1": "Gallery Wall Planner Pricing",
   "heroText": "Choose a plan for trying out arrangements or for marking the wall with your frames in hand.",
@@ -22,7 +22,7 @@
         },
         {
           "title": "One-Wall Hanging Guide",
-          "body": "Proposed price: $6 once for one wall, with 30 guide versions, no expiry and no automatic renewal. The guide would use measured hardware offsets to locate fixed hangers."
+          "body": "Proposed price: $6 once for one wall, with 30 guide versions, no expiry and no automatic renewal. The guide would use measured hardware offsets to locate fixed hangers. Example: on a 64-inch wall, three 16-inch-wide frames with two 3-inch gaps leave (64 − 48 − 6) ÷ 2 = 5 inches on each side. Try those widths below. The free printout gives frame edges. For a centered fixed hanger 2 inches below the top, the proposed guide would mark the first frame at 5 + 8 = 13 inches from the left and 2 inches below its top edge."
         }
       ]
     },
@@ -77,6 +77,10 @@
   ],
   "faq": [
     {
+      "question": "Would I need to cancel the guide?",
+      "answer": "No. The proposed $6 purchase is a one-time payment for one wall. There is no subscription to cancel."
+    },
+    {
       "question": "Can I revise a free plan after printing?",
       "answer": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
     },
@@ -98,7 +102,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "PhotoWallLayout",
+            "name": "FrameMap",
             "item": "https://site.example/"
           },
           {

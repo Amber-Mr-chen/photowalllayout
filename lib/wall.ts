@@ -6,7 +6,7 @@ export function framesFor(key:string,unit:string){const k=unit==='cm'?2.54:1; re
 export const initial:Project={walls:'in',wallname:'',ww:64,wh:36,gap:3,template:'triptych',frames:framesFor('triptych','in'),opacity:65,pscale:100,px:0,py:0}
 export function convert(p:Project,walls:Project['walls']):Project{
  const k=walls===p.walls?1:walls==='cm'?2.54:1/2.54, scale=(n:number)=>round(n*k)
- return {...p,walls,ww:scale(p.ww),wh:scale(p.wh),gap:scale(p.gap),frames:p.frames.map(f=>({...f,w:scale(f.w),h:scale(f.h),dx:scale(f.dx),dy:scale(f.dy),drop:scale(f.drop),spread:scale(f.spread)}))}
+ return {...p,walls,px:scale(p.px),py:scale(p.py),ww:scale(p.ww),wh:scale(p.wh),gap:scale(p.gap),frames:p.frames.map(f=>({...f,w:scale(f.w),h:scale(f.h),dx:scale(f.dx),dy:scale(f.dy),drop:scale(f.drop),spread:scale(f.spread)}))}
 }
 export function arrange(p:Project){
  const {ww,wh,frames,gap,template}=p
@@ -35,5 +35,7 @@ export function readProject(text:string):Project{
  if(!obj||!['in','cm'].includes(obj.walls)||!Object.hasOwn(sizes,obj.template)||typeof obj.wallname!=='string'||!Array.isArray(obj.frames)||obj.frames.length<1||obj.frames.length>60)throw Error()
  const numeric=(v:unknown)=>typeof v==='number'&&Number.isFinite(v)&&Math.abs(v)<=100000
  if(![obj.ww,obj.wh,obj.gap,obj.opacity,obj.pscale,obj.px,obj.py].every(numeric)||obj.opacity<0||obj.opacity>100||obj.pscale<=0||obj.frames.some((f:Frame)=>!f||typeof f.dual!=='boolean'||![f.w,f.h,f.dx,f.dy,f.drop,f.spread].every(numeric)))throw Error()
- return obj
+ if(typeof obj.template!=="string"||arrange(obj).invalid)throw Error()
+ const {walls,wallname,ww,wh,gap,template,opacity,pscale,px,py}=obj
+ return {walls,wallname,ww,wh,gap,template,opacity,pscale,px,py,frames:obj.frames.map(({w,h,dx,dy,drop,spread,dual}:Frame)=>({w,h,dx,dy,drop,spread,dual}))}
 }

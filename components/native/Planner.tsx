@@ -4,6 +4,8 @@ import {initial,arrange,convert,framesFor,readProject,round,type Project,type Fr
 import type {UiStrings} from '@/lib/ui-strings'
 import {plannerSuccess} from '../AnalyticsTags'
 import {track,mayReport} from '@/lib/shipsite-events'
+import Library from './Library'
+import WallTools from './WallTools'
 import {Print} from './Prints'
 
 function download(blob:Blob,name:string){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();if(name==='wall.svg'||name==='wall.png')plannerSuccess('export_success');if(mayReport())track("export",{format:name.slice(5)});setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
@@ -18,6 +20,10 @@ function Drawing({p,photo='',done=false,edit}:{p:Project;photo?:string;done?:boo
 }
 export default function Planner({u}:{u:UiStrings}){
  const [p,set]=useState(initial),[pinned,pin]=useState<Project>(),[index,select]=useState<number>(),[photo,image]=useState(''),[msg,say]=useState(''),[group,together]=useState(false),[ran,run]=useState(false)
+ const [emptyOffset,clearOffset]=useState<string>()
+ const [original,remember]=useState<{p:Project;photo:string;ran:boolean}>()
+ function load(v:Project){set(v);image('');select(undefined);say('');run(true);remember(undefined);location.hash='planner';document.getElementById('planner')?.scrollIntoView()}
+ function backup(v:Project){try{download(new Blob([JSON.stringify(readProject(JSON.stringify(v)))],{type:'application/json'}),'wall.json')}catch{say(u.invalid)}}
  const area=useRef<HTMLDivElement>(null),file=useRef<HTMLInputElement>(null),draft=useRef<HTMLInputElement>(null)
  useEffect(()=>{
  const table=area.current?.querySelector('details');let wasOpen=false
@@ -28,13 +34,14 @@ export default function Planner({u}:{u:UiStrings}){
  })
  const r=arrange(p),done=ran&&r.ok,f=index===undefined?undefined:p.frames[index],unit=p.walls
  function update(part:Partial<Project>){set({...p,...part});say('')}
- function change(k:keyof Frame,value:number|boolean){update({frames:p.frames.map((a,i)=>i===index?{...a,[k]:value}:group&&f&&(k==='dx'||k==='dy')?{...a,[k]:round(a[k]+Number(value)-f[k])}:a)})}
+ function change(k:keyof Frame,value:number|boolean){if(group&&(k==='dx'||k==='dy')){if(!Number.isFinite(value)){clearOffset(k);return}clearOffset(undefined);if(!f||!Number.isFinite(f[k]))return;}update({frames:p.frames.map((a,i)=>i===index?{...a,[k]:value}:group&&f&&(k==='dx'||k==='dy')?{...a,[k]:round(a[k]+Number(value)-f[k])}:a)})}
  function num(k:'ww'|'wh'|'gap'|'opacity'|'pscale'|'px'|'py'|'w'|'h'|'dx'|'dy'|'drop'|'spread'){
  const wall=k in p,v=wall?p[k as keyof Project]:f?.[k as keyof Frame]
- return <label key={k}>{u[k]}<input type="number" step="any" name={k} data-tool-input={k} value={typeof v==='number'&&isFinite(v)?v:''} onChange={e=>wall?update({[k]:e.target.valueAsNumber}):change(k as keyof Frame,e.target.valueAsNumber)}/></label>}
+ return <label key={k}>{u[k]}<input type="number" step="any" name={k} data-tool-input={k} onBlur={()=>clearOffset(undefined)} value={emptyOffset!==k&&typeof v==='number'&&isFinite(v)?v:''} onChange={e=>wall?update({[k]:e.target.valueAsNumber}):change(k as keyof Frame,e.target.valueAsNumber)}/></label>}
  function edit(i:number){select(i);requestAnimationFrame(()=>document.querySelector<HTMLInputElement>('input[name=w]')?.focus())}
  async function exportWall(png:boolean){try{
  const svg=area.current!.querySelector('svg')!.cloneNode(true) as SVGSVGElement
+ if(!png||!photo||!confirm('Include your room photo in this PNG? Cancel exports the layout only.'))svg.querySelectorAll('image').forEach(n=>n.remove())
  svg.querySelectorAll('g').forEach(g=>{g.removeAttribute('role');g.removeAttribute('tabindex')})
  const blob=new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml'})
  if(!png)return download(blob,'wall.svg')
@@ -43,32 +50,32 @@ export default function Planner({u}:{u:UiStrings}){
  }catch{say(u.badExport)}}
  function loadPhoto(a?:File){if(!a)return;const reader=new FileReader();reader.onerror=()=>say(u.badFile);reader.onload=async()=>{try{if(!['image/png','image/jpeg','image/webp'].includes(a.type))throw Error();const img=new Image();img.src=String(reader.result);await img.decode();image(img.src);say('')}catch{say(u.badFile)}};reader.readAsDataURL(a)}
  const m=(n:number)=>`${round(n)} ${unit}`
- return <div className="planner" data-capability="wall-plan" data-operation="tool-spec" data-tool="wall-plan" data-tool-id="wall-plan" data-error={ran&&!done?'fit':undefined} data-state={ran?done?'success':'error':'idle'}>
+ return <><div className="planner" data-capability="wall-plan" data-operation="tool-spec" data-tool="wall-plan" data-tool-id="wall-plan" data-error={ran&&!done?'fit':undefined} data-state={ran?done?'success':'error':'idle'}>
  <div className="controls">
  <div className="pair"><label>{u.walls}<select data-tool-input="walls" value={unit} onChange={e=>update(convert(p,e.target.value as Project['walls']))}>{(['in','cm'] as const).map(k=><option key={k} value={k}>{u[k]}</option>)}</select></label>
  {num('ww')}{num('wh')}{num('gap')}</div>
- <label>{u.template}<select data-tool-input="template" value={p.template} onChange={e=>{select(undefined);update({template:e.target.value,frames:framesFor(e.target.value,unit)})}}>{(['triptych','grid','mixed','stairs'] as const).map(k=><option key={k} value={k}>{u[k]}</option>)}</select></label>
+ <label>{u.template}<select data-tool-input="template" value={p.template} onChange={e=>{select(undefined);update({template:e.target.value})}}>{(['triptych','grid','mixed','stairs'] as const).map(k=><option key={k} value={k}>{u[k]}</option>)}</select></label>
  <button className="ss-primary" data-jtbd-action="wall-plan" data-tool-run="wall-plan" data-run="wall-plan" onClick={()=>{
   if(mayReport()) track('task_start',{tool:'wall-plan'})
   run(true)
   if(r.ok) plannerSuccess('layout_generated')
   if(mayReport()) track(r.ok?'task_complete':'task_error',{tool:'wall-plan'})
  }}>{u.plan}</button>
- <div className="sample"><button data-shipsite-example onClick={()=>{set({...initial,wallname:u.sofa,ww:84,wh:48,template:'mixed',frames:framesFor('mixed','in')});select(undefined);image('');say('');run(false)}}>{u.tryMixed}</button> <small data-shipsite-example-credit>{u.creditMixed}</small></div>
+ <div className="sample"><button data-shipsite-example onClick={()=>{if(!original)remember({p,photo,ran});set({...initial,wallname:u.sofa,ww:84,wh:48,template:'mixed',frames:framesFor('mixed','in')});select(undefined);image('');say('');run(false)}}>{u.tryMixed}</button> <small data-shipsite-example-credit>{u.creditMixed}</small>{original&&<button onClick={()=>{set(original.p);image(original.photo);run(original.ran);select(undefined);remember(undefined);say('')}}>Return to my draft</button>}</div>
  {f&&<fieldset><legend>{u.edit} {index!+1}</legend><div className="pair">{num('w')}{num('h')}{num('dx')}{num('dy')}</div><label><input type="checkbox" checked={group} onChange={e=>together(e.target.checked)}/>{u.all}</label><div className="actions">{p.frames.length>1&&<button onClick={()=>{update({frames:p.frames.filter((_,i)=>i!==index)});select(undefined)}}>{u.remove}</button>}<button onClick={()=>select(undefined)}>{u.close}</button></div></fieldset>}
  </div>
  <div className="preview" ref={area}><div className="actions"><strong>{done?u.result:u.example}</strong><button disabled={p.frames.length>=60} onClick={()=>{update({frames:[...p.frames,framesFor('triptych',unit)[0]]});edit(p.frames.length)}}>{u.add}</button></div>
  <Drawing p={p} photo={photo} done={done} edit={edit}/>
  {!ran?<span>{u.hint}</span>:<div data-tool-output="wall-plan" role="status" data-state={done?'success':'error'}>{done&&<strong>{u.span}: {m(r.span)} · {u.left}: {m(r.left)} · {u.right}: {m(r.right)}</strong>}
- {!done?<p role="alert" data-tool-error="wall-plan">{!r.invalid&&<strong>{u.span}: {m(r.span)}. </strong>}{r.invalid?u.invalid:r.overlap?u.overlap:u.outside}</p>:<><div className="actions"><button onClick={()=>exportWall(false)}>{u.svg}</button><button onClick={()=>exportWall(true)}>{u.png}</button><button onClick={()=>window.print()}>{u.print}</button><button onClick={()=>pin(pinned?undefined:p)}>{pinned?u.clear:u.compare}</button></div><details className="coords"><summary>{u.origin}</summary><div className="ss-scroll"><table><thead><tr>{[u.frame,u.left,u.top,u.w,u.h].map(a=><th key={a}>{a}</th>)}</tr></thead><tbody>{r.boxes.map((b,i)=><tr key={i}><th>{i+1}</th>{[b.x,b.y,b.w,b.h].map((n,j)=><td key={j}>{m(n)}</td>)}</tr>)}</tbody></table></div></details></>}
+ {!done?<p role="alert" data-tool-error="wall-plan">{!r.invalid&&<strong>{u.span}: {m(r.span)}. </strong>}{r.invalid?u.invalid:r.overlap?u.overlap:u.outside}</p>:<><div className="actions"><button onClick={()=>exportWall(false)}>{u.svg}</button><button onClick={()=>exportWall(true)}>{u.png}</button><button onClick={()=>window.print()}>{u.print}</button><button onClick={()=>pin(pinned?undefined:p)}>{pinned?u.clear:u.compare}</button></div><details className="coords"><summary>{u.origin}</summary><div className="ss-scroll"><table><thead><tr>{[u.frame,u.left,u.top,u.w,u.h].map(a=><th key={a}>{a}</th>)}</tr></thead><tbody>{r.boxes.map((b,i)=><tr key={i}><th>{i+1}</th>{[b.x,b.y,b.w,b.h].map((n,j)=><td key={j}>{m(n)}</td>)}</tr>)}</tbody></table></div></details><a href="/contact/">Share feedback on this plan</a></>}
  </div>}
  {pinned&&<figure><figcaption>{u.before}: {arrange(pinned).span} {pinned.walls}</figcaption><Drawing p={pinned} done/></figure>}
  </div>
  <details className="options"><summary>{u.more}</summary>
- <div className="actions"><button onClick={()=>{set(initial);select(undefined);image('');say('');run(false)}}>{u.reset}</button><button onClick={()=>download(new Blob([JSON.stringify(p)],{type:'application/json'}),'wall.json')}>{u.save}</button></div>
+ <div className="actions"><button onClick={()=>{set(initial);select(undefined);image('');say('');run(false)}}>{u.reset}</button><button onClick={()=>backup(p)}>{u.save}</button></div>
  <label>{u.wallname}<input data-tool-input="wallname" value={p.wallname} onChange={e=>update({wallname:e.target.value})}/></label>
  <input type="file" hidden ref={draft} accept=".json" onChange={async e=>{const a=e.target.files?.[0];e.target.value='';if(a)try{set(readProject(await a.text()));image('');select(undefined);run(true);say('')}catch{say(u.badFile)}}}/><button onClick={()=>draft.current?.click()}>{u.open}</button>
  <div className="photo" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();loadPhoto(e.dataTransfer.files[0])}}><input type="file" hidden ref={file} data-tool-input="wallphoto" accept="image/jpeg,image/png,image/webp" onChange={e=>{loadPhoto(e.target.files?.[0]);e.target.value=''}}/><button onClick={()=>file.current?.click()}>{photo?u.change:u.choose}</button> {u.photoHint}{photo&&<button onClick={()=>image('')}>{u.removePhoto}</button>}</div><div className="pair">{num('opacity')}{num('pscale')}{num('px')}{num('py')}</div></details>
  {msg&&<p role="alert">{msg}</p>}
- </div>
+ </div><Library p={p} load={load} download={backup}/><WallTools load={load}/></>
 }

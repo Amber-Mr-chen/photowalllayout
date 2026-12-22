@@ -1,14 +1,14 @@
 {
-  "title": "PhotoWallLayout Terms of Service",
-  "description": "Read the PhotoWallLayout terms for using the planner, buying a hanging guide and checking measurements before installation.",
-  "h1": "PhotoWallLayout Terms of Service",
-  "heroText": "By using PhotoWallLayout, you agree to these terms with the [site owner](/about/). They apply to free layouts and paid hanging guides.",
+  "title": "FrameMap Terms of Service",
+  "description": "Read the FrameMap terms for using the planner, buying a hanging guide and checking measurements before installation.",
+  "h1": "FrameMap Terms of Service",
+  "heroText": "By using FrameMap, you agree to these terms with the [site owner](/about/). They apply to free layouts and paid hanging guides.",
   "ctas": [],
   "sections": [
     {
       "id": "content",
       "title": "Your photos and plans",
-      "body": "Use only photos and artwork you have permission to use. You keep your rights in your original material and allow PhotoWallLayout to process it to create the layouts and exports you request."
+      "body": "Use only photos and artwork you have permission to use. You keep your rights in your original material and allow FrameMap to process it to create the layouts and exports you request."
     },
     {
       "id": "orders",
@@ -44,7 +44,7 @@
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "PhotoWallLayout",
+        "name": "FrameMap",
         "item": "https://site.example/"
       },
       {

@@ -46,11 +46,11 @@
   --radius-control: var(--radius-control);
 }
 :root{--ink:#102f36;--sea:#006456;--foam:#d3eee8;--edge:#527574;--display:'Bricolage Grotesque Variable',sans-serif}
-body{color:var(--ink);font:16px/1.55 'Public Sans Variable',sans-serif}
+body{background:#faf8f2;color:var(--ink);font:16px/1.55 'Public Sans Variable',sans-serif}
 h1,h2,h3,.brand{font-family:var(--display);font-weight:750;letter-spacing:-.035em;line-height:1.12;text-wrap:balance}
 h1{text-align:center;font-size:clamp(31px,4vw,56px);margin:24px auto}
 main>.ss-container{width:min(1200px,94%);margin:auto}
-.planner{display:grid;grid-template-columns:340px minmax(0,1fr);gap:22px;background:var(--foam);padding:24px;border-radius:24px;align-items:center}
+.planner{display:grid;grid-template-columns:340px minmax(0,1fr);gap:22px;background:white;box-shadow:0 3px 18px #16382b0d;border:1px solid #dce4dd;padding:24px;border-radius:24px;align-items:center}
 .controls,.preview,.options{min-width:0;display:grid;gap:14px}
 .options{grid-column:1/-1}.options:not([open]){display:block}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}

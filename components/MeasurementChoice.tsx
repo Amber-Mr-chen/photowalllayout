@@ -43,7 +43,7 @@ export default function MeasurementChoice(){
   return ()=>{window.removeEventListener('pageshow',resume);window.removeEventListener('focus',check)}
  },[])
  if(!session) return null
- return <aside aria-label="Analytics preferences" className="ss-container ss-cluster">
+ return <details className="ss-container"><summary>Cookie preferences</summary><div className="ss-cluster">
   {choice==='blocked'? 'Analytics off by browser preference.' : choice==='allow'? <>
    <AnalyticsTags/> Session analytics on. Google Analytics 4 and Plausible count public page views, layouts generated and image exports. Microsoft Clarity replay is paused.
    <button type="button" className="ss-secondary" onClick={()=>choose('decline',true)}>Withdraw consent</button>
@@ -52,5 +52,5 @@ export default function MeasurementChoice(){
    <button type="button" className="ss-secondary" onClick={()=>choose('allow')}>Allow analytics</button>
    {choice==='ask'&&<button type="button" className="ss-secondary" onClick={()=>choose('decline')}>Decline analytics</button>}
   </>}
- </aside>
+ </div></details>
 }
