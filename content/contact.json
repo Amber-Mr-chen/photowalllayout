@@ -1,8 +1,8 @@
 {
   "title": "Contact FrameMap | Layout and Purchase Help",
-  "description": "Use the FrameMap contact form to report a measurement error, ask about a purchase, suggest a feature or request deletion of personal data.",
+  "description": "Use the FrameMap contact form to report a measurement error, ask about planned wall credits, suggest a feature or request deletion of personal data.",
   "h1": "Contact FrameMap",
-  "heroText": "Use this form to write to the site owner. Include a reply address you check regularly; there’s no fixed response time.",
+  "heroText": "Use this form to write to the site owner. Include a reply address you check regularly; there’s no fixed response time. Single Wall and Home Pack credits are planned, not yet for sale.",
   "ctas": [],
   "sections": [
     {
@@ -20,7 +20,7 @@
         },
         {
           "title": "Billing or guide access",
-          "body": "Include your order reference and what happened after payment. For a [refund request](/refund/), mention the charge in question."
+          "body": "If you have a billing issue after launch, include your order reference and what happened after payment. For a [refund request](/refund/), mention the charge in question."
         },
         {
           "title": "Privacy or deletion",

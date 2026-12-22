@@ -1,8 +1,8 @@
 {
   "title": "FrameMap Privacy Policy",
-  "description": "Read how FrameMap uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
+  "description": "Read how FrameMap uses layout details, future purchase records and support messages, and how to ask for access, corrections or deletion.",
   "h1": "FrameMap Privacy Policy",
-  "heroText": "This policy covers information you share when you plan a wall, buy a hanging guide or write to the owner of FrameMap.",
+  "heroText": "This policy covers information you share when you plan a wall, use future wall credits or write to the owner of FrameMap. Single Wall and Home Pack credits are planned, not yet for sale.",
   "ctas": [],
   "sections": [
     {
@@ -23,11 +23,11 @@
     {
       "id": "records",
       "title": "Orders and messages",
-      "body": "The site uses purchase records to verify paid access and investigate billing issues.",
+      "body": "After launch, the site would use purchase records to verify paid access and investigate billing issues.",
       "items": [
         {
           "title": "Payment processing",
-          "body": "The payment provider handles billing details to process the charge and any refund."
+          "body": "The payment provider would handle billing details to process the charge and any refund."
         },
         {
           "title": "Contact form",

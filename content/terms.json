@@ -1,8 +1,8 @@
 {
   "title": "FrameMap Terms of Service",
-  "description": "Read the FrameMap terms for using the planner, buying a hanging guide and checking measurements before installation.",
+  "description": "Read the FrameMap terms for using the planner, planned wall credits and checking measurements before installation.",
   "h1": "FrameMap Terms of Service",
-  "heroText": "By using FrameMap, you agree to these terms with the [site owner](/about/). They apply to free layouts and paid hanging guides.",
+  "heroText": "By using FrameMap, you agree to these terms with the [site owner](/about/). They apply to free layouts and paid hanging guides. Single Wall and Home Pack credits are planned, not yet for sale.",
   "ctas": [],
   "sections": [
     {
@@ -12,8 +12,8 @@
     },
     {
       "id": "orders",
-      "title": "Buying a hanging guide",
-      "body": "The [One-Wall Hanging Guide price and limits](/pricing/) apply to the wall you purchase the guide for. See [refunds and cancellations](/refunds/) for help with a completed order."
+      "title": "Planned wall credits",
+      "body": "Under the [planned credit rules](/pricing/), one credit would cover one wall. Only the first confirmed, successful delivery for a new wall would use a credit. Trials, failed attempts, revisions and reprints for that wall would not. Unused credits would never expire. No subscription or automatic renewal is planned. See [refunds and cancellations](/refunds/) for help with a completed order."
     },
     {
       "id": "conduct",

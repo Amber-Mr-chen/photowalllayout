@@ -1,96 +1,40 @@
 {
   "title": "Gallery Wall Planner Pricing | FrameMap",
-  "description": "Compare the free gallery wall planner with the planned One-Wall Hanging Guide. See what you can download now without an account.",
-  "h1": "Gallery Wall Planner Pricing",
-  "heroText": "Choose a plan for trying out arrangements or for marking the wall with your frames in hand.",
+  "description": "Gallery wall planner pricing: compare free planning with upcoming Single Wall and Home Pack credits. Preview launch prices from $1.99. Not yet for sale.",
+  "h1": "Plan for free. Pay per wall.",
+  "heroText": "Coming soon · Wall credits are not yet for sale. Prices shown are planned launch prices in USD. We plan to switch to regular prices after launch.",
   "ctas": [
     {
-      "label": "Plan my wall free",
-      "href": "/",
-      "primary": false
+      "label": "Start planning free",
+      "href": "/#planner",
+      "primary": true
     }
   ],
   "sections": [
     {
       "id": "plans",
-      "title": "What you can use today",
-      "body": "The planner is free. The hanging guide is planned but unavailable for purchase.",
-      "items": [
-        {
-          "title": "Free",
-          "body": "$0. Compare layouts and save a numbered drawing as SVG or PNG. Print dimensions for each frame or save an editable JSON project."
-        },
-        {
-          "title": "One-Wall Hanging Guide",
-          "body": "Proposed price: $6 once for one wall, with 30 guide versions, no expiry and no automatic renewal. The guide would use measured hardware offsets to locate fixed hangers. Example: on a 64-inch wall, three 16-inch-wide frames with two 3-inch gaps leave (64 − 48 − 6) ÷ 2 = 5 inches on each side. Try those widths below. The free printout gives frame edges. For a centered fixed hanger 2 inches below the top, the proposed guide would mark the first frame at 5 + 8 = 13 inches from the left and 2 inches below its top edge."
-        }
-      ]
+      "title": "Wall credits",
+      "body": "1 credit = 1 wall. Unused credits never expire."
     },
     {
       "id": "comparison",
-      "title": "Compare plans",
-      "body": "The Free column describes today’s tools. The guide column shows planned features only.",
-      "table": {
-        "caption": "What's included",
-        "columns": [
-          "Feature",
-          "Free",
-          "One-Wall Hanging Guide"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Sign-in",
-              "Not required",
-              "Google for purchase"
-            ]
-          },
-          {
-            "cells": [
-              "Downloads",
-              "Vector drawing, image and printable dimensions",
-              "Everything in Free plus a printable hanger map and checklist"
-            ]
-          },
-          {
-            "cells": [
-              "Fixed hangers per frame",
-              "Not calculated",
-              "1 or 2"
-            ]
-          },
-          {
-            "cells": [
-              "Revised positions",
-              "Frame edges",
-              "Frame edges and changed hanging points"
-            ]
-          }
-        ]
-      }
+      "title": "Try the three-frame example",
+      "body": "On a 64-inch wall, three frames measuring 12, 20 and 12 inches across with two 3-inch gaps span 50 inches. Center the row to leave 7 inches on each side. A fixed hanger centered on frame 1 would sit 7 + 6 = 13 inches from the left edge. This is an illustration, not a delivered guide."
     },
     {
       "id": "faq",
-      "title": "Billing and refunds",
-      "body": "You don’t need a card to use the planner."
+      "title": "Wall credit FAQ",
+      "body": "No subscription. No automatic renewal."
     }
   ],
   "faq": [
     {
-      "question": "Would I need to cancel the guide?",
-      "answer": "No. The proposed $6 purchase is a one-time payment for one wall. There is no subscription to cancel."
+      "question": "When would I use a credit?",
+      "answer": "Only after you confirm a new wall and its guide is successfully delivered. Trial layouts and failed deliveries cost no credits. Edits and reprints for the same wall are included. Each different new wall uses another credit."
     },
     {
-      "question": "Can I revise a free plan after printing?",
-      "answer": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
-    },
-    {
-      "question": "Would changing the gap use a guide version?",
-      "answer": "Changing the gap in the free planner costs nothing. Under the proposed terms, only a successfully generated guide with new installation measurements would count. Identical reprints would not."
-    },
-    {
-      "question": "Where can I ask about a charge?",
-      "answer": "Use the [contact form](/contact/) with your order reference, not your card details. See the [refund policy](/refunds/) for the seven-day request window."
+      "question": "What about cancellation and refunds?",
+      "answer": "Each pack would be a one-time payment with no subscription to cancel. Request a full refund within 7 days of payment via the [contact form](/contact/). Include your order reference, never card details. Your statutory rights remain unchanged. See the [refund policy](/refunds/)."
     }
   ],
   "schema": {
@@ -118,26 +62,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I revise a free plan after printing?",
+            "name": "When would I use a credit?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Save the project as JSON before leaving. Reopen it under More options, change your measurements and print again. Room photos stay out of the project file."
+              "text": "Only after you confirm a new wall and its guide is successfully delivered. Trial layouts and failed deliveries cost no credits. Edits and reprints for the same wall are included. Each different new wall uses another credit."
             }
           },
           {
             "@type": "Question",
-            "name": "Would changing the gap use a guide version?",
+            "name": "What about cancellation and refunds?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Changing the gap in the free planner costs nothing. Under the proposed terms, only a successfully generated guide with new installation measurements would count. Identical reprints would not."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Where can I ask about a charge?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Use the contact form with your order reference, not your card details. See the refund policy for the seven-day request window."
+              "text": "Each pack would be a one-time payment with no subscription to cancel. Request a full refund within 7 days of payment via the contact form. Include your order reference, never card details. Your statutory rights remain unchanged. See the refund policy."
             }
           }
         ]

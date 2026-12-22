@@ -48,7 +48,7 @@
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Gallery Wall Planner Pricing | FrameMap",
-      "description": "Gallery wall planner pricing for a free spacing plan or a $6 One-Wall Hanging Guide. Compare downloads and see how revised layouts count.",
+      "description": "Gallery wall planner pricing: compare free planning with upcoming Single Wall and Home Pack credits. Preview launch prices from $1.99. Not yet for sale.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -105,7 +105,7 @@
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact FrameMap | Layout and Purchase Help",
-      "description": "Use the FrameMap contact form to report a measurement error, ask about a purchase, suggest a feature or request deletion of personal data.",
+      "description": "Use the FrameMap contact form to report a measurement error, ask about planned wall credits, suggest a feature or request deletion of personal data.",
       "index": false,
       "canonical": "/contact/",
       "navLabel": "Contact",
@@ -133,7 +133,7 @@
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "FrameMap Privacy Policy",
-      "description": "Read how FrameMap uses layout details, purchase records and support messages, and how to ask for access, corrections or deletion.",
+      "description": "Read how FrameMap uses layout details, future purchase records and support messages, and how to ask for access, corrections or deletion.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -161,7 +161,7 @@
       "path": "/terms/",
       "contentKey": "terms",
       "title": "FrameMap Terms of Service",
-      "description": "Read the FrameMap terms for using the planner, buying a hanging guide and checking measurements before installation.",
+      "description": "Read the FrameMap terms for using the planner, planned wall credits and checking measurements before installation.",
       "index": false,
       "canonical": "/terms/",
       "navLabel": "Terms",
@@ -189,7 +189,7 @@
       "path": "/refunds/",
       "contentKey": "refunds",
       "title": "FrameMap Refund Policy and Cancellations",
-      "description": "Check whether the One-Wall Hanging Guide renews, when to ask for a refund and what happens if FrameMap can’t deliver your guide.",
+      "description": "Refund policy for planned FrameMap wall credits: seven-day refund requests, one-time payments and consumer rights.",
       "index": false,
       "canonical": "/refunds/",
       "navLabel": "Refunds and cancellations",
@@ -244,7 +244,7 @@
       "path": "/refund/",
       "contentKey": "refund",
       "title": "FrameMap Refund Request | What to Send",
-      "description": "Find the order details to include in a FrameMap refund request for a duplicate payment, missing guide or incorrect hanger map.",
+      "description": "Refund policy for planned FrameMap wall credits: seven-day refund requests, one-time payments and consumer rights.",
       "index": false,
       "canonical": "/refund/",
       "navLabel": "FrameMap Refund Request | What to Send",
@@ -273,8 +273,13 @@
       "label": "Planner",
       "href": "/#planner"
     },
-    {"label":"My Projects","href":"/#projects"},
-    {"label":"Tools","href":"/#tools"
+    {
+      "label": "My Projects",
+      "href": "/#projects"
+    },
+    {
+      "label": "Tools",
+      "href": "/#tools"
     },
     {
       "label": "Pricing",

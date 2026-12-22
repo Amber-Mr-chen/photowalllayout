@@ -164,7 +164,7 @@
       "answer": "Save a draft in your browser and reopen it to compare versions with the same frame numbers. Save a separate project file before switching devices or clearing browser data. Signing in won't restore a lost local drawing. See [how your data is handled](/privacy/)."
     },
     {
-      "question": "Will the guide work with picture wire?",
+      "question": "Will the planned hanging guide work with picture wire?",
       "answer": "No. Wire can sag under the picture's weight, so measuring the loose wire on a table won't establish a reliable support position. Use the spacing plan for the arrangement and check the wire separately on the actual frame."
     },
     {
@@ -230,7 +230,7 @@
           },
           {
             "@type": "Question",
-            "name": "Will the guide work with picture wire?",
+            "name": "Will the planned hanging guide work with picture wire?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No. Wire can sag under the picture's weight, so measuring the loose wire on a table won't establish a reliable support position."
