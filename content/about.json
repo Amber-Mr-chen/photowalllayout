@@ -1,51 +1,65 @@
 {
   "title": "About FrameMap | How the Gallery Wall Planner Works",
-  "description": "Find out how FrameMap turns your frame measurements into a wall preview, what to check in person and who runs the site.",
+  "description": "Find out how FrameMap turns the sizes of the frames you own into a scaled wall layout, what to check in the room and who runs the site.",
   "h1": "About FrameMap",
-  "heroText": "FrameMap is for people arranging framed photos and art who want to see how mixed sizes fit together before making holes in a wall.",
+  "heroText": "FrameMap is for people trying to fit a mix of pictures on a real wall before making the first mark.",
   "ctas": [],
   "sections": [
     {
       "id": "method",
-      "title": "From measurements to layout",
-      "body": "The [free gallery wall planner](/) runs in your browser and draws a wall preview to scale from your wall dimensions and outer frame sizes in inches or centimeters. Your measurements set the scale, even when you add a photo.",
+      "title": "From measurements to paper",
+      "body": "The [gallery wall planner](/) uses your wall dimensions and outer frame measurements in inches or centimeters to draw the arrangement to scale in your browser. It flags fit problems and shows frame spacing between the outside edges.",
       "items": [
         {
-          "title": "Between frames",
-          "body": "The free gap plan shows frame spacing so you can check the distances between neighboring edges."
+          "title": "Matching the frames",
+          "body": "Use frame numbers to match each outline to the picture on your floor, especially when two pictures look alike from the front."
         },
         {
-          "title": "Behind each frame",
-          "body": "The [paid printable guide](/pricing/) uses the hanger positions you measure on the back of each frame to locate the corresponding points on the wall."
+          "title": "Locating the hardware",
+          "body": "[Printable hanger maps](/pricing/) combine the planned positions with distances you measure on the back of each frame."
         }
       ]
     },
     {
       "id": "scope",
-      "title": "What stays off the plan",
-      "body": "The planner doesn’t choose fasteners or assess how much weight your wall can hold."
+      "title": "What stays up to you",
+      "body": "FrameMap doesn’t inspect the wall or select fasteners. Check the wall material and the weight of the framed picture before choosing hardware."
     },
     {
-      "id": "ownership",
+      "id": "owner",
       "title": "Who runs FrameMap",
-      "body": "FrameMap is an independent site run by its owner. You can [write to the owner](/contact/) about a layout or suggest a change to the planner."
+      "body": "FrameMap is an independent site run by its owner. [Write to the owner](/contact/) if a layout doesn’t match your measurements."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "FrameMap",
-        "item": "https://site.example/"
+        "@type": "AboutPage",
+        "name": "About FrameMap",
+        "url": "https://framemap.online/about/",
+        "about": {
+          "@type": "Organization",
+          "name": "FrameMap",
+          "url": "https://framemap.online/"
+        }
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "About",
-        "item": "https://site.example/about/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "FrameMap",
+            "item": "https://framemap.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About FrameMap",
+            "item": "https://framemap.online/about/"
+          }
+        ]
       }
     ]
   }

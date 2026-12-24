@@ -1,57 +1,65 @@
 {
-  "title": "FrameMap Terms of Service",
-  "description": "Read the FrameMap terms for using the planner, planned wall credits and checking measurements before installation.",
+  "title": "FrameMap Terms of Service | Planner and Guide Purchases",
+  "description": "Read the conditions for using FrameMap, working with photos, purchasing guides and checking installation measurements before hanging pictures.",
   "h1": "FrameMap Terms of Service",
-  "heroText": "By using FrameMap, you agree to these terms with the [site owner](/about/). They apply to free layouts and paid hanging guides. Single Wall and Home Pack credits are planned, not yet for sale.",
+  "heroText": "By using the [FrameMap planner](/), you agree to these terms with the [site owner](/about/). If you disagree, do not use the service.",
   "ctas": [],
   "sections": [
     {
-      "id": "content",
-      "title": "Your photos and plans",
-      "body": "Use only photos and artwork you have permission to use. You keep your rights in your original material and allow FrameMap to process it to create the layouts and exports you request."
+      "id": "rights",
+      "title": "Photos and permitted use",
+      "body": "You retain your rights to your photos. Use only material you have permission to use and allow FrameMap to process it to create the previews and plans you request."
     },
     {
-      "id": "orders",
-      "title": "Planned wall credits",
-      "body": "Under the [planned credit rules](/pricing/), one credit would cover one wall. Only the first confirmed, successful delivery for a new wall would use a credit. Trials, failed attempts, revisions and reprints for that wall would not. Unused credits would never expire. No subscription or automatic renewal is planned. See [refunds and cancellations](/refunds/) for help with a completed order."
+      "id": "purchases",
+      "title": "Buying digital guides",
+      "body": "The [plan comparison](/pricing/) shows the charge and guide allowance for each purchase. You receive a digital planning aid, not physical frames or installation services; the [refund policy](/refunds/) applies to order problems."
     },
     {
       "id": "conduct",
       "title": "Prohibited conduct and termination",
-      "body": "Don’t bypass purchase limits, interfere with the planner, misuse another person’s account or send unlawful material. The owner may suspend or terminate access for violations of these terms."
-    },
-    {
-      "id": "safety",
-      "title": "Before you hang frames",
-      "body": "Check printed measurements against the actual frames and hardware before marking the wall. You’re responsible for checking the surface, locating hidden utilities and following the fastener manufacturer’s instructions."
+      "body": "Do not bypass payment checks, access another person’s drafts without permission, disrupt the planner or use it unlawfully. The owner may suspend or terminate access for these violations."
     },
     {
       "id": "disclaimer",
-      "title": "Disclaimer and liability limits",
-      "body": "The planner provides layout estimates as is, without a guarantee of fit or safe installation. To the extent permitted by law, the owner excludes implied warranties and liability for indirect or consequential losses arising from use of the planner.",
-      "items": [
-        {
-          "title": "Consumer protections",
-          "body": "These terms do not exclude rights or liabilities that applicable law does not allow the parties to waive."
-        }
-      ]
+      "title": "Installation disclaimer",
+      "body": "A hanger map cannot locate hidden pipes or wiring. Check all measurements against the actual wall and hardware before drilling, and consult a qualified installer if you are unsure."
+    },
+    {
+      "id": "liability",
+      "title": "Limitation of liability",
+      "body": "To the extent permitted by law, FrameMap provides the planner as is without warranties of accuracy or fitness for a particular installation and excludes liability for indirect or consequential losses. Nothing here limits rights or liability that the law does not allow us to exclude."
+    },
+    {
+      "id": "questions",
+      "title": "Questions about these terms",
+      "body": "[Contact the owner](/contact/) about an access restriction or a question about using a plan."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "FrameMap",
-        "item": "https://site.example/"
+        "@type": "WebPage",
+        "name": "FrameMap Terms of Service",
+        "url": "https://framemap.online/terms/"
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Terms",
-        "item": "https://site.example/terms/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "FrameMap",
+            "item": "https://framemap.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of Service",
+            "item": "https://framemap.online/terms/"
+          }
+        ]
       }
     ]
   }

@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-24T05:54:36.911Z",
+  "assets": {
+    "/images/paper-fit.png": {
+      "path": "/images/paper-fit.png",
+      "width": 1200,
+      "height": 660,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#fbfdfc",
+        "#daeee7",
+        "#dbecd7",
+        "#e3f2ee",
+        "#8db5ae"
+      ],
+      "contentDescription": "Flat illustration of three white paper rectangles taped above a dark green headboard, flanked by two lamps with yellow shades of different widths.",
+      "subjectTags": [
+        "bedroom",
+        "headboard",
+        "lamps",
+        "paper",
+        "tape",
+        "illustration"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 96,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-24T05:54:36.911Z",
+      "sourceEtag": "4bea2a110d3897609968db1405bcf957"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-24T05:54:36.911Z"
+  }
+}

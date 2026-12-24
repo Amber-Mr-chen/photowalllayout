@@ -1,7 +1,7 @@
 {
   "name": "FrameMap",
   "short_name": "FrameMap",
-  "description": "Plan a gallery wall with mixed frame sizes, compare spacing and download a numbered dimension plan for free. Add a printable hanging guide for one wall.",
+  "description": "Plan a gallery wall with your own frame sizes. Check spacing and clearances, then download numbered measurements from one reference edge.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#e4db52",

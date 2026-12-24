@@ -1,55 +1,51 @@
 {
-  "title": "Cookie Policy — FrameMap",
-  "description": "Cookie Policy for FrameMap: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for FrameMap. Practices change only after this page is updated.",
+  "title": "FrameMap Cookie Policy | Sessions and Browser Storage",
+  "description": "How cookies can affect sign-in and checkout on FrameMap, and what to save before clearing browser data.",
+  "h1": "FrameMap Cookie Policy",
+  "heroText": "Cookies are small records a website can ask your browser to keep. On a shared device, anyone using the same browser profile may have access to an open session.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "Allow analytics enables optional session reports, Google Analytics 4 and Plausible. Decline analytics keeps them off. The planner works either way. We do not start these reports until you opt in. You can change your mind using the analytics controls near the top of the page. Choose Withdraw consent to stop reporting, remove accessible analytics cookies and reload the page. You can allow analytics again later. Microsoft Clarity session replay stays paused even when you allow analytics."
+      "id": "session",
+      "title": "Sign-in and checkout",
+      "body": "Session cookies can keep you signed in as you move between the [planner](/) and checkout. Payment providers may also use cookies to detect fraud and complete a transaction."
     },
     {
-      "id": "device-storage",
-      "title": "Necessary browser storage",
-      "body": "The planner uses browser storage for drafts and projects you save locally. Your analytics choice is kept in session storage for this tab. Closing the tab normally ends that session. Export your projects before clearing site data: clearing it can remove saved work but not downloaded files."
+      "id": "choices",
+      "title": "Your browser settings",
+      "body": "You can inspect, block or remove site data in your browser’s privacy settings. Blocking essential cookies may interrupt a purchase or require you to sign in again."
     },
     {
-      "id": "basic-counts",
-      "title": "Basic counts and session reports",
-      "body": "Basic counts can measure visits, tool starts, results and downloads without linking visits in aggregate mode. This site uses session mode instead: only Allow analytics enables usage reports to this site. Global Privacy Control and Do Not Track override consent."
-    },
-    {
-      "id": "optional-services",
-      "title": "Optional analytics on public pages",
-      "body": "With permission, the live site sends Google Analytics 4 and Plausible fixed page categories, including the planner and pricing. The planner also reports successful layout generation and PNG or SVG export when the download starts. No analytics script reads your forms. Reports exclude queries, fragments, referring URLs, names, project IDs and planner content. Both services receive network information such as IP address and browser type. Google receives a temporary random identifier, not a tracking cookie. Microsoft Clarity session replay stays off."
-    },
-    {
-      "id": "edge-performance",
-      "title": "Cloudflare performance",
-      "body": "Cloudflare delivers the site and processes network requests. Its separate edge performance script, when enabled by Cloudflare, can report page load timing and browser information to Cloudflare. It is distinct from optional session analytics and is not switched by this choice."
-    },
-    {
-      "id": "withdrawal",
-      "title": "Change your choice",
-      "body": "Choose Allow analytics later or select Withdraw consent at any time. Withdrawal stops reports, clears accessible site analytics cookies and browser storage entries (including legacy Clarity data) and reloads the page. To remove other cookies, use your browser settings."
-    },
-    {
-      "id": "report-retention",
-      "title": "Reports already sent",
-      "body": "Withdrawal does not erase earlier reports. Retention depends on the service and its settings; we cannot confirm a fixed period. [Contact the owner](/contact/) about access or deletion. Counts that cannot be tied to you cannot be individually removed."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "drafts",
+      "title": "Before clearing site data",
+      "body": "Export a gap plan before clearing site data so you have a separate copy of your layout. For data tied to an account, see the [privacy policy](/privacy/) or [ask about deletion](/contact/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-20"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "FrameMap Cookie Policy",
+        "url": "https://framemap.online/cookies/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "FrameMap",
+            "item": "https://framemap.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cookie Policy",
+            "item": "https://framemap.online/cookies/"
+          }
+        ]
+      }
+    ]
   }
 }

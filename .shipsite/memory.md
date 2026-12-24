@@ -19,7 +19,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Product decisions
-_(none yet)_
+- 2026-12-24 · 首页同一编号图要分开标注居中区超量与实际侵入，确认后才平移，导出沿用左端原点和图内尺寸。 — why: 床头80、中心40、左16右8、总宽52时居中两边各超2，但实际只侵左2，右移2即合格且偏心2。 (from run_577881d1-56e-design)
 
 ## Open issues
 _(none yet)_

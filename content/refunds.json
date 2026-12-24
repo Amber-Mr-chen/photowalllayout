@@ -1,41 +1,50 @@
 {
   "title": "FrameMap Refund Policy and Cancellations",
-  "description": "Refund policy for planned FrameMap wall credits: seven-day refund requests, one-time payments and consumer rights.",
-  "h1": "Refunds and Cancellations",
-  "heroText": "Each [wall credit pack](/pricing/) would be a one-time purchase. There’s no subscription to cancel or automatic renewal to stop. Single Wall and Home Pack credits are planned, not yet for sale.",
+  "description": "Check how FrameMap handles missing guide access, duplicate payments and cancellation requests for digital wall guides.",
+  "h1": "FrameMap Refund Policy",
+  "heroText": "This policy covers digital wall guides purchased through [FrameMap pricing](/pricing/). It does not affect your statutory consumer rights.",
   "ctas": [],
   "sections": [
     {
-      "id": "delivery",
-      "title": "If delivery fails",
-      "body": "If you paid but can’t access your guide, the owner will check the order and restore access or refund the purchase if the guide can’t be delivered."
+      "id": "cancellation",
+      "title": "Cancellations",
+      "body": "Purchases do not renew, so there is no subscription to cancel. If you ordered the wrong plan, [contact the owner](/contact/) before using a guide and ask for a review."
     },
     {
-      "id": "other-orders",
-      "title": "Other refund requests",
-      "body": "If you see a duplicate charge, made a purchase by mistake or aren’t satisfied, [request a refund](/refund/) for review. Request a full refund within 7 days of payment via the [contact form](/contact/). Include your order reference, not card details."
+      "id": "eligibility",
+      "title": "When payments go wrong",
+      "body": "If FrameMap cannot deliver the guide access you paid for, you’ll receive a refund. If you see two charges for the same order, ask the owner to check for a duplicate payment."
     },
     {
-      "id": "rights",
-      "title": "Your legal rights",
-      "body": "Neither this policy nor the [terms of service](/terms/) limit any cancellation or refund rights you have under applicable consumer law."
+      "id": "review",
+      "title": "Request a review",
+      "body": "Follow the [refund request steps](/refund/) so the owner can check your payment and guide usage. For the conditions that apply to using a map, see the [terms of service](/terms/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "FrameMap",
-        "item": "https://site.example/"
+        "@type": "WebPage",
+        "name": "FrameMap Refund Policy",
+        "url": "https://framemap.online/refunds/"
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Refunds and cancellations",
-        "item": "https://site.example/refunds/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "FrameMap",
+            "item": "https://framemap.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Refund Policy",
+            "item": "https://framemap.online/refunds/"
+          }
+        ]
       }
     ]
   }

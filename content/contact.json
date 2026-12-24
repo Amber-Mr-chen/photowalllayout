@@ -1,54 +1,58 @@
 {
   "title": "Contact FrameMap | Layout and Purchase Help",
-  "description": "Use the FrameMap contact form to report a measurement error, ask about planned wall credits, suggest a feature or request deletion of personal data.",
+  "description": "Contact FrameMap about a frame measurement, a hanging map order or your data. Find out which details to include in your message.",
   "h1": "Contact FrameMap",
-  "heroText": "Use this form to write to the site owner. Include a reply address you check regularly; there’s no fixed response time. Single Wall and Home Pack credits are planned, not yet for sale.",
+  "heroText": "Use this form to write to the site owner and include your email address for a reply. There’s no fixed response time.",
   "ctas": [],
   "sections": [
     {
       "id": "details",
       "title": "What to include",
-      "body": "A short description is enough to start. Leave out passwords and payment card details.",
+      "body": "Leave out passwords and card details.",
       "items": [
         {
-          "title": "Unexpected measurement",
-          "body": "Give the wall and frame dimensions, units, the result from the [gallery wall planner](/) and the value you expected."
+          "title": "Unexpected position",
+          "body": "Include the wall and frame sizes, units, spacing and frame number from the [gallery wall planner](/). Give the starting point you measured from, the result you saw and the value you expected."
         },
         {
           "title": "Missing feature",
           "body": "Describe the arrangement you wanted and where you got stuck."
         },
         {
-          "title": "Billing or guide access",
-          "body": "If you have a billing issue after launch, include your order reference and what happened after payment. For a [refund request](/refund/), mention the charge in question."
+          "title": "Purchase or refund",
+          "body": "Give the receipt reference, purchase date and what happened when you tried to open the guide. Check the [refund policy](/refunds/) for eligibility."
         },
         {
           "title": "Privacy or deletion",
-          "body": "Identify the record and what you want done with it, such as deleting a previous message. See the [privacy policy](/privacy/) for your options."
+          "body": "Identify the account and which records you want to access or delete. See [how FrameMap handles your data](/privacy/)."
         }
       ]
     },
     {
-      "id": "limits",
+      "id": "installation",
       "title": "Installation questions",
-      "body": "The owner can’t tell from a photo whether a hanging point is clear of hidden pipes or wiring. Ask a qualified installer to check in person."
+      "body": "FrameMap can’t inspect your wall remotely or certify that a fixing will hold. Ask a local installer to check the surface and hardware in person."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "FrameMap",
-        "item": "https://site.example/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Contact",
-        "item": "https://site.example/contact/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "FrameMap",
+            "item": "https://framemap.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact FrameMap",
+            "item": "https://framemap.online/contact/"
+          }
+        ]
       }
     ]
   }

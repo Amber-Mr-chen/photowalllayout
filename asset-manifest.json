@@ -1,9 +1,9 @@
 {
   "available": [
-    "/images/entities/sign-in.svg",
-    "/images/entities/downloads.svg",
-    "/images/entities/fixed-hangers-per-frame.svg",
-    "/images/entities/revised-positions.svg"
+    "/images/paper-fit.png",
+    "/images/vision-manifest.json",
+    "/images/entities/new-wall-guides.svg",
+    "/images/entities/measured-hanging-points-per-frame.svg"
   ],
   "missing": []
 }

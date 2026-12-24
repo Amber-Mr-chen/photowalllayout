@@ -1,101 +1,69 @@
 {
-  "title": "FrameMap Privacy Policy",
-  "description": "Read how FrameMap uses layout details, future purchase records and support messages, and how to ask for access, corrections or deletion.",
+  "title": "FrameMap Privacy Policy | Photos, Orders and Messages",
+  "description": "How FrameMap uses layout information, purchase records and support messages, and how to request access, corrections or deletion.",
   "h1": "FrameMap Privacy Policy",
-  "heroText": "This policy covers information you share when you plan a wall, use future wall credits or write to the owner of FrameMap. Single Wall and Home Pack credits are planned, not yet for sale.",
+  "heroText": "The [owner of FrameMap](/about/) is responsible for personal information handled through the planner, checkout and contact form.",
   "ctas": [],
   "sections": [
     {
-      "id": "projects",
-      "title": "Your wall project",
-      "body": "The [gallery wall planner](/) uses dimensions and frame positions to calculate distances. If you add photos, they provide a visual reference for the layout.",
-      "items": [
-        {
-          "title": "Room photos",
-          "body": "Crop out addresses, documents and faces you don’t need in the picture."
-        },
-        {
-          "title": "Shared devices",
-          "body": "Before leaving a shared computer, check for downloaded plans and review your [browser storage options](/cookies/)."
-        }
-      ]
+      "id": "layouts",
+      "title": "Photos and measurements",
+      "body": "The planner uses the images you choose to preview your arrangement and the dimensions you enter to calculate positions. Crop out faces, addresses and other private details you don’t need in the layout."
     },
     {
       "id": "records",
-      "title": "Orders and messages",
-      "body": "After launch, the site would use purchase records to verify paid access and investigate billing issues.",
+      "title": "Orders and support",
+      "body": "Service providers involved in hosting, sign-in and payment processing handle information needed for those tasks.",
       "items": [
         {
-          "title": "Payment processing",
-          "body": "The payment provider would handle billing details to process the charge and any refund."
+          "title": "Account and purchase records",
+          "body": "FrameMap uses account identifiers, order references, payment status and guide usage to match purchases to accounts, provide access and resolve billing issues."
         },
         {
-          "title": "Contact form",
-          "body": "The site stores your message and reply details so the owner can investigate and respond to your request."
+          "title": "Contact messages",
+          "body": "FrameMap stores the message and reply details you send through the form for the owner to review and answer. Leave payment credentials out of your message."
+        },
+        {
+          "title": "Browser data",
+          "body": "The [cookie policy](/cookies/) explains how browser settings can affect your session."
         }
       ]
     },
     {
       "id": "retention",
-      "title": "How long records stay",
-      "body": "The owner keeps support records as needed to resolve requests and may need to retain transaction records for accounting, legal obligations or payment disputes."
+      "title": "Retention and disclosure",
+      "body": "FrameMap keeps records as needed to provide access, resolve disputes and meet accounting or legal obligations. Information may be disclosed when required by law."
     },
     {
       "id": "requests",
       "title": "Your privacy choices",
-      "body": "[Contact the owner](/contact/) to ask for a copy, correction or deletion of your personal information. The owner may need to verify that the records belong to you before acting on your request."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Photos and project files are processed on your device. Usage reports do not include file names, photos, project names or measurements."
-    },
-    {
-      "id": "device-storage",
-      "title": "Necessary browser storage",
-      "body": "The planner uses browser storage for drafts and projects you save locally. Your analytics choice is kept in session storage for this tab. Closing the tab normally ends that session. Export your projects before clearing site data: clearing it can remove saved work but not downloaded files."
-    },
-    {
-      "id": "basic-counts",
-      "title": "Basic counts and session reports",
-      "body": "Basic counts can measure visits, tool starts, results and downloads without linking visits in aggregate mode. This site uses session mode instead: only Allow analytics enables usage reports to this site. Global Privacy Control and Do Not Track override consent."
-    },
-    {
-      "id": "optional-services",
-      "title": "Optional analytics on public pages",
-      "body": "With permission, the live site sends Google Analytics 4 and Plausible fixed page categories, including the planner and pricing. The planner also reports successful layout generation and PNG or SVG export when the download starts. No analytics script reads your forms. Reports exclude queries, fragments, referring URLs, names, project IDs and planner content. Both services receive network information such as IP address and browser type. Google receives a temporary random identifier, not a tracking cookie. Microsoft Clarity session replay stays off."
-    },
-    {
-      "id": "edge-performance",
-      "title": "Cloudflare performance",
-      "body": "Cloudflare delivers the site and processes network requests. Its separate edge performance script, when enabled by Cloudflare, can report page load timing and browser information to Cloudflare. It is distinct from optional session analytics and is not switched by this choice."
-    },
-    {
-      "id": "withdrawal",
-      "title": "Change your choice",
-      "body": "Choose Allow analytics later or select Withdraw consent at any time. Withdrawal stops reports, clears accessible site analytics cookies and browser storage entries (including legacy Clarity data) and reloads the page. To remove other cookies, use your browser settings."
-    },
-    {
-      "id": "report-retention",
-      "title": "Reports already sent",
-      "body": "Withdrawal does not erase earlier reports. Retention depends on the service and its settings; we cannot confirm a fixed period. [Contact the owner](/contact/) about access or deletion. Counts that cannot be tied to you cannot be individually removed."
+      "body": "[Send a privacy request](/contact/) to ask for a copy, correction or deletion of your data. Identify the account or message involved so the owner can verify your request and explain any records that must be kept."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "FrameMap",
-        "item": "https://site.example/"
+        "@type": "WebPage",
+        "name": "FrameMap Privacy Policy",
+        "url": "https://framemap.online/privacy/"
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Privacy",
-        "item": "https://site.example/privacy/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "FrameMap",
+            "item": "https://framemap.online/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy Policy",
+            "item": "https://framemap.online/privacy/"
+          }
+        ]
       }
     ]
   }
