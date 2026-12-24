@@ -19,7 +19,7 @@ async function run(phone=false){
  async function width(){if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))overflow.push(p.url())}
  async function download(button,type){const wait=p.waitForEvent('download');await button.click();const d=await wait,b=fs.readFileSync(await d.path());assert(b.length>100);if(type==='PNG'){assert.equal(b.toString('hex',0,8),'89504e470d0a1a0a');const s=sharp(b);const m=await s.metadata();assert.equal(m.width,2400);assert.equal(m.height,1350);assert((await s.stats()).channels[0].stdev>5)}else if(type==='SVG'){assert(b.toString().startsWith('<svg'));assert(b.includes('viewBox="0 0 64 36"'))}else assert.equal(JSON.parse(b).ww,64);downloads.push({name:d.suggestedFilename(),ok:true,type,bytes:b.length});return b}
  for(const route of ['/','/pricing/','/contact/','/about/','/privacy/','/terms/','/cookies/','/refund/','/refunds/']){
- await p.goto(base+route);await p.waitForTimeout(400);await width()
+ if(!chrome&&p.url()!=="about:blank")await p.waitForLoadState("networkidle");await p.waitForTimeout(1300);await p.goto(base+route);await p.waitForTimeout(400);await width()
  if(route==='/contact/'&&!phone){await l('[name=email]').fill('qa@example.org');await l('[name=message]').fill('Planner verification. No reply needed.');await click('form[data-shipsite-contact] button');await l('[data-shipsite-status]').filter({hasText:/stored|received/i}).waitFor();ok('contact','stored')}
  if(!['/','/pricing/'].includes(route))continue
  const btn=i=>out.locator('button').nth(i),photo=l('.wall image').first(),opts='.options summary'
@@ -62,13 +62,13 @@ async function run(phone=false){
  await click('[data-shipsite-example]');assert.equal(await field('wallname').inputValue(),'Above the sofa');await click('[data-tool-run]');await out.waitFor();assert.equal(await field('ww').inputValue(),'84');ok('five-frame example','84 inch wall')
  await p.getByText('Return to my draft',{exact:true}).click();assert.equal(await field('ww').inputValue(),'10')
  await fill('ww',90);const second=l('[aria-label="Frame 2 width"]');await second.fill('');await go();await l('[aria-label="Frame 2 width"]:focus').waitFor();assert.ok(await second.evaluate(el=>document.activeElement===el))
- await second.fill('13');await click('[aria-label="Copy frame 2"]');await second.fill('12');assert.equal(await l('[aria-label="Frame 3 width"]').inputValue(),'13')
+ await second.press('Control+a');await second.pressSequentially('13',{delay:70});assert.equal(await second.inputValue(),'13');await click('[aria-label="Copy frame 2"]');await l('[aria-label="Frame 3 width"]:focus').waitFor();await second.press('Control+a');await second.pressSequentially('12',{delay:70});assert.equal(await second.inputValue(),'12');assert.equal(await l('[aria-label="Frame 3 width"]').inputValue(),'13')
  await click('[aria-label="Remove frame 1"]');assert.equal(await second.inputValue(),'13')
  await click('.batch summary');for(const [i,v] of ['5','7','57'].entries())await l('.batch input').nth(i).fill(v)
  await click('.batch button');assert.equal(await l('.sizeLine').count(),60);assert.ok(await l('[aria-label="Copy frame 1"]').isDisabled());await width()
  for(const id of ['projects','tools'])assert.deepEqual(await l('section#'+id).evaluate(el=>[getComputedStyle(el).paddingBlock,getComputedStyle(el.querySelector(':scope > h2')).marginBlock]),['12px','0px 8px'])
  await click('[data-shipsite-example]');await go();await out.waitFor()
  }
- await p.waitForTimeout(400);await p.close()
+ await p.waitForTimeout(400);if(!chrome)await p.waitForLoadState("networkidle");await p.waitForTimeout(1300);await p.close()
 }
 try{await run();if(chrome)await run(true)}catch(e){console.error(e);controls.push({name:'flow',ok:false,detail:e.message.slice(0,180)})}finally{await browser.close();console.log('VERIFY_LIVE '+JSON.stringify(report));if(controls.some(c=>!c.ok)||overflow.length||failedRequests.length||consoleErrors.length)process.exitCode=1}
