@@ -270,16 +270,8 @@
     "lastModified": "2026-12-24"
   }
 ],
-  "nav": [
-  {
-    "label": "Planner",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+  "analyticsTags": {"ga4": "", "plausible": {"domain": "", "src": ""}},
+  "nav": [{"label": "Planner", "href": "/"}, {"label": "My Projects", "href": "/#projects"}, {"label": "Tools", "href": "/#tools"}, {"label": "Pricing", "href": "/pricing/"}],
   "navGroups": [],
   "navMore": [],
   "design": {

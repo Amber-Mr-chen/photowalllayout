@@ -36,6 +36,15 @@ async function run(phone=false){
  await click(opts);await fill('wallname','Studio');for(const [k,n] of Object.entries({opacity:45,pscale:95,px:2,py:3}))await fill(k,n)
  const sample={name:'room.png',mimeType:'image/png',buffer:await sharp({create:{width:640,height:480,channels:3,background:'#bbbbaa'}}).png().toBuffer()};const choose=p.waitForEvent('filechooser');await l('.photo button').first().click();await (await choose).setFiles(sample);await photo.waitFor();assert.equal(await photo.getAttribute('opacity'),'0.45');await l('.photo button').last().click();await photo.waitFor({state:'detached'})
  const data=await download(l('.options .actions button').nth(1),'JSON');assert.equal(JSON.parse(data).wallname,'Studio');await l('.options .actions button').first().click();assert.equal(await out.count(),0);const open=p.waitForEvent('filechooser');await click('.options > button');await (await open).setFiles({name:'wall.json',mimeType:'application/json',buffer:data});await out.waitFor();assert.equal(await field('wallname').inputValue(),'Studio');await click(opts);ok('save reset reopen','Studio')
+ if(route==='/'){
+  for(const w of phone?[320,390]:[1440]){
+   await p.setViewportSize({width:w,height:phone?844:900})
+   const picker=l('#version-import');await picker.focus();await width()
+   const chooser=p.waitForEvent('filechooser');await p.keyboard.press('Enter');await (await chooser).setFiles({name:'backup.json',mimeType:'application/json',buffer:data})
+   await l('#projects article h3').filter({hasText:'Studio'}).first().waitFor();await width()
+   const size=await p.evaluate(()=>document.documentElement.scrollWidth);assert.equal(size,w);ok('Keyboard backup import',`${w}px: document ${size}px, Studio`)
+  }
+ }
  await field('walls').selectOption('cm');assert.match(await out.innerText(),/132.08 cm/);await field('walls').selectOption('in');await fill('ww',90);await fill('wh',60);for(const [k,n] of Object.entries({mixed:5,grid:6,stairs:4,triptych:3})){
   const rows=l('.sizeLine')
   for(let i=await rows.count();i<n;i++)await click('[aria-label="Copy frame 1"]')

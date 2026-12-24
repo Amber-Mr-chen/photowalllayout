@@ -175,5 +175,5 @@ export default function Planner({u}:{u:UiStrings}){
  <input type="file" hidden ref={draft} accept=".json" onChange={async e=>{const a=e.target.files?.[0];e.target.value='';if(a)try{replaceProject(readProject(await a.text()));image('');select(undefined);run(true);say('')}catch{say(u.badFile)}}}/><button onClick={()=>draft.current?.click()}>{u.open}</button>
  <div className="photo" onDragOver={e=>e.preventDefault()} onDrop={e=>{e.preventDefault();loadPhoto(e.dataTransfer.files[0])}}><input type="file" hidden ref={file} data-tool-input="wallphoto" accept="image/jpeg,image/png,image/webp" onChange={e=>{loadPhoto(e.target.files?.[0]);e.target.value=''}}/><button onClick={()=>file.current?.click()}>{photo?u.change:u.choose}</button> {u.photoHint}{photo&&<button onClick={()=>image('')}>{u.removePhoto}</button>}</div><div className="pair">{num('opacity')}{num('pscale')}{num('px')}{num('py')}</div></details>
  {msg&&<p role="alert">{msg}</p>}
- </div><PrintPlan wall={p} layout={done?r:undefined}/><Library p={p} load={load} download={backup}/><WallTools load={load}/></>
+ </div><PrintPlan wall={p} layout={done?r:undefined}/><Library u={u} p={p} load={load} download={backup}/><WallTools load={load}/></>
 }

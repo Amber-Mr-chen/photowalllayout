@@ -1,7 +1,9 @@
+import {auth} from './auth.mjs'
 const reply=(data,status=200)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}})
 const id=()=>crypto.randomUUID().replaceAll('-','').slice(0,16)
 export async function api(request,env){
  const url=new URL(request.url), route=url.pathname, headers=request.headers
+ if(route.startsWith('/api/auth/')||route==='/api/projects')return auth(request,env,reply)
  if(route==='/api/pay/status')return reply({keysBound:false,ready:false,mode:'setup',products:[],project:env.SHIPSITE_PROJECT_ID})
  if(route==='/api/pay/plan')return reply({signedIn:false,plan:'free',plans:[]})
  if(['/api/pay/checkout','/api/pay/portal','/api/pay/return'].includes(route))return Response.redirect(url.origin+'/pricing/',303)

@@ -1,51 +1,25 @@
 {
-  "title": "FrameMap Cookie Policy | Sessions and Browser Storage",
-  "description": "How cookies can affect sign-in and checkout on FrameMap, and what to save before clearing browser data.",
-  "h1": "FrameMap Cookie Policy",
-  "heroText": "Cookies are small records a website can ask your browser to keep. On a shared device, anyone using the same browser profile may have access to an open session.",
+  "title": "Cookie Policy — FrameMap",
+  "description": "Cookie Policy for FrameMap: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for FrameMap. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "session",
-      "title": "Sign-in and checkout",
-      "body": "Session cookies can keep you signed in as you move between the [planner](/) and checkout. Payment providers may also use cookies to detect fraud and complete a transaction."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "choices",
-      "title": "Your browser settings",
-      "body": "You can inspect, block or remove site data in your browser’s privacy settings. Blocking essential cookies may interrupt a purchase or require you to sign in again."
-    },
-    {
-      "id": "drafts",
-      "title": "Before clearing site data",
-      "body": "Export a gap plan before clearing site data so you have a separate copy of your layout. For data tied to an account, see the [privacy policy](/privacy/) or [ask about deletion](/contact/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "name": "FrameMap Cookie Policy",
-        "url": "https://framemap.online/cookies/"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "FrameMap",
-            "item": "https://framemap.online/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Cookie Policy",
-            "item": "https://framemap.online/cookies/"
-          }
-        ]
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-24"
   }
 }

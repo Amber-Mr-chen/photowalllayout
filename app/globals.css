@@ -131,3 +131,7 @@ section:is(#projects, #tools) > h2 { margin-block: 0 8px; }
 .ss-plan-action>*{display:grid;place-items:center;min-height:48px;border-radius:var(--radius,12px)}
 .ss-plan-action a,.ss-plan-action a:visited{background:#073f32;color:white;font-weight:700}
 .ss-plan-action a:is(:hover,:focus-visible,:active){background:#04291f;color:white;text-decoration:underline}
+/* The backup picker participates in normal layout, even inside the planner. */
+#projects #version-import{position:static;display:block;opacity:1;inline-size:100%;max-inline-size:100%;min-inline-size:0;height:auto;cursor:pointer;overflow:hidden;clip-path:none;pointer-events:auto}
+#version-import::file-selector-button{font:inherit;color:white;background:var(--sea);border:0;border-radius:5px;padding:8px 12px;cursor:pointer}
+#projects #version-import:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
