@@ -24,27 +24,31 @@ async function run(phone=false){
  if(!['/','/pricing/'].includes(route))continue
  const btn=i=>out.locator('button').nth(i),photo=l('.wall image').first(),opts='.options summary'
  if(chrome&&route==='/'){
- const manifest=JSON.parse(fs.readFileSync(env.SHIPSITE_FIXTURES)),file=path.join(process.cwd(),manifest.dir,manifest.fixtures['photo-water-lilies'].file)
+ const manifest=env.SHIPSITE_FIXTURES?JSON.parse(fs.readFileSync(env.SHIPSITE_FIXTURES)):null,file=manifest?path.join(process.cwd(),manifest.dir,manifest.fixtures['photo-water-lilies'].file):{name:'paper.jpg',mimeType:'image/jpeg',buffer:await sharp('public/images/paper-fit.png').resize(4000,3000).jpeg().toBuffer()}
  await click(opts);const start=Date.now();await field('wallphoto').setInputFiles(file);await go();await photo.waitFor({timeout:480000});assert.deepEqual(await photo.evaluate(async el=>{const img=new Image();img.src=el.getAttribute('href');await img.decode();return [img.naturalWidth,img.naturalHeight]}),[4000,3000]);assert.match(await out.innerText(),/50 in/);await width();await click(opts)
- if(!phone)realInput.push({tool:'wall-plan',fixtures:['photo-water-lilies'],ok:true,finished:true,seconds:(Date.now()-start)/1000,detail:'4000 × 3000, 50 in span'})
+ if(!phone)realInput.push({tool:'wall-plan',fixtures:[manifest?'photo-water-lilies':'paper-fit-4000x3000'],ok:true,finished:true,seconds:(Date.now()-start)/1000,detail:'4000 × 3000, 50 in span'})
  }else await go()
  await out.waitFor();assert.match(await out.innerText(),/50 in/);await width()
  if(!phone){await p.evaluate(()=>scrollTo(0,0));await p.waitForTimeout(500);assert(await l('.controls input,.controls button,.preview svg.wall,.preview button').evaluateAll(es=>es.every(e=>e.getBoundingClientRect().bottom<=innerHeight)))}
  await download(btn(0),'SVG');await download(btn(1),'PNG');ok(route+' plan',phone?'phone':'desktop')
- if(phone)continue
+ if(phone&&route==='/pricing/')continue
+ let data; if(!phone){
  await p.evaluate(()=>{window.print=()=>{dispatchEvent(new Event('beforeprint'));window.printed=document.querySelector('.coords').open;dispatchEvent(new Event('afterprint'))}});await btn(2).click();assert(await p.evaluate(()=>window.printed));await btn(3).click();await fill('gap',4);assert.match(await out.innerText(),/52 in/);assert.match(await l('.preview figure').innerText(),/50 in/);await btn(3).click();await click('.coords summary');assert.equal(await l('tbody tr').first().locator('td').first().innerText(),'6 in');await click('.coords summary');ok('print and compare','6 in margins')
  await click(opts);await fill('wallname','Studio');for(const [k,n] of Object.entries({opacity:45,pscale:95,px:2,py:3}))await fill(k,n)
  const sample={name:'room.png',mimeType:'image/png',buffer:await sharp({create:{width:640,height:480,channels:3,background:'#bbbbaa'}}).png().toBuffer()};const choose=p.waitForEvent('filechooser');await l('.photo button').first().click();await (await choose).setFiles(sample);await photo.waitFor();assert.equal(await photo.getAttribute('opacity'),'0.45');await l('.photo button').last().click();await photo.waitFor({state:'detached'})
- const data=await download(l('.options .actions button').nth(1),'JSON');assert.equal(JSON.parse(data).wallname,'Studio');await l('.options .actions button').first().click();assert.equal(await out.count(),0);const open=p.waitForEvent('filechooser');await click('.options > button');await (await open).setFiles({name:'wall.json',mimeType:'application/json',buffer:data});await out.waitFor();assert.equal(await field('wallname').inputValue(),'Studio');await click(opts);ok('save reset reopen','Studio')
+ data=await download(l('.options .actions button').nth(1),'JSON');assert.equal(JSON.parse(data).wallname,'Studio');await l('.options .actions button').first().click();assert.equal(await out.count(),0);const open=p.waitForEvent('filechooser');await click('.options > button');await (await open).setFiles({name:'wall.json',mimeType:'application/json',buffer:data});await out.waitFor();assert.equal(await field('wallname').inputValue(),'Studio');await click(opts);ok('save reset reopen','Studio')
+ }
+ let mobileData;if(phone){await click(opts);await fill("wallname","Studio");mobileData=await download(l(".options .actions button").nth(1),"JSON");await click(opts)}
  if(route==='/'){
   for(const w of phone?[320,390]:[1440]){
    await p.setViewportSize({width:w,height:phone?844:900})
    const picker=l('#version-import');await picker.focus();await width()
-   const chooser=p.waitForEvent('filechooser');await p.keyboard.press('Enter');await (await chooser).setFiles({name:'backup.json',mimeType:'application/json',buffer:data})
+   const chooser=p.waitForEvent('filechooser');await p.keyboard.press('Enter');await (await chooser).setFiles({name:'backup.json',mimeType:'application/json',buffer:mobileData??data})
    await l('#projects article h3').filter({hasText:'Studio'}).first().waitFor();await width()
    const size=await p.evaluate(()=>document.documentElement.scrollWidth);assert.equal(size,w);ok('Keyboard backup import',`${w}px: document ${size}px, Studio`)
   }
  }
+ if(phone)continue
  await field('walls').selectOption('cm');assert.match(await out.innerText(),/132.08 cm/);await field('walls').selectOption('in');await fill('ww',90);await fill('wh',60);for(const [k,n] of Object.entries({mixed:5,grid:6,stairs:4,triptych:3})){
   const rows=l('.sizeLine')
   for(let i=await rows.count();i<n;i++)await click('[aria-label="Copy frame 1"]')

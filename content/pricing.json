@@ -8,20 +8,6 @@
       "label": "Plan my wall free",
       "href": "/",
       "primary": false
-    },
-    {
-      "label": "Buy Single Wall",
-      "href": "/pricing/?plan=single_wall",
-      "primary": true,
-      "action": "checkout",
-      "product": "single_wall"
-    },
-    {
-      "label": "Buy Home Pack",
-      "href": "/pricing/?plan=home_pack",
-      "primary": false,
-      "action": "checkout",
-      "product": "home_pack"
     }
   ],
   "sections": [

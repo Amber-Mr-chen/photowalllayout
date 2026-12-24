@@ -1,5 +1,5 @@
 'use client'
-import {useRef,useState} from 'react'
+import {useRef,useState,useEffect} from 'react'
 import {initial,arrange,convert,framesFor,readProject,round,type Project,type Frame} from '@/lib/wall'
 import type {UiStrings} from '@/lib/ui-strings'
 import {plannerSuccess} from '../AnalyticsTags'
@@ -60,6 +60,14 @@ function PrintPlan({wall:{ww,wh,walls},layout}:{wall:Project;layout?:Layout}){
 }
 
 export default function Planner({u}:{u:UiStrings}){
+ useEffect(()=>{
+   let opened: HTMLDetailsElement[]=[]
+   const show=()=>{for(const d of document.querySelectorAll<HTMLDetailsElement>('details.coords:not([open])')){d.open=true;opened.push(d)}}
+   const restore=()=>{opened.forEach(d=>d.open=false);opened=[]}
+   window.addEventListener('beforeprint',show);window.addEventListener('afterprint',restore)
+   return ()=>{window.removeEventListener('beforeprint',show);window.removeEventListener('afterprint',restore)}
+ },[])
+
  const [p,set]=useState(initial),[pinned,pin]=useState<Project>(),[index,select]=useState<number>(),[photo,image]=useState(''),[msg,say]=useState(''),[group,together]=useState(false),[ran,run]=useState(false)
  const [emptyOffset,clearOffset]=useState<string>()
  const next=useRef(100),[ids,identify]=useState(initial.frames.map((_,i)=>i))

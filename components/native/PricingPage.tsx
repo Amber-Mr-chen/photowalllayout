@@ -1,3 +1,5 @@
+import Planner from "./Planner"
+import {uiStringsFor} from "@/lib/ui-strings"
 import {SiteHeader,SiteFooter} from '../site/SiteChrome'
 import {Copy} from './Copy'
 import type {NativeRouteProps} from './registry'
@@ -13,9 +15,9 @@ export default function Page(p:NativeRouteProps){
   const c=p.content
   return <><SiteHeader {...p}/><main id="main">
     <div className="ss-container wall-preview">
-      <h1>{c.h1}</h1><p className="intro">{inline(c.heroText)}</p>
+      <h1>{c.h1}</h1><div id="planner"><Planner u={uiStringsFor("en")}/></div><p className="intro">{inline(c.heroText)}</p>
       <nav aria-label="Jump to plan" className="plan-links">{plans.map(plan=><a key={plan.id} href={'#'+plan.id}>{plan.name}</a>)}</nav>
-      <Plans>{plans.map(({id,name,price,period,terms,features})=><PlanCard key={id} name={<span id={id}>{name}</span>} price={price} period={period} terms={terms} features={features} featured={id==='single'} action={id==='free'?<a className="ss-primary" href="/#planner">Start planning free</a>:<strong>Coming soon</strong>}/>)}</Plans>
+      <Plans>{plans.map(({id,name,price,period,terms,features})=><PlanCard key={id} name={<span id={id}>{name}</span>} price={price} period={period} terms={terms} features={features} featured={id==='single'} action={id==='free'?<a className="ss-primary" href="#planner">Start planning free</a>:<strong>Coming soon</strong>}/>)}</Plans>
     </div>
     <Copy c={c}/>
   </main><SiteFooter {...p}/></>
