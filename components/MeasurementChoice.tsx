@@ -3,7 +3,6 @@ import {useEffect,useState} from 'react'
 import {allowMeasurement,privacySignal} from '@/lib/shipsite-events'
 import {clearAnalytics} from '@/lib/clear-analytics'
 import config from '@/lib/site-config.json'
-import AnalyticsTags from './AnalyticsTags'
 
 const key='wall-measurement-v2'
 const session=String(config.runtimePrivacy.analytics)==='session'
@@ -24,6 +23,7 @@ export default function MeasurementChoice(){
   const next=privacySignal()?'blocked':value
   if(config.analyticsTags.ga4) Reflect.set(window,'ga-disable-'+config.analyticsTags.ga4,next!=='allow')
   allowMeasurement(next==='allow')
+  if(next==='allow') window.dispatchEvent(new Event('measurement-allowed'))
   if(next!=='allow') clearAnalytics()
   try {
    if(next==='allow'||next==='decline') sessionStorage.setItem(key,next)
@@ -45,10 +45,10 @@ export default function MeasurementChoice(){
  if(!session) return null
  return <details className="ss-container"><summary>Cookie preferences</summary><div className="ss-cluster">
   {choice==='blocked'? 'Analytics off by browser preference.' : choice==='allow'? <>
-   <AnalyticsTags/> Session analytics on. Google Analytics 4 and Plausible count public page views, layouts generated and image exports. Microsoft Clarity replay is paused.
+   Session analytics on. Google Analytics 4 and Plausible count public page views, layouts generated and image exports. Microsoft Clarity records session interactions.
    <button type="button" className="ss-secondary" onClick={()=>choose('decline',true)}>Withdraw consent</button>
   </> : <>
-   {choice==='decline'?'Session analytics off. ':''}Allow session reports and let Google Analytics 4 and Plausible count public page views, generated layouts and image exports? Microsoft Clarity replay is paused. The planner works either way. <a href="/cookies/">Cookie details</a>
+   {choice==='decline'?'Session analytics off. ':''}Allow session reports and let Google Analytics 4 and Plausible count public page views, generated layouts and image exports? Microsoft Clarity records session interactions. The planner works either way. <a href="/cookies/">Cookie details</a>
    <button type="button" className="ss-secondary" onClick={()=>choose('allow')}>Allow analytics</button>
    {choice==='ask'&&<button type="button" className="ss-secondary" onClick={()=>choose('decline')}>Decline analytics</button>}
   </>}
