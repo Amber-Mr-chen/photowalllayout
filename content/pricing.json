@@ -14,21 +14,34 @@
     {
       "id": "plans",
       "title": "Choose your project",
-      "body": "Check the total before you pay.",
-      "items": [
-        {
-          "title": "Free · Layout planning",
-          "body": "$0. Try templates with your own photos, compare drafts and export a gap plan."
-        },
-        {
-          "title": "Single Wall · One arrangement",
-          "body": "$1.99 once. Print a hanger map for the wall you’ve laid out, using measurements from the backs of your frames."
-        },
-        {
-          "title": "Home Pack · Several rooms",
-          "body": "$4.49 once. Prepare separate maps for different walls at about $0.90 per guide when you use the full pack. Best value per guide."
-        }
-      ]
+      "table": {
+        "caption": "Project types",
+        "columns": [
+          "Plan",
+          "Project"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free · Layout planning",
+              "Try templates with your own photos, compare drafts and export a gap plan."
+            ]
+          },
+          {
+            "cells": [
+              "Single Wall · One arrangement",
+              "Print a hanger map for the wall you’ve laid out, using measurements from the backs of your frames."
+            ]
+          },
+          {
+            "cells": [
+              "Home Pack · Several rooms",
+              "Prepare separate maps for different walls at about $0.90 per guide when you use the full pack. Best value per guide."
+            ]
+          }
+        ]
+      },
+      "body": "Check the total before you pay."
     },
     {
       "id": "comparison",

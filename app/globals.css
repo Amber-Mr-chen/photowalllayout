@@ -116,6 +116,7 @@ section:is(#projects, #tools) > h2 { margin-block: 0 8px; }
 .frameList :focus-visible{outline-offset:-3px}
 .sizeLine{grid-template-columns:2ch minmax(0,1fr) auto minmax(0,1fr) auto auto;font-size:14px;padding:2px 3px}
 .steps :is(input:not([type=checkbox]),select,button){min-height:40px;min-width:0;padding:4px;font-size:16px;margin-top:0}
+.sizeLine button:first-of-type{padding-inline:var(--ss-related)}
 .steps input::-webkit-inner-spin-button{appearance:none}
 .steps input[aria-invalid=true]{border-color:#952412;background:#fff4ed}
 .steps summary{padding:2px 0;color:var(--sea)}
