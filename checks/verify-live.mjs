@@ -21,7 +21,8 @@ async function run(phone=false){
  for(const route of ['/','/pricing/','/contact/','/about/','/privacy/','/terms/','/cookies/','/refund/','/refunds/']){
  if(!chrome&&p.url()!=="about:blank")await p.waitForLoadState("networkidle");await p.waitForTimeout(1300);await p.goto(base+route);await p.waitForTimeout(400);await width()
  if(route==='/contact/'&&!phone){await l('[name=email]').fill('qa@example.org');await l('[name=message]').fill('Planner verification. No reply needed.');await click('form[data-shipsite-contact] button');await l('[data-shipsite-status]').filter({hasText:/stored|received/i}).waitFor();ok('contact','stored')}
- if(!['/','/pricing/'].includes(route))continue
+ if(route==='/pricing/'){assert.equal(await l('.ss-primary[href="/"]').count(),1);for(const name of ['Free','Single Wall','Home Pack'])assert(await p.getByText(name,{exact:true}).count()>0);assert.equal(await l('[data-tool-run]').count(),0);ok('pricing','three plans, free planner link, sales unavailable')}
+ if(route!=='/')continue
  const btn=i=>out.locator('button').nth(i),photo=l('.wall image').first(),opts='.options summary'
  if(chrome&&route==='/'){
  const manifest=env.SHIPSITE_FIXTURES?JSON.parse(fs.readFileSync(env.SHIPSITE_FIXTURES)):null,file=manifest?path.join(process.cwd(),manifest.dir,manifest.fixtures['photo-water-lilies'].file):{name:'paper.jpg',mimeType:'image/jpeg',buffer:await sharp('public/images/paper-fit.png').resize(4000,3000).jpeg().toBuffer()}

@@ -17,6 +17,7 @@
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
+ contactEmail:"Email",contactMessage:"Message",contactSend:"Send message",contactSending:"Sending…",contactStored:"Message received. Thank you.",contactFailed:"Your message was not sent. Check your connection and try again. Your text is still here.",
  cloudTitle:"Private projects",cloudNote:"Save a copy to your account to open on another device. Room photos stay here.",cloudSave:"Save to account",cloudDelete:"Delete from account",cloudAsk:"Delete this account copy on all devices?",cloudOpen:"Continue editing",cloudError:"Could not update private projects. Check your connection and try again.",cloudRefresh:"Refresh projects",cloudSaved:"Saved to your account.",cloudDeleted:"Account copy deleted.",cloudInvalid:"Check the project name and measurements.",
   brandTitle:"FrameMap",skipMain:"Skip to content",navMenu:"Menu",faqTitle:"Frequently asked questions",
   scaled:'Scaled wall layout',edit:'Edit frame',wall:'Wall',span:'Span',gap:'Frame gap',left:'Left',right:'Right',top:'Top',bottom:'Bottom',
