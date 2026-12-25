@@ -19,7 +19,7 @@ export default function Library({p,load,download,u}:{u:UiStrings;p:Project;load:
  <button onClick={()=>{if(confirm('Replace the current draft with this version?'))load(v)}}>Continue editing</button>
  <button onClick={()=>download(v)}>Export JSON</button>
  <button onClick={()=>{if(confirm(`Delete this version of ${v.wallname}?`))try{localStorage.removeItem(key);refresh();status('Version deleted.')}catch{status('Could not delete. Check storage permissions.')}}}>Delete</button></article>)}
- {account.status==="signed-in" && <Private key={account.user.email} u={u} p={{...p,wallname:name.trim()}} load={load}/>}
+ {process.env.NEXT_PUBLIC_BUILD_ENV==='preview' && account.status==="signed-in" && <Private key={account.user.email} u={u} p={{...p,wallname:name.trim()}} load={load}/>}
  </section>
 }
 type Entry={id:string;saved:number;project:Project}

@@ -6,6 +6,20 @@ export async function auth(r,env,json){
  const {origin,pathname:path,searchParams:q}=new URL(r.url),db=env.DB,ready=Boolean(db&&env.GOOGLE_CLIENT_ID&&env.GOOGLE_CLIENT_SECRET)
  if(path==='/api/auth/config')return json({sign_in_ready:ready})
  if(r.method!=='GET'&&r.headers.get('Origin')!==origin)return json({error:'origin'},403)
+ if(path==='/api/projects'){
+  if(env.SHIPSITE_ENVIRONMENT!=='preview')return json({error:'unavailable'},404)
+  if(env.SHIPSITE_SIGN_IN_BROKER && env.SHIPSITE_SIGN_IN_BROKER_KEY){
+   const value=cookie(r,'shipsite_session')
+   if(!db||!(/^[A-Za-z0-9_-]{16,128}$/).test(value))return json({error:'unauthorized'},401)
+   const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))
+   const hash=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')
+   const row=await db.prepare('SELECT user_sub,expires_at FROM shipsite_sessions WHERE token_hash=? LIMIT 1').bind(hash).first()
+   const exp=row?.expires_at
+   const until=typeof exp==='number'?(exp<1e12?exp*1000:exp):Date.parse(exp)
+   if(!row?.user_sub||!(until>Date.now()))return json({error:'unauthorized'},401)
+   return projects(r,db,row.user_sub)
+  }
+ }
  const token=cookie(r,'__Host-fm'),now=Date.now(),session=token&&await db.prepare('SELECT owner,profile FROM fm_sessions WHERE token=? AND expires>?').bind(token,now).first()
  if(path==='/api/projects')return projects(r,db,session?.owner)
  if(path==='/api/auth/me')return json(session?{signedIn:true,user:JSON.parse(session.profile),plan:'free',subscription:false}:{signedIn:false},session?200:401)
