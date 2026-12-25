@@ -1,75 +1,56 @@
 {
-  "title": "FrameMap Gallery Wall Planner Pricing | Printable Hanger Maps",
-  "description": "FrameMap gallery wall planner pricing for a single project or several rooms. Compare free gap plans with printable maps of your measured hanging points.",
-  "h1": "FrameMap Gallery Wall Planner Pricing",
-  "heroText": "Choose a plan based on how many walls you’re ready to hang. If you’re still trying arrangements, start with Free.",
-  "ctas": [
-    {
-      "label": "Plan my wall free",
-      "href": "/",
-      "primary": false
-    }
-  ],
+  "title": "FrameMap Gallery Wall Planner Pricing",
+  "description": "FrameMap gallery wall planner pricing: compare Single Wall and Home Pack for printable hanging guides, and check billing and refund terms.",
+  "h1": "FrameMap Pricing",
+  "heroText": "FrameMap gallery wall planner pricing is for people ready to turn an arrangement into a hanging guide, whether the project covers one wall or several rooms.",
+  "ctas": [],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose your project",
-      "table": {
-        "caption": "Project types",
-        "columns": [
-          "Plan",
-          "Project"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Free · Layout planning",
-              "Try templates with your own photos, compare drafts and export a gap plan."
-            ]
-          },
-          {
-            "cells": [
-              "Single Wall · One arrangement",
-              "Print a hanger map for the wall you’ve laid out, using measurements from the backs of your frames."
-            ]
-          },
-          {
-            "cells": [
-              "Home Pack · Several rooms",
-              "Prepare separate maps for different walls at about $0.90 per guide when you use the full pack. Best value per guide."
-            ]
-          }
-        ]
-      },
-      "body": "Check the total before you pay."
+      "title": "Choose your pack",
+      "body": "Keep arranging with the [free gallery wall planner](/), or choose a guide pack for installation measurements.",
+      "items": [
+        {
+          "title": "Single Wall",
+          "body": "$1.99 once. For one arrangement: turn your layout into a numbered hanging map. Includes calibrated full-size tiled PDF printing and revision comparisons."
+        },
+        {
+          "title": "Home Pack",
+          "body": "$4.49 once. For several rooms: prepare hanging maps with a multi-room checklist. Includes the Single Wall guide features."
+        }
+      ]
     },
     {
       "id": "comparison",
-      "title": "Compare guide options",
-      "body": "Match the guide to the hardware on your frames.",
+      "title": "Compare guide packs",
+      "body": "Both paid packs support up to 60 frames per wall and 2 hanging points per frame.",
       "table": {
-        "caption": "What each plan covers",
+        "caption": "What differs between packs",
         "columns": [
-          "Feature",
-          "Free",
+          "Included",
           "Single Wall",
           "Home Pack"
         ],
         "rows": [
           {
             "cells": [
-              "New wall guides",
-              "0",
+              "Wall credits",
               "1",
               "5"
             ]
           },
           {
             "cells": [
-              "Measured hanging points per frame",
-              "None",
-              "One or two",
-              "One or two"
+              "Combined export walls",
+              "Not included",
+              "5"
+            ]
+          },
+          {
+            "cells": [
+              "Multi-room checklist",
+              "Not included",
+              "Included"
             ]
           }
         ]
@@ -78,21 +59,21 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "For help matching a payment to a purchase, [contact FrameMap](/contact/)."
+      "body": "For an order-specific question, write through the [FrameMap contact form](/contact/) with your receipt reference."
     }
   ],
   "faq": [
     {
-      "question": "Do I need to cancel after my project?",
-      "answer": "No. Neither purchase renews automatically."
+      "question": "Will I be charged again automatically?",
+      "answer": "No. These are one-time purchases, not subscriptions. There is no recurring payment to cancel."
     },
     {
-      "question": "What if I paid but didn’t get my guide?",
-      "answer": "Request delivery or a refund under the [refund policy](/refunds/)."
+      "question": "What if I buy the wrong pack?",
+      "answer": "Ask for a review before using a guide. The [refund policy](/refunds/) explains how order problems are handled."
     },
     {
-      "question": "What should I send about a duplicate charge?",
-      "answer": "Include the receipt references and dates for both charges. See [refund help](/refund/) for details."
+      "question": "What if payment succeeds but guide access does not arrive?",
+      "answer": "Request delivery or a refund. Keep the receipt reference and describe the access problem; do not send card details."
     }
   ],
   "schema": {
@@ -100,47 +81,24 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": "https://framemap.online/#application",
         "name": "FrameMap",
-        "applicationCategory": "DesignApplication",
-        "operatingSystem": "Web",
         "url": "https://framemap.online/",
+        "applicationCategory": "DesignApplication",
         "offers": [
           {
             "@type": "Offer",
-            "name": "Free",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          {
-            "@type": "Offer",
             "name": "Single Wall",
-            "description": "One-time purchase for one new wall guide",
             "price": "1.99",
-            "priceCurrency": "USD"
+            "priceCurrency": "USD",
+            "description": "One-time purchase"
           },
           {
             "@type": "Offer",
             "name": "Home Pack",
-            "description": "One-time purchase for five new wall guides",
             "price": "4.49",
-            "priceCurrency": "USD"
-          }
-        ]
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "FrameMap",
-            "item": "https://framemap.online/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Pricing",
-            "item": "https://framemap.online/pricing/"
+            "priceCurrency": "USD",
+            "description": "One-time purchase"
           }
         ]
       },
@@ -149,26 +107,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Do I need to cancel after my project?",
+            "name": "Will I be charged again automatically?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. Neither purchase renews automatically."
+              "text": "No. These are one-time purchases, not subscriptions. There is no recurring payment to cancel."
             }
           },
           {
             "@type": "Question",
-            "name": "What if I paid but didn’t get my guide?",
+            "name": "What if I buy the wrong pack?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Request delivery or a refund under the refund policy."
+              "text": "Ask for a review before using a guide. The refund policy explains how order problems are handled."
             }
           },
           {
             "@type": "Question",
-            "name": "What should I send about a duplicate charge?",
+            "name": "What if payment succeeds but guide access does not arrive?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Include the receipt references and dates for both charges. See refund help for details."
+              "text": "Request delivery or a refund. Keep the receipt reference and describe the access problem; do not send card details."
             }
           }
         ]

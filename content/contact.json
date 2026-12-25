@@ -1,58 +1,48 @@
 {
-  "title": "Contact FrameMap | Layout and Purchase Help",
-  "description": "Contact FrameMap about a frame measurement, a hanging map order or your data. Find out which details to include in your message.",
+  "title": "FrameMap Contact | Planner and Purchase Help",
+  "description": "Contact FrameMap through the message form for layout errors, account and project help, purchase questions or privacy requests.",
   "h1": "Contact FrameMap",
-  "heroText": "Use this form to write to the site owner and include your email address for a reply. There’s no fixed response time.",
+  "heroText": "Write to FrameMap through the message form on this page. Include the details below so your request can be investigated; never send passwords or full payment card details.",
   "ctas": [],
   "sections": [
     {
-      "id": "details",
+      "id": "message-details",
       "title": "What to include",
-      "body": "Leave out passwords and card details.",
+      "body": "Describe what happened and what you need help with.",
       "items": [
         {
-          "title": "Unexpected position",
-          "body": "Include the wall and frame sizes, units, spacing and frame number from the [gallery wall planner](/). Give the starting point you measured from, the result you saw and the value you expected."
+          "title": "Layout results or missing features",
+          "body": "For an unexpected result, include your measurements, units, result and expected result. For a feature request, describe the wall-planning task you could not finish."
         },
         {
-          "title": "Missing feature",
-          "body": "Describe the arrangement you wanted and where you got stuck."
+          "title": "Accounts and saved projects",
+          "body": "Include the sign-in step that failed, any error message, and whether the project was saved locally or to your account. Identify the affected project without attaching original photos."
         },
         {
-          "title": "Purchase or refund",
-          "body": "Give the receipt reference, purchase date and what happened when you tried to open the guide. Check the [refund policy](/refunds/) for eligibility."
+          "title": "Purchases and delivery",
+          "body": "Include your order reference, purchase date and the guide or wall affected. Explain whether payment, access or delivery failed. For a refund, see the [refund policy](/refunds/)."
         },
         {
           "title": "Privacy or deletion",
-          "body": "Identify the account and which records you want to access or delete. See [how FrameMap handles your data](/privacy/)."
+          "body": "Describe the information you want accessed or deleted and identify the relevant account. Read the [privacy policy](/privacy/) for how your information is handled."
         }
       ]
     },
     {
-      "id": "installation",
-      "title": "Installation questions",
-      "body": "FrameMap can’t inspect your wall remotely or certify that a fixing will hold. Ask a local installer to check the surface and hardware in person."
+      "id": "help-boundary",
+      "title": "Where help stops",
+      "body": "FrameMap cannot inspect your wall, choose structural fixings or locate hidden cables and pipes. Ask a qualified installer about mounting safety; use the [gallery wall planner](/) for layout calculations."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "FrameMap",
-            "item": "https://framemap.online/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Contact FrameMap",
-            "item": "https://framemap.online/contact/"
-          }
-        ]
+        "@type": "ContactPage",
+        "@id": "https://framemap.online/contact/#page",
+        "url": "https://framemap.online/contact/",
+        "name": "Contact FrameMap",
+        "description": "Message FrameMap about planner results, account projects, purchases or privacy requests."
       }
     ]
   }

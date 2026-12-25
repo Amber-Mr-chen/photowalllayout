@@ -2,8 +2,9 @@
   "available": [
     "/images/paper-fit.png",
     "/images/vision-manifest.json",
-    "/images/entities/new-wall-guides.svg",
-    "/images/entities/measured-hanging-points-per-frame.svg"
+    "/images/entities/wall-credits.svg",
+    "/images/entities/combined-export-walls.svg",
+    "/images/entities/multi-room-checklist.svg"
   ],
   "missing": []
 }

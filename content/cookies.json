@@ -1,25 +1,48 @@
 {
-  "title": "Cookie Policy — FrameMap",
-  "description": "Cookie Policy for FrameMap: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for FrameMap. Practices change only after this page is updated.",
+  "title": "FrameMap Cookies and Storage",
+  "description": "How FrameMap uses browser storage for local projects and counts visits without non-essential cookies or visitor identifiers.",
+  "h1": "FrameMap Cookies and Storage",
+  "heroText": "This page explains browser data associated with using FrameMap and how to protect locally saved planning work.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "local-projects",
+      "title": "Locally saved projects",
+      "body": "Browser-saved planning versions stay on that device and exclude room photos. Keep a project backup before clearing browser data; a local copy is not the same as an account-saved project."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "cookies",
+      "title": "Cookies and aggregate counts",
+      "body": "FrameMap uses no non-essential cookies. Aggregate page-view and click counts use no cookies, visitor or session identifier, or device storage.",
+      "items": [
+        {
+          "title": "Unlinked counts",
+          "body": "Individual counts are not linked to each other or to you."
+        },
+        {
+          "title": "Browser privacy signals",
+          "body": "Browsers sending Do Not Track or Global Privacy Control are not counted."
+        },
+        {
+          "title": "Changes to optional tracking",
+          "body": "If analytics or advertising cookies are introduced, this policy will be updated first and consent collected where required."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Storage and privacy questions",
+      "body": "See the [Privacy Policy](/privacy/) for personal information requests. For a storage problem, use the [contact form](/contact/) and include your browser and what disappeared, without sending private photos."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-24"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "url": "https://framemap.online/cookies/",
+        "name": "FrameMap Cookies and Storage"
+      }
+    ]
   }
 }

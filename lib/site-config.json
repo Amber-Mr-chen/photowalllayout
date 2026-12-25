@@ -1,351 +1,696 @@
 {
-  "title": "Free Gallery Wall Planner to Scale | FrameMap",
-  "description": "Plan a gallery wall with your own frame sizes. Check spacing and clearances, then download numbered measurements from one reference edge.",
+  "title": "FrameMap Gallery Wall Planner",
+  "description": "Plan a gallery wall to scale, check frame spacing and clearances, and measure every frame from one reference edge.",
   "brandName": "FrameMap",
   "domain": "framemap.online",
   "language": "en",
   "locales": [],
   "routes": [
-    {
-      "path": "/",
-      "contentKey": "home",
-      "title": "Free Gallery Wall Planner to Scale | FrameMap",
-      "description": "Use the free FrameMap gallery wall planner to arrange your own frames to scale, check gaps above furniture and print numbered frame positions before you hang.",
-      "index": true,
-      "canonical": "/",
-      "navLabel": "Planner",
-      "role": "home",
-      "routeArchetype": "home_tool",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "1a2e8d0f91840b00656119fd53726ab9796838e4de74c855c8d3a72223c45227",
-      "requiredStates": [
-        "empty",
-        "selected_or_uploaded",
-        "processing",
-        "success",
-        "validation_error",
-        "runtime_error",
-        "reset"
-      ],
-      "requiredActions": [
-        "select_or_upload",
-        "preview_source",
-        "start_or_confirm_processing",
-        "preview_result",
-        "download",
-        "replace_or_reset"
-      ],
-      "copyContractRef": "copy:850fe14bc9f5042942b0e0aa5d0f217a12fb5e9b67661d896ae58801d3f2c105",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/pricing/",
-      "contentKey": "pricing",
-      "title": "FrameMap Gallery Wall Planner Pricing | Printable Hanger Maps",
-      "description": "FrameMap gallery wall planner pricing for a single project or several rooms. Compare free gap plans with printable maps of your measured hanging points.",
-      "index": true,
-      "canonical": "/pricing/",
-      "navLabel": "Pricing",
-      "role": "pricing",
-      "routeArchetype": "pricing",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/pricing/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "1a2e8d0f91840b00656119fd53726ab9796838e4de74c855c8d3a72223c45227",
-      "requiredStates": [
-        "plans_ready",
-        "checkout_unavailable_or_removed"
-      ],
-      "requiredActions": [
-        "inspect_plan_limits",
-        "select_plan_or_contact"
-      ],
-      "copyContractRef": "copy:57be708c5c5501ad47e8039f0a55e896d6779f85133dbfc7122906a3ce7c51d0",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/about/",
-      "contentKey": "about",
-      "title": "About FrameMap | How the Gallery Wall Planner Works",
-      "description": "Find out how FrameMap turns the sizes of the frames you own into a scaled wall layout, what to check in the room and who runs the site.",
-      "index": false,
-      "canonical": "/about/",
-      "navLabel": "About FrameMap",
-      "role": "about",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:6ac95848b586cb58129a7dc01eb7b8e085df45a81b03308da9b0eb571e8f7f14",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/contact/",
-      "contentKey": "contact",
-      "title": "Contact FrameMap | Layout and Purchase Help",
-      "description": "Contact FrameMap about a frame measurement, a hanging map order or your data. Find out which details to include in your message.",
-      "index": false,
-      "canonical": "/contact/",
-      "navLabel": "Contact",
-      "role": "contact",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:3f542fb815cfe0ead8c07bbe706cb33230f6dff44f51220b835cbff6170a85eb",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/privacy/",
-      "contentKey": "privacy",
-      "title": "FrameMap Privacy Policy | Photos, Orders and Messages",
-      "description": "How FrameMap uses layout information, purchase records and support messages, and how to request access, corrections or deletion.",
-      "index": false,
-      "canonical": "/privacy/",
-      "navLabel": "Privacy Policy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:9d2e1fd3fadf3ff9232670c66bebff726278e5e7d5968adc7fe49b736fa03e97",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/terms/",
-      "contentKey": "terms",
-      "title": "FrameMap Terms of Service | Planner and Guide Purchases",
-      "description": "Read the conditions for using FrameMap, working with photos, purchasing guides and checking installation measurements before hanging pictures.",
-      "index": false,
-      "canonical": "/terms/",
-      "navLabel": "Terms of Service",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:1e2c5b673d36ed92b4d4f635f41975a908e676f7559ada06a3a91b82870aaaeb",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/refunds/",
-      "contentKey": "refunds",
-      "title": "FrameMap Refund Policy and Cancellations",
-      "description": "Check how FrameMap handles missing guide access, duplicate payments and cancellation requests for digital wall guides.",
-      "index": false,
-      "canonical": "/refunds/",
-      "navLabel": "Refund Policy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:e5071506cade9b7e69febed28126f45e98b728cea5591aa0cd3743007cfd094c",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/cookies/",
-      "contentKey": "cookies",
-      "title": "FrameMap Cookie Policy | Sessions and Browser Storage",
-      "description": "How cookies can affect sign-in and checkout on FrameMap, and what to save before clearing browser data.",
-      "index": false,
-      "canonical": "/cookies/",
-      "navLabel": "Cookie Policy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:ea97fbead7c2ee53dffa92d979f7a9b8e40c6f3f572e73027eb52f9e452465e6",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
-      "path": "/refund/",
-      "contentKey": "refund",
-      "title": "FrameMap Refund Help | Find an Order and Request a Review",
-      "description": "Find the payment details to include when reporting a missing hanger map, a wrong purchase or a second charge to FrameMap.",
-      "index": false,
-      "canonical": "/refund/",
-      "navLabel": "Refund Help",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:4201d2eff40a2415d18cba888fd981dfa765af26b9a50b0274c9026eae9e44fa",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    }
-  ],
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "FrameMap: Free Gallery Wall Planner",
+    "description": "FrameMap is a free gallery wall planner. Check a layout to scale, side clearances and numbered frame-edge measurements before hanging your frames.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Planner",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "c1c7666a0dbd0de2d8a10b961ce630c15aba1e06d984325495bd46a7607dec8c",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:17b6305e47ffa50bcdc65b60aa20f920e7d826022101c8d824f75318040c51fc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "FrameMap Gallery Wall Planner Pricing",
+    "description": "FrameMap gallery wall planner pricing: compare Single Wall and Home Pack for printable hanging guides, and check billing and refund terms.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "39e6d45dc4844f3514fe6b7400607305672ca26b9e20a734ccc42c342fa69a51",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:900e854f4798070d7de24abc6c57a2963b879eef5ccb23b95ef4d0feb02f2603",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "FrameMap: About the Gallery Wall Planner",
+    "description": "About FrameMap: a gallery wall planner for checking arrangements and frame-edge measurements before hanging pictures.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5dc45d128c819055b3549c5ca6f19afc1f5c058a82b0b3b54661ca343e48f9ff",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:5449dfe009532146318e67d040b18203ff1004e7046ba39382d79d9b0b901ad7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "FrameMap Contact | Planner and Purchase Help",
+    "description": "Contact FrameMap through the message form for layout errors, account and project help, purchase questions or privacy requests.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e668882239b731e86ae6613ffac9d46b13620e8232a5a55b08e43179597e7451",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3e40b64eabacb0020930d4dd7080597826341a4ba3a551ea9148d6ae07697a82",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "FrameMap Privacy Policy",
+    "description": "How FrameMap uses planner measurements, account and order records, and contact messages, plus how to request access, correction or deletion.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "1e92433d340b8fd11b7185e014428eee947edf31c6b468d403dc6d99ac0b7bd5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:e6627246042aafaa2092385d287c3b956db8f8817a070eddb01751f95b71e5d4",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "FrameMap Terms of Service",
+    "description": "Terms for using FrameMap, purchasing digital hanging guides, using your own photos and checking measurements before installation.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a8b0909d58c578d353011998f57ff6dd643601172eb1683ad0059fc3a82c3b31",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:49845f58ff7215177d5acad9128a27d91e29920392bbb8f42043972fad3d7221",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/refunds/",
+    "contentKey": "refunds",
+    "title": "FrameMap Refund Policy",
+    "description": "FrameMap refund policy for digital guide purchases, delivery failures, duplicate charges and requests to review the wrong pack.",
+    "index": false,
+    "canonical": "/refunds/",
+    "navLabel": "Refund Policy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refunds/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "ab88fb5a558dfe2d2c6eb684706223760b5d3128917e05a056f01d462767014d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:9ee6e35c47fa9ea85384eb207c32c408615d6c801d002c79ce1d23192c1c9d91",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "FrameMap Cookies and Storage",
+    "description": "How FrameMap uses browser storage for local projects and counts visits without non-essential cookies or visitor identifiers.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies and Storage",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "43054aba88139941d7c12093b2865652584f4b839b9eb58d2d2ef0d31973a57f",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:de02ba642dbf91b8bd4dbe900d2353502ad75613e3c5f96fe9f0a4f7f5fc83bc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund_help",
+    "title": "FrameMap Refund Help",
+    "description": "Prepare a FrameMap refund request with your receipt reference, charge date and a description of the order or guide-access problem.",
+    "index": false,
+    "canonical": "/refunds/",
+    "navLabel": "Refund Help",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "7b9859716ee61becbe11b23d3230697ce17c3146db92b89c9d091b3ea7f28af1",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:ea1d2dfa08b38cd887c5ea93266b4816a548055a36da34cd7fa1e270ad7c63f2",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  }
+],
   "nav": [
-    {
-      "label": "Planner",
-      "href": "/"
-    },
-    {
-      "label": "My Projects",
-      "href": "/#projects"
-    },
-    {
-      "label": "Tools",
-      "href": "/#tools"
-    },
-    {
-      "label": "Pricing",
-      "href": "/pricing/"
-    }
-  ],
+  {
+    "label": "Planner",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
   "navGroups": [],
   "navMore": [],
   "design": {
+  "background": "#e4db52",
+  "surface": "#ffffff",
+  "text": "#112f2b",
+  "accent": "#075349",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "planner",
+    "measure",
+    "fit",
+    "locate",
+    "paper-check",
+    "faq",
+    "return-to-planner"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    ""
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
     "background": "#e4db52",
     "surface": "#ffffff",
     "text": "#112f2b",
     "accent": "#075349",
-    "font": "system-ui, sans-serif"
+    "secondary": "#d9eee8",
+    "gradient": {
+      "angle": 150,
+      "from": "#c9cb51",
+      "to": "#a2b24f"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Archivo', sans-serif"
   },
-  "visual": {
-    "radiusFamily": "",
-    "surfaceTreatment": "",
-    "sectionSequence": [],
-    "density": "comfortable",
-    "motion": "subtle",
-    "motionMotifs": [],
-    "typeScale": 1.25,
-    "headingWeight": 700,
-    "headingCase": "none",
-    "contentMeasure": 80,
-    "maxWidth": 1200,
-    "colors": {
-      "background": "#e4db52",
-      "surface": "#ffffff",
-      "text": "#112f2b",
-      "accent": "#075349",
-      "secondary": "#d9eee8",
-      "gradient": {
-        "angle": 150,
-        "from": "#c9cb51",
-        "to": "#a2b24f"
-      },
-      "font": "'Public Sans', sans-serif",
-      "headingFont": "'Bricolage Grotesque', sans-serif"
-    },
-    "variantDefaults": {},
-    "aestheticDirection": "",
-    "customDialect": {
-      "space": {
-        "related": 0.9,
-        "group": 1.05,
-        "section": 1.1
-      },
-      "textureOpacity": 0,
-      "motion": {
-        "duration": 0.8,
-        "distance": 0.7
-      }
-    },
-    "firstScreenBrief": "",
-    "brandVoice": {
-      "headline": "Every frame starts from the same edge.",
-      "lede": "Measure from the left to place each frame without adding up the gaps along the way."
-    },
-    "signatureObject": "",
-    "subjectInventory": []
+  "variantDefaults": {
+    "tool": "",
+    "actions": ""
   },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.1
+    },
+    "headingTracking": "-0.02em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.7,
+      "distance": 0.7,
+      "ease": "ease-out"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Every frame shares a starting point.",
+    "lede": "Check your frame sizes and clearances, then take numbered measurements from one reference edge to the wall."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
   "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "variant": "HeroTool 仅紧凑工具名与计算面；说明在工具下",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "单行工具名"
+          },
+          {
+            "type": "tool",
+            "variant": "初始整面尺寸输入；运行后同框展开固定左端编号图，左右双边界分别标注",
+            "source": "planner",
+            "capability": "frame-map"
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "planner"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "measure",
+            "span": 5
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "实际区与居中区算例分段，不将文字警告合为一个 verdict",
+                "source": "fit"
+              },
+              {
+                "type": "steps",
+                "source": "locate"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "paper-check",
+            "span": 7
+          },
+          {
+            "type": "media",
+            "source": "paper-check",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "faq"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "唯一 Closing，Plan my wall 指向 #planner",
+        "source": "return-to-planner"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "variant": "原两档一次购买，金额用途动作成组；使用 Plans/PlanCard，各档真实结账",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "owner"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "原生 data-shipsite-contact 留言表单，姓名、回复邮箱、主题、消息与 Send message，真实"
+        },
+        {
+          "type": "prose",
+          "source": "message-details"
+        },
+        {
+          "type": "prose",
+          "source": "help-boundary"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "planning-data"
+        },
+        {
+          "type": "prose",
+          "source": "service-records"
+        },
+        {
+          "type": "prose",
+          "source": "retention"
+        },
+        {
+          "type": "prose",
+          "source": "choices"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "permitted-use"
+        },
+        {
+          "type": "prose",
+          "source": "purchases"
+        },
+        {
+          "type": "prose",
+          "source": "account-conduct"
+        },
+        {
+          "type": "prose",
+          "source": "installation"
+        },
+        {
+          "type": "prose",
+          "source": "liability"
+        },
+        {
+          "type": "prose",
+          "source": "independence"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refunds/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "order-review"
+        },
+        {
+          "type": "prose",
+          "source": "cancellation"
+        },
+        {
+          "type": "prose",
+          "source": "request-review"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "local-projects"
+        },
+        {
+          "type": "prose",
+          "source": "cookies"
+        },
+        {
+          "type": "prose",
+          "source": "questions"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "prepare-request"
+        },
+        {
+          "type": "prose",
+          "source": "review-process"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -354,34 +699,46 @@
         },
         {
           "type": "group",
-          "variant": "HeroTool",
+          "variant": "HeroTool 仅紧凑工具名与计算面；说明在工具下",
           "children": [
             {
               "type": "hero",
-              "variant": "单行工具题名"
+              "variant": "单行工具名"
             },
             {
               "type": "tool",
-              "variant": "固定左端零点，示例框作为可编辑输入，核算后外缘引线接到编号表",
+              "variant": "初始整面尺寸输入；运行后同框展开固定左端编号图，左右双边界分别标注",
               "source": "planner",
               "capability": "frame-map"
             }
           ]
         },
         {
-          "type": "steps",
-          "source": "measure"
+          "type": "prose",
+          "source": "planner"
         },
         {
-          "type": "group",
+          "type": "row",
           "children": [
             {
               "type": "steps",
-              "source": "fit"
+              "source": "measure",
+              "span": 5
             },
             {
-              "type": "prose",
-              "source": "locate"
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "实际区与居中区算例分段，不将文字警告合为一个 verdict",
+                  "source": "fit"
+                },
+                {
+                  "type": "steps",
+                  "source": "locate"
+                }
+              ]
             }
           ]
         },
@@ -389,607 +746,426 @@
           "type": "row",
           "children": [
             {
-              "type": "prose",
-              "source": "paper",
+              "type": "steps",
+              "source": "paper-check",
               "span": 7
             },
             {
               "type": "media",
-              "source": "paper",
+              "source": "paper-check",
               "span": 5
             }
           ]
         },
         {
-          "type": "steps",
-          "source": "hangers"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "faq"
+            },
+            {
+              "type": "faq",
+              "source": "faq"
+            }
+          ]
         },
         {
           "type": "actions",
-          "variant": "Closing 回到 #planner",
-          "source": "return"
+          "variant": "唯一 Closing，Plan my wall 指向 #planner",
+          "source": "return-to-planner"
         },
         {
           "type": "footer"
         }
       ]
     }
-  },
-  "routeCompositions": {
-    "/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "group",
-            "variant": "HeroTool",
-            "children": [
-              {
-                "type": "hero",
-                "variant": "单行工具题名"
-              },
-              {
-                "type": "tool",
-                "variant": "固定左端零点，示例框作为可编辑输入，核算后外缘引线接到编号表",
-                "source": "planner",
-                "capability": "frame-map"
-              }
-            ]
-          },
-          {
-            "type": "steps",
-            "source": "measure"
-          },
-          {
-            "type": "group",
-            "children": [
-              {
-                "type": "steps",
-                "source": "fit"
-              },
-              {
-                "type": "prose",
-                "source": "locate"
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "prose",
-                "source": "paper",
-                "span": 7
-              },
-              {
-                "type": "media",
-                "source": "paper",
-                "span": 5
-              }
-            ]
-          },
-          {
-            "type": "steps",
-            "source": "hangers"
-          },
-          {
-            "type": "faq",
-            "source": "faq"
-          },
-          {
-            "type": "actions",
-            "variant": "Closing 回到 #planner",
-            "source": "return"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/pricing/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "group",
-            "variant": "HeroTool",
-            "children": [
-              {
-                "type": "hero",
-                "variant": "单行工具题名"
-              },
-              {
-                "type": "tool",
-                "variant": "固定左端零点，示例框作为可编辑输入，核算后外缘引线接到编号表",
-                "source": "planner",
-                "capability": "frame-map"
-              }
-            ]
-          },
-          {
-            "type": "steps",
-            "source": "measure"
-          },
-          {
-            "type": "group",
-            "children": [
-              {
-                "type": "steps",
-                "source": "fit"
-              },
-              {
-                "type": "prose",
-                "source": "locate"
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "prose",
-                "source": "paper",
-                "span": 7
-              },
-              {
-                "type": "media",
-                "source": "paper",
-                "span": 5
-              }
-            ]
-          },
-          {
-            "type": "steps",
-            "source": "hangers"
-          },
-          {
-            "type": "faq",
-            "source": "faq"
-          },
-          {
-            "type": "actions",
-            "variant": "Closing 回到 #planner",
-            "source": "return"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    }
-  },
+  }
+},
   "capabilities": [],
   "toolSpecs": [
-    {
-      "id": "frame-map",
-      "title": "Gallery Wall Planner",
-      "jtbd": "Arrange measured walls and mixed frames in inches or cm on a scaled canvas with photo overlays, templates and group edits, flag fit errors, compare and reopen drafts, export free gap plans and print paid single or dual measured hanger maps.",
-      "inputs": [
-        {
-          "id": "width",
-          "kind": "number",
-          "label": "Wall width",
-          "required": true
-        },
-        {
-          "id": "height",
-          "kind": "number",
-          "label": "Wall height",
-          "required": true
-        },
-        {
-          "id": "fm-gap",
-          "kind": "number",
-          "label": "Frame gap",
-          "required": true
-        },
-        {
-          "id": "fm-unit",
-          "kind": "select",
-          "label": "Units",
-          "required": true,
-          "options": [
-            {
-              "value": "in",
-              "label": "Inches"
-            },
-            {
-              "value": "cm",
-              "label": "Centimetres"
-            }
-          ]
-        },
-        {
-          "id": "frames",
-          "kind": "text",
-          "label": "Outer sizes in order",
-          "placeholder": "12x16, 20x14, 12x16",
-          "required": true
-        },
-        {
-          "id": "center",
-          "kind": "number",
-          "label": "Center from left"
-        },
-        {
-          "id": "left",
-          "kind": "number",
-          "label": "Left clearance"
-        },
-        {
-          "id": "right",
-          "kind": "number",
-          "label": "Right clearance"
-        },
-        {
-          "id": "fm-name",
-          "kind": "text",
-          "label": "Project name"
-        },
-        {
-          "id": "fm-walls",
-          "kind": "text",
-          "label": "Saved walls"
-        },
-        {
-          "id": "fm-fw",
-          "kind": "number",
-          "label": "Frame width"
-        },
-        {
-          "id": "fm-fh",
-          "kind": "number",
-          "label": "Frame height"
-        },
-        {
-          "id": "fm-qty",
-          "kind": "number",
-          "label": "Quantity"
-        },
-        {
-          "id": "fm-template",
-          "kind": "select",
-          "label": "Template",
-          "options": [
-            {
-              "value": "row",
-              "label": "Horizontal row"
-            },
-            {
-              "value": "grid",
-              "label": "Grid"
-            },
-            {
-              "value": "column",
-              "label": "Vertical column"
-            },
-            {
-              "value": "mixed",
-              "label": "Mixed gallery"
-            },
-            {
-              "value": "stairs",
-              "label": "Staircase"
-            }
-          ]
-        },
-        {
-          "id": "fm-cols",
-          "kind": "number",
-          "label": "Columns"
-        },
-        {
-          "id": "fm-x",
-          "kind": "number",
-          "label": "Left edge"
-        }
-      ],
-      "output": {
-        "label": "Numbered frame plan",
-        "description": "按比例的可编辑编号图和同原点坐标表，显示总宽、居中区与实际净空、最小修正及偏心；合格可导出带尺寸图和打印，实测挂件及授权齐全另出分幅挂图。"
+  {
+    "id": "frame-map",
+    "title": "Gallery Wall Planner",
+    "jtbd": "Given wall dimensions, side clearances, frame sizes and gaps, compute a scaled layout, actual and centered fit warnings, and numbered frame-edge coordinates from one fixed origin, with local SVG export and printing.",
+    "inputs": [
+      {
+        "id": "wallwidth",
+        "kind": "number",
+        "label": "Wall width",
+        "required": true
       },
-      "acceptance": [
-        {
-          "id": "mixed",
-          "given": {
-            "width": "64",
-            "height": "36",
-            "fm-gap": "3",
-            "fm-unit": "in",
-            "frames": "12x16, 20x14, 12x16"
+      {
+        "id": "wallheight",
+        "kind": "number",
+        "label": "Wall height",
+        "required": true
+      },
+      {
+        "id": "frames",
+        "kind": "text",
+        "label": "Outer frame sizes, in order",
+        "placeholder": "14x18, 14x18, 14x18",
+        "required": true,
+        "multiline": true
+      },
+      {
+        "id": "gap",
+        "kind": "number",
+        "label": "Gap",
+        "required": true
+      },
+      {
+        "id": "leftclearance",
+        "kind": "number",
+        "label": "Left clearance",
+        "required": true
+      },
+      {
+        "id": "rightclearance",
+        "kind": "number",
+        "label": "Right clearance",
+        "required": true
+      },
+      {
+        "id": "centerx",
+        "kind": "number",
+        "label": "Center from left",
+        "required": true
+      },
+      {
+        "id": "units",
+        "kind": "select",
+        "label": "Units",
+        "required": true,
+        "options": [
+          {
+            "value": "in",
+            "label": "Inches"
           },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "50 in"
-            },
-            {
-              "kind": "contains",
-              "value": "7 in"
-            }
-          ]
-        },
-        {
-          "id": "bed",
-          "given": {
-            "width": "80",
-            "height": "30",
-            "fm-gap": "2",
-            "fm-unit": "in",
-            "frames": "14x18, 14x18, 14x18",
-            "center": "40",
-            "left": "16",
-            "right": "8"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "46 in"
-            },
-            {
-              "kind": "contains",
-              "value": "17 in"
-            },
-            {
-              "kind": "contains",
-              "value": "33 in"
-            },
-            {
-              "kind": "contains",
-              "value": "49 in"
-            },
-            {
-              "kind": "contains",
-              "value": "6 in"
-            }
-          ]
-        },
-        {
-          "id": "intrusion",
-          "given": {
-            "width": "80",
-            "height": "30",
-            "fm-gap": "2",
-            "fm-unit": "in",
-            "frames": "16x18, 16x18, 16x18",
-            "center": "40",
-            "left": "16",
-            "right": "8"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "52 in"
-            },
-            {
-              "kind": "contains",
-              "value": "Left intrusion: 2 in"
-            },
-            {
-              "kind": "contains",
-              "value": "Right clearance: 6 in"
-            },
-            {
-              "kind": "contains",
-              "value": "Move right 2 in"
-            }
-          ]
-        },
-        {
-          "id": "short",
-          "given": {
-            "width": "80",
-            "height": "30",
-            "fm-gap": "2",
-            "fm-unit": "in",
-            "frames": "18x18, 18x18, 18x18",
-            "center": "40",
-            "left": "16",
-            "right": "8"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "58 in"
-            },
-            {
-              "kind": "contains",
-              "value": "2 in too wide"
-            }
-          ]
-        },
-        {
-          "id": "metric",
-          "given": {
-            "width": "160",
-            "height": "70",
-            "fm-gap": "5",
-            "fm-unit": "cm",
-            "frames": "30x40, 50x35, 30x40"
-          },
-          "expect": [
-            {
-              "kind": "contains",
-              "value": "120 cm"
-            },
-            {
-              "kind": "contains",
-              "value": "20 cm"
-            }
-          ]
-        }
-      ],
-      "execution": "client",
-      "privacy": "in-browser",
-      "privacyNote": "Photos stay in this page’s memory and are not included in project backups."
-    }
-  ],
-  "runtimeRequirements": {
-    "requiresCapability": true,
-    "requiredCapabilityOperations": [],
-    "toolPromises": [
-      "Arrange measured walls and mixed frames in inches or cm on a scaled canvas with photo overlays, templates and group edits, flag fit errors, compare and reopen drafts, export free gap plans and print paid single or dual measured hanger maps."
+          {
+            "value": "cm",
+            "label": "Centimeters"
+          }
+        ]
+      }
     ],
-    "requiresAuth": true,
-    "requiresBilling": false
-  },
+    "output": {
+      "label": "Your wall plan",
+      "description": "单排外框按输入次序居中于 centerX，纵向居中于规划高度；固定左上原点。实际区 [L,W−R]；围绕指定中心的对称半宽 min(C−L,W−R−C)，为负则无有效居中区。分别输出 Actual fit 与 Centered fit、左右侵入量、框号及 Left/Top/Right/Bottom。建议修正必须确认，不自动平移。越界仍画图并标警告；解析失败不替代输入。SVG 和打印是同源几何及读数"
+    },
+    "acceptance": [
+      {
+        "id": "smaller-row",
+        "given": {
+          "wallwidth": "80",
+          "wallheight": "30",
+          "frames": "14x18, 14x18, 14x18",
+          "gap": "2",
+          "leftclearance": "16",
+          "rightclearance": "8",
+          "centerx": "40",
+          "units": "in"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Total width: 46 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Actual fit: Fits"
+          },
+          {
+            "kind": "contains",
+            "value": "Centered fit: Fits"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 1: left 17 in, top 6 in, right 31 in, bottom 24 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 3: left 49 in, top 6 in, right 63 in, bottom 24 in"
+          }
+        ]
+      },
+      {
+        "id": "asymmetric-warning",
+        "given": {
+          "wallwidth": "80",
+          "wallheight": "30",
+          "frames": "16x18, 16x18, 16x18",
+          "gap": "2",
+          "leftclearance": "16",
+          "rightclearance": "8",
+          "centerx": "40",
+          "units": "in"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Total width: 52 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Actual fit: left intrusion 2 in; right intrusion 0 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Centered fit: left excess 2 in; right excess 2 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 1: left 14 in, top 6 in, right 30 in, bottom 24 in"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Nail position"
+          }
+        ]
+      },
+      {
+        "id": "confirmed-shift",
+        "given": {
+          "wallwidth": "80",
+          "wallheight": "30",
+          "frames": "16x18, 16x18, 16x18",
+          "gap": "2",
+          "leftclearance": "16",
+          "rightclearance": "8",
+          "centerx": "42",
+          "units": "in"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Actual fit: Fits"
+          },
+          {
+            "kind": "contains",
+            "value": "Offset from wall center: 2 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 1: left 16 in, top 6 in, right 32 in, bottom 24 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 3: left 52 in, top 6 in, right 68 in, bottom 24 in"
+          }
+        ]
+      },
+      {
+        "id": "mixed-cm",
+        "given": {
+          "wallwidth": "162.56",
+          "wallheight": "91.44",
+          "frames": "30.48x40.64, 50.8x35.56, 30.48x40.64",
+          "gap": "7.62",
+          "leftclearance": "0",
+          "rightclearance": "0",
+          "centerx": "81.28",
+          "units": "cm"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Total width: 127 cm"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 1: left 17.78 cm, top 25.4 cm, right 48.26 cm, bottom 66.04 cm"
+          },
+          {
+            "kind": "contains",
+            "value": "Actual fit: Fits"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "download",
+            "target": "Download SVG"
+          }
+        ]
+      },
+      {
+        "id": "vertical-overflow",
+        "given": {
+          "wallwidth": "80",
+          "wallheight": "10",
+          "frames": "14x18, 14x18, 14x18",
+          "gap": "2",
+          "leftclearance": "16",
+          "rightclearance": "8",
+          "centerx": "40",
+          "units": "in"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Height overflow: 8 in"
+          },
+          {
+            "kind": "contains",
+            "value": "Frame 1: left 17 in, top -4 in, right 31 in, bottom 14 in"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Nail position"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Measurements and original photos stay on this device unless you explicitly save project measurements to your account. Original photos are not uploaded."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Given wall dimensions, side clearances, frame sizes and gaps, compute a scaled layout, actual and centered fit warnings, and numbered frame-edge coordinates from one fixed origin, with local SVG export and printing."],"requiresAuth":true,"requiresBilling":false},
   "publicSalesAllowed": false,
-  "runtimePrivacy": {
-    "analytics": "aggregate",
-    "requiresConsent": false
-  },
+  "freeFirstLaunch": {"reason":"owner_chose","deferred":["google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
   "demandSelectionHash": "22f7e05cbbb795d4d334ebf6422fc284af22032c38227b98ba3db9dcd7c43dcb",
   "assetPlan": [
-    {
-      "path": "/images/paper-fit.png",
-      "subject": "",
-      "purpose": "",
-      "alt": "Three paper cutouts taped above a headboard between two lamps with different shade widths.",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "section-media",
-      "route": "/",
-      "sectionId": "paper",
-      "recordKey": null,
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null,
-      "treatment": ""
-    },
-    {
-      "path": "/images/entities/new-wall-guides.svg",
-      "subject": "New wall guides",
-      "purpose": "",
-      "alt": "New wall guides",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "New wall guides",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/measured-hanging-points-per-frame.svg",
-      "subject": "Measured hanging points per frame",
-      "purpose": "",
-      "alt": "Measured hanging points per frame",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "Measured hanging points per frame",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    }
-  ],
-  "recipeCss": ":root{--background:#E4DB52;--surface:#FFFFFF;--surface-alt:#D9EEE8;--text:#112F2B;--accent:#075349;--secondary:#D9EEE8;--on-accent:#FFFFFF;--line:#54736D;--radius:14px;--font:'Public Sans',sans-serif;--heading-font:'Bricolage Grotesque',sans-serif}body{background:var(--background);color:var(--text);font-family:var(--font);line-height:1.55}h1,h2,.ss-brand{font-family:var(--heading-font);letter-spacing:-.025em;font-weight:700;text-wrap:balance}p{text-wrap:pretty}.ss-tool{background:white;border:0;border-radius:var(--radius);box-shadow:none}.ss-primary{background:var(--accent);color:white;border-radius:7px;font-weight:700}.ss-primary:hover{background:#043F37}.ss-primary:active{background:#022E28}.ss-primary:is(:disabled,[aria-disabled=true]){background:#A7CCC5;color:var(--text)}.ss-secondary,input,select,textarea,.ss-drop{box-sizing:border-box;border:2px solid var(--line);background:white;color:var(--text);border-radius:7px;font-weight:600;font-variant-numeric:tabular-nums}select,input[type=number]{appearance:none}.ss-field-control:has(select){position:relative}.ss-field-control:has(select):after{content:'⌄';position:absolute;right:1em;top:15%;pointer-events:none}:is(input,select,textarea,.ss-secondary,.ss-drop):hover,.ss-drop.drag-over{background:var(--surface-alt);border-color:var(--accent)}.ss-secondary:active{background:#ACD7CD}:focus-visible{outline:3px solid #112F2B;outline-offset:3px}a{color:var(--text);text-underline-offset:.2em}a:hover,summary:hover{color:var(--accent);text-decoration:underline}button,input,select{transition:background-color .15s,border-color .15s}:is(input,select,.ss-secondary):disabled{background:#DFE6E4;color:#465B57}.ss-tool-more,thead{background:var(--surface-alt);border:none}input{accent-color:var(--accent)}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  {
+    "path": "/images/paper-fit.png",
+    "subject": "",
+    "purpose": "",
+    "alt": "Three paper outlines taped above a dark green headboard.",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "paper-check",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/wall-credits.svg",
+    "subject": "Wall credits",
+    "purpose": "",
+    "alt": "Wall credits",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Wall credits",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/combined-export-walls.svg",
+    "subject": "Combined export walls",
+    "purpose": "",
+    "alt": "Combined export walls",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Combined export walls",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/multi-room-checklist.svg",
+    "subject": "Multi-room checklist",
+    "purpose": "",
+    "alt": "Multi-room checklist",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Multi-room checklist",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#E4DB52;--surface:#FFFFFF;--surface-alt:#D9EEE8;--text:#112F2B;--accent:#075349;--on-accent:#FFFFFF;--secondary:#D9EEE8;--line:#54736D;--radius:14px;--font:'Public Sans',sans-serif;--heading-font:'Archivo',sans-serif;--danger:#90212A}body{background:var(--background);color:var(--text);font-family:var(--font);line-height:1.55}h1,h2,h3,.ss-brand{font-family:var(--heading-font);font-weight:700;text-wrap:balance}p{ text-wrap:pretty}.ss-header,.ss-footer{background:var(--background);border:0}.ss-tool,.ss-plan-card{background:var(--surface);border:0;border-radius:var(--radius);box-shadow:none}.ss-tool-part{border:0}.ss-tool-more{background:var(--surface-alt);border:0}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:7px;font-weight:700}.ss-primary:hover{background:#043F37}.ss-primary:active{background:#022E28;transform:translateY(2px)}.ss-primary:is(:disabled,[aria-disabled=true]){background:#A7CCC5;color:var(--text);transform:none}.ss-secondary,input,textarea,select{box-sizing:border-box;background:var(--surface);color:var(--text);border:2px solid var(--line);border-radius:7px;font:inherit;font-variant-numeric:tabular-nums}.ss-secondary:hover{background:#075349;color:#FFFFFF}.ss-secondary:active{background:#022E28;color:#FFFFFF;transform:translateY(2px)}:is(input,textarea,select):hover{background:#D9EEE8;border-color:#075349}:is(input,textarea,select,.ss-secondary):disabled{background:#DFE6E4;color:#465B57}input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--accent)}:focus-visible{outline:3px solid #112F2B;outline-offset:3px}a{color:var(--text);text-underline-offset:.2em}a:hover,summary:hover{color:#043F37;text-decoration:underline}a:active,summary:active{color:#022E28}.ss-drop{background:#FFFFFF;border:2px solid var(--line);border-radius:7px}.ss-drop:hover,.ss-drop[data-dragging=true]{background:#D9EEE8;border-color:#075349}.ss-drop[aria-disabled=true]{background:#DFE6E4;color:#465B57}.ss-field-control select{appearance:auto}.ss-primary,.ss-secondary,input,textarea,select{transition:background-color .15s,border-color .15s,transform .15s}.ss-tool [data-result]{background:var(--surface-alt);border-radius:8px;animation:result-in .18s ease-out}.ss-tool [role=alert]{color:var(--danger)}@keyframes result-in{from{opacity:.5;transform:translateY(3px)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-    "executableCapabilityIds": [
-      "frame-map"
-    ],
-    "authE2E": false,
-    "billingE2E": false,
-    "backendMode": "WORKER_REQUIRED"
-  },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"
+  "executableCapabilityIds": [
+    "frame-map"
   ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Archivo:wght@400;700&display=swap"],
   "ogImage": "/images/paper-fit.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-    {
-      "title": "Planning",
-      "links": [
-        {
-          "label": "Planner",
-          "href": "/"
-        },
-        {
-          "label": "Pricing",
-          "href": "/pricing/"
-        }
-      ]
-    },
-    {
-      "title": "FrameMap",
-      "links": [
-        {
-          "label": "About FrameMap",
-          "href": "/about/"
-        },
-        {
-          "label": "Contact",
-          "href": "/contact/"
-        }
-      ]
-    },
-    {
-      "title": "Policies",
-      "links": [
-        {
-          "label": "Privacy Policy",
-          "href": "/privacy/"
-        },
-        {
-          "label": "Terms of Service",
-          "href": "/terms/"
-        },
-        {
-          "label": "Cookie Policy",
-          "href": "/cookies/"
-        },
-        {
-          "label": "Refund Policy",
-          "href": "/refunds/"
-        },
-        {
-          "label": "Refund Help",
-          "href": "/refund/"
-        }
-      ]
-    }
-  ],
-  "footerNote": "FrameMap is independent. Check the measurements and wall fixings in your room before hanging.",
-  "freeFirstLaunch": {
-    "reason": "owner_chose",
-    "deferred": [
-      "google_sign_in"
+  {
+    "title": "FrameMap",
+    "links": [
+      {
+        "label": "Planner",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
     ]
   },
-  "analyticsTags": {
-    "ga4": "G-JRE2M6D8QD",
-    "clarity": "zwbfz34abm",
-    "plausible": {
-      "src": "https://plausible.shipsolo.io/js/script.js",
-      "domain": "framemap.online"
-    }
-  },
-  "googleSiteVerification": "zNXXEi8x8LK-Z59_CZjokszZNst-5qbBQrjqDsDEnZ0"
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Refund Policy",
+        "href": "/refunds/"
+      },
+      {
+        "label": "Cookies and Storage",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund Help",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "FrameMap is an independent site run by its owner. Check measurements and mounting safety before installation."
 }

@@ -1,48 +1,53 @@
 {
-  "title": "FrameMap Privacy Policy | Photos, Orders and Messages",
-  "description": "How FrameMap uses layout information, purchase records and support messages, and how to request access, corrections or deletion.",
+  "title": "FrameMap Privacy Policy",
+  "description": "How FrameMap uses planner measurements, account and order records, and contact messages, plus how to request access, correction or deletion.",
   "h1": "FrameMap Privacy Policy",
-  "heroText": "The [owner of FrameMap](/about/) is responsible for personal information handled through the planner, checkout and contact form.",
+  "heroText": "The owner of FrameMap is responsible for personal information handled through the planner, accounts, purchases and contact form.",
   "ctas": [],
   "sections": [
     {
-      "id": "layouts",
-      "title": "Photos and measurements",
-      "body": "The planner uses the images you choose to preview your arrangement and the dimensions you enter to calculate positions. Crop out faces, addresses and other private details you don’t need in the layout."
+      "id": "planning-data",
+      "title": "Photos and planning data",
+      "body": "Wall and frame measurements are used to calculate your arrangement. Original photos remain on your device; crop out private details you do not need in a preview."
     },
     {
-      "id": "records",
-      "title": "Orders and support",
-      "body": "Service providers involved in hosting, sign-in and payment processing handle information needed for those tasks.",
+      "id": "service-records",
+      "title": "Accounts, orders and messages",
+      "body": "FrameMap uses the following records to provide access and answer requests.",
       "items": [
         {
-          "title": "Account and purchase records",
-          "body": "FrameMap uses account identifiers, order references, payment status and guide usage to match purchases to accounts, provide access and resolve billing issues."
+          "title": "Account and order records",
+          "body": "Account identifiers, receipt references, payment status and guide usage connect purchases to the right account and help resolve billing issues. Hosting, sign-in and payment providers handle information needed for their tasks."
+        },
+        {
+          "title": "Saved projects",
+          "body": "Account-linked project information is used to save and restore your work. Original images are not part of an account project."
         },
         {
           "title": "Contact messages",
-          "body": "FrameMap stores the message and reply details you send through the form for the owner to review and answer. Leave payment credentials out of your message."
-        },
-        {
-          "title": "Browser data",
-          "body": "The [cookie policy](/cookies/) explains how browser settings can affect your session."
+          "body": "The site's backend keeps messages and reply details for the owner to review and answer. Do not include passwords or payment credentials."
         }
       ]
     },
     {
       "id": "retention",
       "title": "Retention and disclosure",
-      "body": "FrameMap keeps records as needed to provide access, resolve disputes and meet accounting or legal obligations. Information may be disclosed when required by law."
+      "body": "Records are kept as needed to provide access, resolve disputes and meet accounting or legal obligations. Information may be disclosed when required by law."
     },
     {
-      "id": "requests",
+      "id": "choices",
       "title": "Your privacy choices",
-      "body": "[Send a privacy request](/contact/) to ask for a copy, correction or deletion of your data. Identify the account or message involved so the owner can verify your request and explain any records that must be kept."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "Request access, correction or deletion through the [contact form](/contact/), identifying the account or message involved. The owner may verify your request and explain records that must be retained.",
+      "items": [
+        {
+          "title": "Browser information",
+          "body": "Read [Cookies and Storage](/cookies/) for browser data and aggregate measurement practices."
+        },
+        {
+          "title": "Purchase questions",
+          "body": "The [refund policy](/refunds/) covers order reviews rather than requests to delete personal information."
+        }
+      ]
     }
   ],
   "schema": {
@@ -50,25 +55,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "FrameMap Privacy Policy",
-        "url": "https://framemap.online/privacy/"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "FrameMap",
-            "item": "https://framemap.online/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Privacy Policy",
-            "item": "https://framemap.online/privacy/"
-          }
-        ]
+        "url": "https://framemap.online/privacy/",
+        "name": "FrameMap Privacy Policy"
       }
     ]
   }

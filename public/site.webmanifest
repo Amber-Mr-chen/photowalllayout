@@ -1,7 +1,7 @@
 {
   "name": "FrameMap",
   "short_name": "FrameMap",
-  "description": "Plan a gallery wall with your own frame sizes. Check spacing and clearances, then download numbered measurements from one reference edge.",
+  "description": "Plan a gallery wall to scale, check frame spacing and clearances, and measure every frame from one reference edge.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#e4db52",

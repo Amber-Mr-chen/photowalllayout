@@ -1,24 +1,34 @@
 {
-  "title": "FrameMap Refund Policy and Cancellations",
-  "description": "Check how FrameMap handles missing guide access, duplicate payments and cancellation requests for digital wall guides.",
+  "title": "FrameMap Refund Policy",
+  "description": "FrameMap refund policy for digital guide purchases, delivery failures, duplicate charges and requests to review the wrong pack.",
   "h1": "FrameMap Refund Policy",
-  "heroText": "This policy covers digital wall guides purchased through [FrameMap pricing](/pricing/). It does not affect your statutory consumer rights.",
+  "heroText": "This policy covers digital wall guides bought through [FrameMap pricing](/pricing/). It does not affect your statutory consumer rights.",
   "ctas": [],
   "sections": [
     {
+      "id": "order-review",
+      "title": "When orders need review",
+      "body": "If FrameMap cannot deliver the guide access you paid for, you will receive a refund.",
+      "items": [
+        {
+          "title": "Duplicate payment",
+          "body": "If two charges appear for the same order, ask the owner to check whether a duplicate payment occurred."
+        },
+        {
+          "title": "Wrong pack",
+          "body": "If you ordered the wrong pack, request a review before using a guide."
+        }
+      ]
+    },
+    {
       "id": "cancellation",
-      "title": "Cancellations",
-      "body": "Purchases do not renew, so there is no subscription to cancel. If you ordered the wrong plan, [contact the owner](/contact/) before using a guide and ask for a review."
+      "title": "No subscription to cancel",
+      "body": "Guide packs do not renew automatically. Closing the planner does not submit a refund request."
     },
     {
-      "id": "eligibility",
-      "title": "When payments go wrong",
-      "body": "If FrameMap cannot deliver the guide access you paid for, you’ll receive a refund. If you see two charges for the same order, ask the owner to check for a duplicate payment."
-    },
-    {
-      "id": "review",
-      "title": "Request a review",
-      "body": "Follow the [refund request steps](/refund/) so the owner can check your payment and guide usage. For the conditions that apply to using a map, see the [terms of service](/terms/)."
+      "id": "request-review",
+      "title": "Request an order review",
+      "body": "Follow [Refund Help](/refund/) to send the information needed to check the payment and guide usage. The [Terms of Service](/terms/) cover use of the planning aid."
     }
   ],
   "schema": {
@@ -26,25 +36,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "FrameMap Refund Policy",
-        "url": "https://framemap.online/refunds/"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "FrameMap",
-            "item": "https://framemap.online/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Refund Policy",
-            "item": "https://framemap.online/refunds/"
-          }
-        ]
+        "url": "https://framemap.online/refunds/",
+        "name": "FrameMap Refund Policy"
       }
     ]
   }

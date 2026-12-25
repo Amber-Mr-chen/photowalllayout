@@ -1,247 +1,237 @@
 {
-  "title": "Free Gallery Wall Planner to Scale | FrameMap",
-  "description": "Use the free FrameMap gallery wall planner to arrange your own frames to scale, check gaps above furniture and print numbered frame positions before you hang.",
+  "title": "FrameMap: Free Gallery Wall Planner",
+  "description": "FrameMap is a free gallery wall planner. Check a layout to scale, side clearances and numbered frame-edge measurements before hanging your frames.",
   "h1": "Gallery Wall Planner",
-  "heroText": "Use the free FrameMap gallery wall planner to see how your frames fit together to scale before you make a hole. Download or print a numbered plan with frame edges and gaps without signing in.",
+  "heroText": "FrameMap is a free gallery wall planner for checking your arrangement before making holes. See your frames to scale, check the fit and take numbered frame-edge measurements to the wall. No account is needed for the free tool.",
   "ctas": [
     {
-      "label": "Check my layout",
+      "label": "Plan my wall",
       "href": "/#planner",
       "primary": true
     },
     {
-      "label": "See the headboard example",
-      "href": "/#fit",
+      "label": "Compare hanging guides",
+      "href": "/pricing/",
       "primary": false
     }
   ],
   "sections": [
     {
       "id": "planner",
-      "title": "Arrange your own frames",
-      "body": "Start with a template, replace the sample sizes with yours and move frames as a group to preserve the gaps. FrameMap flags overlapping frames and shows which edges extend beyond the space you measured.",
+      "title": "Your wall plan",
+      "body": "Start with the frames you already own, not a template that requires different sizes. The calculation uses your measurements; it cannot discover an obstacle you have not measured.",
       "items": [
         {
-          "title": "A row above furniture",
-          "body": "For a wide print between two portraits, try lining up the middle of each picture. The taller pieces will extend above and below the shorter one."
+          "title": "Keep the free result",
+          "body": "Layout calculation, fit checks, a numbered frame-edge table, local SVG export and frame-edge printing remain free. You can save a local backup without paying."
         },
         {
-          "title": "A grid of family photos",
-          "body": "Compare a draft with matching outside edges against one with straight channels between rows. With different frame heights, look at where the widest strip of bare wall falls."
+          "title": "Keep photos local",
+          "body": "Original photos stay on your device. Read the [privacy policy](/privacy/) for how account and purchase information is handled separately."
         },
         {
-          "title": "A collection built over time",
-          "body": "Place the piece you want to keep in its current spot first. Work outward with the smaller pictures, leaving a pocket the size of the next print you expect to add."
+          "title": "Know what paid adds",
+          "body": "Paid hanging guides add installation measurements based on your measured hardware offsets, calibrated tiled printing and revision comparisons. They are separate from the frame-edge plan."
         }
       ]
     },
     {
       "id": "measure",
-      "title": "Measure the space",
-      "body": "Record your wall dimensions in inches or centimeters. Keep the same unit on your tape, your sketch and the plan, especially when a frame label gives both.",
+      "title": "Measure the real space",
+      "body": "Measure the planning area and the outside of each frame before arranging anything. A print size describes the picture, not necessarily the object that must fit on the wall.",
       "steps": [
         {
-          "title": "Choose a fixed starting point",
-          "body": "Mark the upper left corner of the area you intend to fill with a small piece of tape. Measure across to the far boundary and down to the lowest place a frame can reach. Write down what sets that lower line, such as the top of a console."
-        },
-        {
-          "title": "Trace what sticks out",
-          "body": "Check the space at the height of the artwork. A bedside lamp might have a narrow base but a shade that reaches well into the row. Swing an adjustable lamp through its usual positions and mark the furthest reach."
+          "title": "Define the planning rectangle",
+          "body": "Record the wall dimensions for the area you want to use. Above furniture, decide whether your reference is the full wall or a furniture-defined area. Keep that definition written beside your measurements so a later revision does not silently change the reference."
         },
         {
           "title": "Measure the outer frame",
-          "body": "Run the tape across the widest part of the border, then from the very top to the bottom. A label on the back may give the size of the print inside the mat. Pair each measurement with a short description so you know which way the picture hangs."
+          "body": "Include the moulding when measuring width and height. For an uneven or decorative frame, use its widest outer extent. Measure in the orientation in which it will hang; turning a rectangular frame changes which dimension occupies the row."
+        },
+        {
+          "title": "Measure the exclusions",
+          "body": "Record the space needed at each side for shelves, trim or other obstacles. Treat an opening door or moving curtain as an occupied area, not empty space. Leave room to reach anything that must remain accessible."
+        },
+        {
+          "title": "Keep units consistent",
+          "body": "Use one unit throughout your notes. If your tape reads centimeters and a frame label gives inches, convert before combining the values: one inch equals 2.54 centimeters. Do not mix a converted frame width with an unconverted gap."
         }
       ]
     },
     {
       "id": "fit",
-      "title": "Above a headboard",
-      "body": "A row can cross both ends of a centered rectangle and still hit just one obstacle. Here’s how to check a three-frame layout with a lamp taking up more room on one side than the other.",
+      "title": "Check both boundaries",
+      "body": "A centered arrangement and an arrangement that clears obstacles are different tests. This worked example shows why a warning about centering does not automatically mean the wall is unusable.",
       "steps": [
         {
-          "title": "Find the clear span",
-          "body": "Take an 80-inch headboard. From its left edge, the center is at 40. Leave 16 inches clear on the left and 8 on the right. That puts the usable stretch between marks 16 and 72, with 30 inches of height available."
+          "title": "Establish the usable interval",
+          "body": "Consider a planning area 80 inches wide and 30 inches high, with a left clearance of 16 inches and a right clearance of 8 inches. Measured from the area's left end, the actual usable interval runs from 16 to 72 inches."
         },
         {
-          "title": "Keep the row centered",
-          "body": "The nearer obstacle leaves 24 inches between it and the center. Allow the same distance on the opposite side. Your centered area runs from 16 to 64 and measures 48 × 30 inches. The extra space on the right stays empty for now."
+          "title": "Find the centered interval",
+          "body": "The area's center is at 40 inches. Keeping equal space around that center while respecting the larger side exclusion leaves a centered interval from 16 to 64 inches. This interval is narrower than the actual usable space; the two tests must not be substituted for each other."
         },
         {
-          "title": "Try the smaller set",
-          "body": "Three 14 × 18 frames with two 2-inch gaps have a total width of 46 inches. Subtract that from the centered width and split the remainder evenly. You have an inch to spare at each end of the rectangle."
+          "title": "Test a smaller row",
+          "body": "Three frames, each 14 inches wide and 18 inches high, with two 2-inch gaps have a total width of 46 inches. Centered on the reference, their left edges are at 17, 33 and 49 inches. Their outer edges stay inside both intervals."
         },
         {
-          "title": "Test wider borders",
-          "body": "At 16 inches wide apiece, the same row spans 52 inches. Centered, it runs from 14 to 66. That’s 2 inches beyond each end of the rectangle, but the left frame alone intrudes. The right frame still clears the lamp on its side by 6 inches."
+          "title": "Test a wider row",
+          "body": "Change each frame width to 16 inches without changing the gaps. The footprint becomes 52 inches, spanning 14 to 66 when centered. It extends beyond the centered interval by 2 inches on each side, but crosses the actual boundary only on the left."
         },
         {
-          "title": "Decide what can move",
-          "body": "Shift the wider row 2 inches right and the frames start at 16, 34 and 52. The group now centers on 42 and leaves 4 inches clear on the right. If alignment with the bed matters more, keep the smaller set."
+          "title": "Interpret the correction",
+          "body": "Moving that wider row 2 inches right gives an occupied interval of 16 to 68 inches. It clears the measured side exclusions but is no longer centered on the original reference. Decide whether that visual offset is acceptable before treating the arrangement as finished."
         }
       ]
     },
     {
       "id": "locate",
-      "title": "From plan to wall",
-      "body": "Match the frame numbers on the drawing to the pictures on your floor. For the smaller set above, the plan starts at the corner of the centered area, while your tape starts at the headboard.",
+      "title": "Use one measuring origin",
+      "body": "Treat the numbered positions as frame-edge locations, not nail positions. Keep the same fixed origin for the preview, coordinate table and measurements you take at the wall.",
       "steps": [
         {
-          "title": "Translate the horizontal marks",
-          "body": "The drawing puts the three left edges at 1, 17 and 33 inches from its own origin. Add the 16-inch offset once to each reading. Mark 17, 33 and 49 inches from the same end of the headboard. Starting afresh each time keeps a small error from traveling down the row."
+          "title": "Mark the reference",
+          "body": "Choose a point you can find again and record what it represents. If you measured from a furniture edge, use that same edge on site. Do not restart the tape at the previous frame, because that turns small placement errors into a growing offset."
         },
         {
-          "title": "Set the top line",
-          "body": "Centering the pictures vertically leaves 12 inches of unused height. Divide it between the top and bottom. Measure down 6 inches from the upper boundary you marked earlier, then use a level to carry that line across all three positions."
+          "title": "Match numbers to frames",
+          "body": "Label the physical frames with their plan numbers using removable notes. Check each frame's left edge against its numbered coordinate before placing the next one. For mixed sizes, matching the number matters more than remembering which picture appeared first."
+        },
+        {
+          "title": "Check the opposite edge",
+          "body": "Measure across the frame as a second check. A correct starting position with the wrong physical frame still produces the wrong ending position. Compare the last outer edge with your recorded boundary before accepting the whole row."
+        },
+        {
+          "title": "Measure the hardware separately",
+          "body": "A hook may sit below the top edge or away from the frame's center. Measure the back of the actual frame and account for wire tension where applicable. A centered dot on a drawing is not evidence of a safe drilling location."
         }
       ]
     },
     {
-      "id": "paper",
-      "title": "Test with paper outlines",
-      "body": "Before moving any hardware, cut scrap paper to the outside dimensions of each picture. Write its number near the top so a turned sheet is easy to spot.",
+      "id": "paper-check",
+      "title": "Check before drilling",
+      "body": "Use paper outlines to judge the arrangement in the room. They expose sightline and access problems that a rectangular calculation cannot assess.",
       "steps": [
         {
-          "title": "Check the corners",
-          "body": "Use tape suitable for your wall finish to hold each sheet at its marks. Measure the frame spacing at the top and bottom of neighboring sheets. A gap that narrows toward the floor is a reason to check the angle of each sheet before changing the layout."
+          "title": "Make the room check",
+          "body": "Place outlines where the frame edges will sit and view them from the doorway and usual seating position. Check whether a lamp, shelf or tall object interrupts the view. Keep the outlines removable so you can change your mind without repairing the wall."
         },
         {
-          "title": "Check the view",
-          "body": "Stand in the doorway, then sit where you normally read. If the bottom of a picture disappears behind a cushion, mark the cushion height and try raising the whole group. Check the new top corners against any shelf above."
-        }
-      ]
-    },
-    {
-      "id": "hangers",
-      "title": "Where the hooks go",
-      "body": "A paid hanging map uses your measurements for one or two fixed hanging points per frame. See [hanging map pricing](/pricing/) when you’re ready to mark the hardware.",
-      "steps": [
-        {
-          "title": "Measure the back",
-          "body": "Identify the spot where each hanger rests on its support. Measure down from the top and across from the side that will be on your left when you face the picture. Label that side before turning the frame over."
+          "title": "Check the printed scale",
+          "body": "Do not assume a printer preserved the drawing's dimensions. Measure a known distance on the printed sheet against the plan before using it as a physical reference. A reduced page can look convincing while putting every edge in the wrong place."
         },
         {
-          "title": "Check one point by hand",
-          "body": "Suppose the first small frame’s hanger sits 5 inches in from that side and 2 below the top. Add those distances to the frame’s position. The mark belongs 22 inches across and 8 down. Using the center of the picture would put it in the wrong place."
+          "title": "Inspect the mounting surface",
+          "body": "Look for sockets, switches and other reasons not to drill at a proposed point. The layout does not assess hidden services, wall construction or hardware load ratings. Follow the mounting hardware instructions or ask a qualified installer when the surface is uncertain."
         }
       ]
     },
     {
       "id": "faq",
-      "title": "Gallery wall questions",
-      "body": "For more on how FrameMap turns your measurements into a drawing, see [how the planner works](/about/)."
+      "title": "Keep a revision record",
+      "body": "Record why you changed the plan: ‘curtain needs more room’ is more useful than an unexplained replacement measurement. For the product's scope and who runs it, see [about FrameMap](/about/)."
     },
     {
-      "id": "return",
-      "title": "Ready to try your wall?",
-      "body": "[Plan my gallery wall](#planner)"
+      "id": "return-to-planner",
+      "title": "Plan your wall",
+      "body": "Bring your measurements back to the planner."
     }
   ],
   "faq": [
     {
-      "question": "Can I use a photo of my room?",
-      "answer": "Yes. Overlay the layout on a room photo to judge how it looks with the furniture. A photo taken at an angle can make the far side look smaller, so use tape measurements for distances. The photo stays in this page’s memory and isn’t included in a project backup. See [photo and data privacy](/privacy/)."
+      "question": "What if I do not own the frames yet?",
+      "answer": "Use the outside dimensions supplied by the frame seller, not just the advertised print dimensions. If those measurements are unavailable, treat the arrangement as provisional until you can measure the physical frames."
     },
     {
-      "question": "How do I come back after shopping for frames?",
-      "answer": "Save a draft in this browser and reopen it when you have the new sizes. Keep a separate project backup before clearing browser data or changing devices. A PNG or SVG drawing is useful for showing someone the arrangement; keep the project file for editing."
+      "question": "Should I arrange pictures on the floor first?",
+      "answer": "A floor arrangement helps you judge the order of pictures. Keep a record of that order, but evaluate the composition upright too: a grouping viewed from above may feel different at eye level."
     },
     {
-      "question": "What if the ceiling slopes?",
-      "answer": "Check the height at both upper corners of each proposed frame. Under a straight slope, the lower reading sets the limit for that piece. A tall picture can often go farther up the slope while a shorter one fits under the eaves."
+      "question": "Do all gaps need to be equal?",
+      "answer": "No. Equal gaps give a regular rhythm, while deliberate variations can group related pictures. Avoid an accidental near-match: a slightly different gap often looks like a placement mistake rather than a choice."
     },
     {
-      "question": "Can I measure directly on a printout?",
-      "answer": "Use the written dimensions. A printer can shrink the drawing to fit the printable area, so an inch on the sheet may represent much more on the wall. If a printed value differs from the one on screen, [report the frame number](/contact/)."
+      "question": "How should I choose the hanging height?",
+      "answer": "Judge the height from the position where people will normally see the pictures. A hallway is usually viewed standing; an arrangement near seating is often viewed sitting. There is no single height that resolves both situations."
     },
     {
-      "question": "Will the plan tell me which fixings to buy?",
-      "answer": "No. The right fixing depends on the weight of the framed piece and what’s behind the wall surface. Check the hardware maker’s instructions or ask a qualified installer, especially over a bed. The [terms of use](/terms/) explain the limits of the planning advice."
+      "question": "Can I include a mirror?",
+      "answer": "You can plan a rectangular mirror's outer footprint alongside frames. Its mounting requirements need separate attention, particularly its weight and the fixings specified by its manufacturer."
     },
     {
-      "question": "Do I pay again if I revise a purchased guide?",
-      "answer": "No. You can change the arrangement and reprint the guide for the same wall without another purchase. For an order made in error, check the [refund policy](/refunds/)."
+      "question": "What should I do after replacing a frame?",
+      "answer": "Remeasure the replacement rather than relying on the old frame's label. Check the neighbouring spaces again if its outer dimensions changed, and keep the replaced frame's number attached to the correct object."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "Organization",
-        "@id": "https://framemap.online/#organization",
-        "name": "FrameMap",
-        "url": "https://framemap.online/"
-      },
-      {
-        "@type": "WebSite",
+        "@type": "SoftwareApplication",
+        "@id": "https://framemap.online/#app",
         "name": "FrameMap",
         "url": "https://framemap.online/",
-        "publisher": {
-          "@id": "https://framemap.online/#organization"
-        }
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "FrameMap",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web browser",
-        "url": "https://framemap.online/",
+        "description": "A gallery wall planner that calculates scaled layouts, fit warnings and numbered frame-edge coordinates.",
         "offers": {
           "@type": "Offer",
-          "name": "Frame layout",
           "price": "0",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "description": "Free frame-edge planning"
         }
       },
       {
         "@type": "FAQPage",
+        "@id": "https://framemap.online/#questions",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Can I use a photo of my room?",
+            "name": "What if I do not own the frames yet?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Overlay the layout on a room photo to judge how it looks with the furniture. A photo taken at an angle can make the far side look smaller, so use tape measurements for distances. The photo stays in this page’s memory and isn’t included in a project backup."
+              "text": "Use the outside dimensions supplied by the frame seller, not just the advertised print dimensions. If those measurements are unavailable, treat the arrangement as provisional until you can measure the physical frames."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I come back after shopping for frames?",
+            "name": "Should I arrange pictures on the floor first?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Save a draft in this browser and reopen it when you have the new sizes. Keep a separate project backup before clearing browser data or changing devices. A PNG or SVG drawing is useful for showing someone the arrangement; keep the project file for editing."
+              "text": "A floor arrangement helps you judge the order of pictures. Keep a record of that order, but evaluate the composition upright too: a grouping viewed from above may feel different at eye level."
             }
           },
           {
             "@type": "Question",
-            "name": "What if the ceiling slopes?",
+            "name": "Do all gaps need to be equal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Check the height at both upper corners of each proposed frame. Under a straight slope, the lower reading sets the limit for that piece. A tall picture can often go farther up the slope while a shorter one fits under the eaves."
+              "text": "No. Equal gaps give a regular rhythm, while deliberate variations can group related pictures. Avoid an accidental near-match: a slightly different gap often looks like a placement mistake rather than a choice."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I measure directly on a printout?",
+            "name": "How should I choose the hanging height?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Use the written dimensions. A printer can shrink the drawing to fit the printable area, so an inch on the sheet may represent much more on the wall. If a printed value differs from the one on screen, report the frame number."
+              "text": "Judge the height from the position where people will normally see the pictures. A hallway is usually viewed standing; an arrangement near seating is often viewed sitting. There is no single height that resolves both situations."
             }
           },
           {
             "@type": "Question",
-            "name": "Will the plan tell me which fixings to buy?",
+            "name": "Can I include a mirror?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. The right fixing depends on the weight of the framed piece and what’s behind the wall surface. Check the hardware maker’s instructions or ask a qualified installer, especially over a bed."
+              "text": "You can plan a rectangular mirror's outer footprint alongside frames. Its mounting requirements need separate attention, particularly its weight and the fixings specified by its manufacturer."
             }
           },
           {
             "@type": "Question",
-            "name": "Do I pay again if I revise a purchased guide?",
+            "name": "What should I do after replacing a frame?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. You can change the arrangement and reprint the guide for the same wall without another purchase. For an order made in error, check the refund policy."
+              "text": "Remeasure the replacement rather than relying on the old frame's label. Check the neighbouring spaces again if its outer dimensions changed, and keep the replaced frame's number attached to the correct object."
             }
           }
         ]

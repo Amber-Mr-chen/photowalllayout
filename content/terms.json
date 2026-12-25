@@ -1,39 +1,39 @@
 {
-  "title": "FrameMap Terms of Service | Planner and Guide Purchases",
-  "description": "Read the conditions for using FrameMap, working with photos, purchasing guides and checking installation measurements before hanging pictures.",
+  "title": "FrameMap Terms of Service",
+  "description": "Terms for using FrameMap, purchasing digital hanging guides, using your own photos and checking measurements before installation.",
   "h1": "FrameMap Terms of Service",
-  "heroText": "By using the [FrameMap planner](/), you agree to these terms with the [site owner](/about/). If you disagree, do not use the service.",
+  "heroText": "Using FrameMap means agreeing to these terms with the site owner. If you do not agree, do not use the service.",
   "ctas": [],
   "sections": [
     {
-      "id": "rights",
+      "id": "permitted-use",
       "title": "Photos and permitted use",
-      "body": "You retain your rights to your photos. Use only material you have permission to use and allow FrameMap to process it to create the previews and plans you request."
+      "body": "You retain your rights to your photos. Use material you have permission to use and allow FrameMap to process it for the previews and plans you request."
     },
     {
       "id": "purchases",
-      "title": "Buying digital guides",
-      "body": "The [plan comparison](/pricing/) shows the charge and guide allowance for each purchase. You receive a digital planning aid, not physical frames or installation services; the [refund policy](/refunds/) applies to order problems."
+      "title": "Digital guide purchases",
+      "body": "The [pricing page](/pricing/) states what each purchase includes. Purchases provide digital planning aids, not physical frames or installation services; the [refund policy](/refunds/) applies to order problems."
     },
     {
-      "id": "conduct",
-      "title": "Prohibited conduct and termination",
-      "body": "Do not bypass payment checks, access another person’s drafts without permission, disrupt the planner or use it unlawfully. The owner may suspend or terminate access for these violations."
+      "id": "account-conduct",
+      "title": "Accounts and acceptable conduct",
+      "body": "Do not bypass payment checks, access another person's projects without permission, disrupt the planner or use it unlawfully. The owner may suspend or terminate access for these violations."
     },
     {
-      "id": "disclaimer",
-      "title": "Installation disclaimer",
-      "body": "A hanger map cannot locate hidden pipes or wiring. Check all measurements against the actual wall and hardware before drilling, and consult a qualified installer if you are unsure."
+      "id": "installation",
+      "title": "Before you drill",
+      "body": "A hanging map cannot locate hidden pipes or wiring. Check measurements against the actual wall and hardware, and consult a qualified installer if you are unsure."
     },
     {
       "id": "liability",
-      "title": "Limitation of liability",
-      "body": "To the extent permitted by law, FrameMap provides the planner as is without warranties of accuracy or fitness for a particular installation and excludes liability for indirect or consequential losses. Nothing here limits rights or liability that the law does not allow us to exclude."
+      "title": "Limits of responsibility",
+      "body": "To the extent permitted by law, FrameMap is provided as is, without warranties of accuracy or fitness for a particular installation, and excludes liability for indirect or consequential losses. This does not limit rights or liability that cannot legally be excluded."
     },
     {
-      "id": "questions",
-      "title": "Questions about these terms",
-      "body": "[Contact the owner](/contact/) about an access restriction or a question about using a plan."
+      "id": "independence",
+      "title": "Independent service",
+      "body": "FrameMap is not affiliated with, sponsored by or endorsed by the brands it names. Trademarks belong to their respective owners; ask about these terms through the [contact form](/contact/)."
     }
   ],
   "schema": {
@@ -41,25 +41,8 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "FrameMap Terms of Service",
-        "url": "https://framemap.online/terms/"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "FrameMap",
-            "item": "https://framemap.online/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Terms of Service",
-            "item": "https://framemap.online/terms/"
-          }
-        ]
+        "url": "https://framemap.online/terms/",
+        "name": "FrameMap Terms of Service"
       }
     ]
   }
