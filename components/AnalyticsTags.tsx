@@ -19,7 +19,7 @@ export default function AnalyticsTags(){
   if(process.env.NEXT_PUBLIC_BUILD_ENV!=='production')return
   function start(){
   if(!mayReport())return
-  const {ga4,gtm,clarity,cloudflare,plausible}:Tags=siteConfig.analyticsTags||{}
+  const {ga4,gtm,clarity,cloudflare,plausible}:Tags=(siteConfig as typeof siteConfig & {analyticsTags?:Tags}).analyticsTags||{}
   const w=window as Browser
   function load(src:string,prepare?:(script:HTMLScriptElement)=>void){
    if(Array.from(document.scripts).some(script=>script.src===src))return

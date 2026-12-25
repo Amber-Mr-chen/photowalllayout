@@ -136,3 +136,35 @@ section:is(#projects, #tools) > h2 { margin-block: 0 8px; }
 #projects #version-import{position:static;display:block;opacity:1;inline-size:100%;max-inline-size:100%;min-inline-size:0;height:auto;cursor:pointer;overflow:hidden;clip-path:none;pointer-events:auto}
 #version-import::file-selector-button{font:inherit;color:white;background:var(--sea);border:0;border-radius:5px;padding:8px 12px;cursor:pointer}
 #projects #version-import:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+/* FrameMap's fixed-origin drawing system: retained controls, renewed palette. */
+:root{--ink:#112f2b;--sea:#075349;--foam:#d9eee8;--background:#e4db52;--surface:#fff;--text:#112f2b;--accent:#075349;--on-accent:#fff}
+body{background:#e4db52;color:var(--ink)}
+.planner{box-shadow:none;border:0;background:#fff;border-radius:16px}
+.site-header,.site-footer{background:#e4db52}
+button,.button{box-shadow:none}
+/* Keep the shared footer's white text on the brand's deep-green surface. */
+.site-footer{background:var(--ink);color:#fff}
+/* The planner is the display; supporting pages share its quiet surfaces. */
+.ss-header{background:var(--background);color:var(--ink)}
+.ss-header a,.ss-header a:visited{color:var(--ink)}
+.ss-brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:23px;text-decoration:none}
+.ss-footer{background:var(--ink);color:white}
+.ss-footer-columns>div{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.home-page h1{font-size:clamp(26px,3vw,42px);margin:20px auto}
+.inner-hero{padding-block:36px;text-align:center}
+.inner-hero h1,.wall-preview h1{font-size:clamp(36px,5vw,64px);max-width:20ch}
+.inner-hero .intro{margin:24px auto;max-width:70ch}
+.reading{background:var(--surface);padding-block:48px}
+.reading h2{font-size:clamp(25px,3vw,34px)}
+.reading h3{font-size:22px}
+.reading section{padding-block:24px}
+.contact-form{max-width:620px;margin:32px auto 0;display:grid;gap:20px;text-align:left;background:white;padding:28px;border-radius:16px}
+.contact-form textarea{resize:vertical}.contact-form button{width:100%}
+.ss-plan{border:0;border-radius:16px}
+.stepLine small{font-size:13px}
+button:active{background:#bdded6}
+button[aria-disabled=true]{opacity:.65}
+@media(max-width:600px){.inner-hero{padding-block:24px}.contact-form{padding:20px}.reading{padding-block:24px}.home-page h1{font-size:26px}.ss-brand{font-size:20px}}
+@media(prefers-reduced-motion:no-preference){[data-tool-output]{animation:result-arrival .2s ease-out}@keyframes result-arrival{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
+/* The recipe loads after global CSS; keep footer contrast explicit. */
+body footer.ss-footer{background:#112f2b;color:#fff}

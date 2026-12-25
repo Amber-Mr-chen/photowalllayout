@@ -21,7 +21,8 @@ export default function MeasurementChoice(){
  const [choice,setChoice]=useState<Choice>('ask')
  function choose(value:Choice,reload=false){
   const next=privacySignal()?'blocked':value
-  if(config.analyticsTags.ga4) Reflect.set(window,'ga-disable-'+config.analyticsTags.ga4,next!=='allow')
+  const ga4=(config as typeof config & {analyticsTags?:{ga4?:string}}).analyticsTags?.ga4
+  if(ga4) Reflect.set(window,'ga-disable-'+ga4,next!=='allow')
   allowMeasurement(next==='allow')
   if(next==='allow') window.dispatchEvent(new Event('measurement-allowed'))
   if(next!=='allow') clearAnalytics()

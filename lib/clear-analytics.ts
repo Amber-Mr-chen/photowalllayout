@@ -22,7 +22,7 @@ export function clearAnalytics(){
   const domains=['']
   const labels=location.hostname.split('.')
   for(let i=0;i<labels.length-1;i++) domains.push('; Domain='+labels.slice(i).join('.'))
-  const names=new Set(['_ga','_ga_'+config.analyticsTags.ga4.replace(/^G-/,''),'_gid','_gat','_clck','_clsk','_cltk'])
+  const names=new Set(['_ga','_ga_'+((config as typeof config & {analyticsTags?:{ga4?:string}}).analyticsTags?.ga4||'').replace(/^G-/,''),'_gid','_gat','_clck','_clsk','_cltk'])
   for(const pair of document.cookie.split(';')){
    const name=pair.split('=')[0].trim()
    if(analyticsKey.test(name)) names.add(name)

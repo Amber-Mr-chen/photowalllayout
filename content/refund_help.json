@@ -1,43 +1,25 @@
 {
-  "title": "FrameMap Refund Help",
-  "description": "Prepare a FrameMap refund request with your receipt reference, charge date and a description of the order or guide-access problem.",
-  "h1": "FrameMap Refund Help",
-  "heroText": "Use the [FrameMap contact form](/contact/) to ask for an order review. A clear request helps the owner locate the payment without collecting sensitive payment details.",
+  "title": "Refund Policy — FrameMap",
+  "description": "Refund Policy for FrameMap: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for FrameMap. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "prepare-request",
-      "title": "Prepare your request",
-      "body": "Include the information that identifies the purchase and explains what went wrong.",
-      "steps": [
-        {
-          "title": "Identify the purchase",
-          "body": "Give the receipt or order reference, purchase date and pack name. For two charges, include the references and dates for both."
-        },
-        {
-          "title": "Describe the problem",
-          "body": "Explain whether you chose the wrong pack, lost access after paying or received a guide that does not match your project. Include any error message and what you expected instead."
-        },
-        {
-          "title": "Protect sensitive details",
-          "body": "Do not send card numbers, security codes, passwords or original room photos. Remove private details from any screenshot."
-        }
-      ]
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A one-off purchase takes effect when the payment succeeds and does not renew. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "review-process",
-      "title": "What the owner checks",
-      "body": "The owner checks the payment record and guide usage to review the request. Read the [Refund Policy](/refunds/) for eligibility and the [Privacy Policy](/privacy/) for how request information is handled."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "url": "https://framemap.online/refund/",
-        "name": "FrameMap Refund Help"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "dateModified": "2026-12-25"
   }
 }
